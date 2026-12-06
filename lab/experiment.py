@@ -43,7 +43,7 @@ def experiment_record(doc, history, label='Current'):
                          execution_seconds=s['elapsed']-prev['elapsed'] if prev else s['initialization_seconds'])
         communication = None
         if g and g.condition_key:
-            source = next((m.targets[0] for m in doc.gates if m.kind == 'Measure' and m.key == g.condition_key), None)
+            source = next((m.targets[0] for m in doc.gates if m.kind in ('Measure','Reset') and m.key == g.condition_key), None)
             communication = dict(key=g.condition_key, source_module=source, destination_modules=list(g.targets),
                                  received_value=s['classical'].get(g.condition_key), required_value=str(g.condition_value),
                                  correction_applied=not s['skipped'], modeled_latency=0.)
@@ -137,7 +137,7 @@ def export_full(path, doc, history, noise_histories=None, comparison=None, selec
         payload['network']=dict(quantum_links=doc.quantum_links,classical_links=[asdict(x) for x in doc.classical_links],positions=doc.positions,
                                disconnected_control=doc.disconnected_control)
         payload['definitions']={**DEFINITIONS,
-            'time':'Sequential gate model time plus explicitly recorded message waiting. Sends and ideal measurements take zero time; declared link delays determine delivery. Waiting does not evolve the ideal quantum state. Execution and observation CPU durations are separate; no physical clock is claimed.',
+            'time':'Sequential primitive model time plus recorded message waiting. Sends and ordinary ideal measurements take zero time. Reset has one declared instrument duration plus one X duration for outcome 1; erasure is not recovered. Declared link delays determine delivery. Execution and observation CPU durations are separate; no physical clock is claimed.',
             'control_scope':history[0]['execution_scope'],
             'network_events':'Events carry their own model timestamp and recording operation. A delivery during a gate is reported at the exact scheduled time; quantum snapshots remain at editor-operation boundaries, not message or primitive interiors.',
             'leakage':'Logical-only networks have no erasure sector: zero leakage is a model restriction, not demonstrated physical protection. Geometric mode computes the accepted stable projections.',

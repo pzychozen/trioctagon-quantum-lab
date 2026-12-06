@@ -1,0 +1,474 @@
+{
+  "baseline_commit": "1e80cde158aa5c902cbb1b397f7d239c632eafde",
+  "files": [
+    {
+      "path": "docs/qk32/images/circuit_phase_estimation.png",
+      "status": "added",
+      "sha256": "b0564d7340bb2e5027d6d5fbbac28907b182d6b5fd9bea8c8a9ff870afc5de23",
+      "baseline_sha256": null
+    },
+    {
+      "path": "docs/qk32/images/native_component_selection.png",
+      "status": "added",
+      "sha256": "a4b1122fc4d960eca6687524573bd947cd124e9022fe13ff25a3b26daf8f1cc2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "docs/qk32/images/primitive_inspector.png",
+      "status": "added",
+      "sha256": "8c182e91dd28ec2a7961fc950ece6d48dc2578a116a070760bbcab31ea85eba3",
+      "baseline_sha256": null
+    },
+    {
+      "path": "docs/qk32/images/reset_timeline.png",
+      "status": "added",
+      "sha256": "a016079d0340a7119e669f659cca7dd8392739991f1fc70c99d2ae7e95f458e2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "docs/QK32_CAPABILITIES.md",
+      "status": "added",
+      "sha256": "8590765f3054b8cb3f47e26e1772f95a6b183baa61681533bcbb6f3860a2ce53",
+      "baseline_sha256": null
+    },
+    {
+      "path": "docs/QK32_GATE_GUIDE.md",
+      "status": "added",
+      "sha256": "5f1d4184982a7502bf582f7e5c9b3140a119870fbc61d1e30a5641ad28dbadd8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "docs/QK32_VERIFICATION.md",
+      "status": "added",
+      "sha256": "bbe0799e9d7a5aa465d06625a3d220e7ee13baaf4a714315a923bbf415491acc",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/01_qft.json",
+      "status": "added",
+      "sha256": "09f8b184f95d3c187d8823e1da82e7987bb5cf2b75f758ede2f7fddf638af29a",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/02_inverse_qft.json",
+      "status": "added",
+      "sha256": "ee8d890e2e136cdff371ab07f5d53aec5e8d4d68eec96a9ecd84472edb967b47",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/03_bell.json",
+      "status": "added",
+      "sha256": "092139be8e4d3dd493e6dd5c4e517248a5b569c08f437a67db6fc4e85e70f8f5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/04_ghz.json",
+      "status": "added",
+      "sha256": "c19d44a4cf263aeba4b28fd5a3063522fc7cb2c410d05c4941afd7002ab46895",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/05_teleportation.json",
+      "status": "added",
+      "sha256": "621cbf251f78c2411e7ab58c6568d694f3734d7b7f1432f626a042747673949f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/06_sequential_teleportation.json",
+      "status": "added",
+      "sha256": "279742b0dc30b067f5c319d62f0f1e91ddc377a8c3e8065db15f18a4c3501bb9",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/07_entanglement_swapping.json",
+      "status": "added",
+      "sha256": "102270f5e09b29166563992f9f464feb7a77b760fa5a594f05630c60f0a0bec1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/08_phase_estimation.json",
+      "status": "added",
+      "sha256": "155db40cc56b648c4273d5729fedb6075eb531f3992d9a602b060fb7cc038ea1",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/09_grover.json",
+      "status": "added",
+      "sha256": "f8f8b7934c75395de5ff22e49acf9b830a9bb8a3e800b85d858043a0f0840a19",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/10_increment_2-bit.json",
+      "status": "added",
+      "sha256": "a6e42bfa7ffb9956924d8cf508228415c297a4101d21575cdc2175284c1707f7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/11_reversible_half_adder.json",
+      "status": "added",
+      "sha256": "5a330d1f21c39e481cc72c43df2bd1abe2b2f12465ec3f3c0f50e735cac60775",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/12_reversible_boolean_and.json",
+      "status": "added",
+      "sha256": "9a0c2543d2a431f0cc16e87a99efe4e6604322c2995c218c875dee33cd155d7c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "examples/qk32/h6_chiral_components.json",
+      "status": "added",
+      "sha256": "c59dc3c9589a5329fefe54f32e85542cd8937433806cf1728f1fe01c4344e883",
+      "baseline_sha256": null
+    },
+    {
+      "path": "interop_cli.py",
+      "status": "modified",
+      "sha256": "365ab11fed29a77cd2a729e2c13c41389089910cbed99a05e9bdd5c70f15371b",
+      "baseline_sha256": "968023182b05ba7d7ecaae3b78ad9d9b5cc4dfd84641ec38e6a28930f8fc2a67"
+    },
+    {
+      "path": "lab/circuit_library.py",
+      "status": "added",
+      "sha256": "e873cd663b9c35356c3017fe879cb597a55d3b9b9d30ea58d94d625ce6e901d8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "lab/components.py",
+      "status": "modified",
+      "sha256": "aea95a0f10b30c954ce587f4c0c802643718d48e7090f76184486ae0f41b0593",
+      "baseline_sha256": "6c852db625f0c15ce459c30a03029207af7aba53079b89169a2abfb7e626c98d"
+    },
+    {
+      "path": "lab/composite.py",
+      "status": "added",
+      "sha256": "412420d7e840888d8428102bbec9c44970f9f6dbb0fcb77153cf98a38259579a",
+      "baseline_sha256": null
+    },
+    {
+      "path": "lab/computing/interop.py",
+      "status": "modified",
+      "sha256": "f7f21ba86f980319837d5d9a00809e3e700266e6fe6ec0cc509ac3757be24062",
+      "baseline_sha256": "2ffda756aea90a531d7bd0df2d1d4cbf711d968b7759cc35e314254a8eb2e02c"
+    },
+    {
+      "path": "lab/computing/resources.py",
+      "status": "modified",
+      "sha256": "aabf5b70c194ffff1a0f06c36fbbdcadbf21d18bd12cfc97f00efe77f7918149",
+      "baseline_sha256": "5f32c0d0fad5ae4f4181ccef04eeb3529fa0b6fe6c9259bf697ee232e2a3ec03"
+    },
+    {
+      "path": "lab/computing/session.py",
+      "status": "modified",
+      "sha256": "4f46deea94fa92824804b918edbce016b6009f6e20d222b382ba32c6986979b0",
+      "baseline_sha256": "92533272435e0fb41d9ab18a09c34640dd1efe319c034ad7c666f1c82773c07f"
+    },
+    {
+      "path": "lab/connections.py",
+      "status": "modified",
+      "sha256": "0c3ffa3fa4638e4c35f517810af4c02da61ed4b396a650755226f16597e65716",
+      "baseline_sha256": "848cd1a9fccd7bae2c4580219100ae36363871f824d2f7822646d1ce7d35fc08"
+    },
+    {
+      "path": "lab/engine.py",
+      "status": "modified",
+      "sha256": "d9f9261aaea9da6aec84bf66c1d90a6aa4bf75717cbcb4559de016b48bd33214",
+      "baseline_sha256": "6a89486f40473f75b1fda6512e095817651192a2d238c5bf4181e9ca67084a7b"
+    },
+    {
+      "path": "lab/experiment.py",
+      "status": "modified",
+      "sha256": "2c634cc69ed08e5c9cd322da6ea9461e357e6b18950b4c1f0a25388e2e7b5314",
+      "baseline_sha256": "3196077c36e9a7301b27b18a15cdb31bfa8721b3fb2e7ff5a87b35ef268387ec"
+    },
+    {
+      "path": "lab/gate_catalog.py",
+      "status": "added",
+      "sha256": "5a955bd6a692d36adf7e811bd622ddce0ebeb9ea68e231ef214590c5c5b7823b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "lab/network.py",
+      "status": "modified",
+      "sha256": "3db1c24389ee95b1eb93669bba4102c3e1ab55f944e4f7417a3c9a4282ec4a4d",
+      "baseline_sha256": "a357f0c6b0e620fe3111c2e960f6b93a73c92f06debeb7fd9cadea8e094e9722"
+    },
+    {
+      "path": "lab/program.py",
+      "status": "modified",
+      "sha256": "ae6ee87bcd056d67851b64243eb562cccf92926ebfaef22f49cd65c6a8e79d0d",
+      "baseline_sha256": "84d000b467efc01f75a5431f45159a4ec2d85672b25e58b876f979528e2d2099"
+    },
+    {
+      "path": "lab/scene.py",
+      "status": "modified",
+      "sha256": "fcba40760eabee2c32713e7f6d66a30afec1466c4aef412f769918adb3b1bb94",
+      "baseline_sha256": "6feade40b5dac80c203ea40d7cae45dd316dee1470ebe30994ee8b74ddc6c5e6"
+    },
+    {
+      "path": "lab/ui_computing.py",
+      "status": "modified",
+      "sha256": "fe7c5ef4772bb645759fe7c781daa529bb4d53bc1b44d39c86ee4e0aaf68294b",
+      "baseline_sha256": "7e7e683dbdf5f3c56a7d2d63c66705d5e3fb8572ac67b3252505720a3499cf80"
+    },
+    {
+      "path": "lab/ui_gates.py",
+      "status": "added",
+      "sha256": "addbbe538384dfbec4907c81119a4e6f28856ba600963480d8789ff736be2f3e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "lab/ui_program.py",
+      "status": "modified",
+      "sha256": "21587c4a3dd43bdb2b5744ead65ec6110472c3ae0ba39a62c9439a681b875071",
+      "baseline_sha256": "657780c10fbfde330ea2d5dfa46ee64301915e4cffff152a9386bce2aee3e8f8"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "status": "modified",
+      "sha256": "17a4ec262bd51ac7f0e3bef8a14c669e06c02759b2ce50da83ac79e0adbea9dc",
+      "baseline_sha256": "4325326e61ab0a63146fdde924cc1815c2899d6c0760d2d208f30c9f36f79ea3"
+    },
+    {
+      "path": "observatory/examples.py",
+      "status": "modified",
+      "sha256": "227228b0ec1fd74f198ef90e391b8c5a2ee4821e08b326dc859529c28003d77b",
+      "baseline_sha256": "e6c6415008d80745938ab753c844e9dbe5c4b31acebc93ad6a5821adf2c18198"
+    },
+    {
+      "path": "observatory/hybrid.py",
+      "status": "modified",
+      "sha256": "a67f0b18e24dfaef06a664720d2ffe7a92e9a9ff7e665f82b92e076662ee43ea",
+      "baseline_sha256": "db538e246dd5a27bc396b29ea2bb66cc1bf83bd4f7fcabb5c5c6d246c2ce94da"
+    },
+    {
+      "path": "provenance/DEPLOYMENT_INVENTORY.json",
+      "status": "modified",
+      "sha256": "8e3d153f82fbc205d57d81168e0915b9dcd77b401d72ee581974d3f6b0d83abd",
+      "baseline_sha256": "d6f548194ce7c5e13141e7328f9871dd073bfc9ed350f250bbe1ee1bd0df6e89"
+    },
+    {
+      "path": "provenance/QK32_STARTING_RELEASE.json",
+      "status": "added",
+      "sha256": "5dbcdcce7de57e1d61fcb9133861e462335dd23892f09a65d490a4898593242f",
+      "baseline_sha256": null
+    },
+    {
+      "path": "QK32_REVIEW_STATUS.md",
+      "status": "added",
+      "sha256": "b71e907558b454318e2cbeccb9e1d53a082ed155f978a4187b878b50a5265112",
+      "baseline_sha256": null
+    },
+    {
+      "path": "quantum_gates.py",
+      "status": "added",
+      "sha256": "3b0245635e81f1758f30667c7b9e9c580603b8efc2e4ce9d6bc98414d0bb733b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "quantum_network.py",
+      "status": "modified",
+      "sha256": "0e11b23bc6cf2f57e1debce6e8ffc1dfa8ad5301cf80eb25b5bf422111dae990",
+      "baseline_sha256": "31c80828f1d4f3254d32bc7e80920814160ee1afbb61ed3fd602fb7d9eb76b01"
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "sha256": "63155287563f249eded1ec310a418ddae92c433143766cb71cee09175012fb92",
+      "baseline_sha256": "31e7979f824b15746e2e4ac640a57d2b12755ce33ec89c87549810eb3ad0fca8"
+    },
+    {
+      "path": "tests/qk32_adapters.py",
+      "status": "added",
+      "sha256": "8d10b7e94649f1af41f526a21afafe9d01e65ec52cad30c77e6735cebe59787c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "tests/qk32_legacy_checkpoint.py",
+      "status": "added",
+      "sha256": "f2ad21ac064a8341ab8efe9f8780a72825876b5347fd1d759c33bf4ffc98c10c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "tests/qk32_ui.py",
+      "status": "added",
+      "sha256": "3630c2e8e55b0fe3c17e154a14a5999117b5d5af3b887c33d2cef2758da6fe96",
+      "baseline_sha256": null
+    },
+    {
+      "path": "tests/test_qk32_execution.py",
+      "status": "added",
+      "sha256": "5e445496a460b3e1c84062ec7ca359c12755390430fff42d6f337c664a7a54a9",
+      "baseline_sha256": null
+    },
+    {
+      "path": "tests/test_qk32_math.py",
+      "status": "added",
+      "sha256": "96c5560c2c7ea9d266de8fcfbffb56d5a7cd511f04069e4871e27c515e2af7c9",
+      "baseline_sha256": null
+    },
+    {
+      "path": "tools/verify_qk32.py",
+      "status": "added",
+      "sha256": "24302fd5e2572695ca9f3447cf9376143b11f317a191dcc890884a2641074c02",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/COMMIT_BOUNDARIES.json",
+      "status": "added",
+      "sha256": "4f47df6b4dfec6cfdba4c8bad31c750a168e5efe7c6cb471a5e796f0619243fb",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/compatibility/architecture.json",
+      "status": "added",
+      "sha256": "e338d8a16cd5caf1aa0fe46a7786bb63e5b834b35d7528ab2f2c68fedf07bb35",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/compatibility/checkpoint.json",
+      "status": "added",
+      "sha256": "b5c95ac356a62576a840e71b629b2bf616230215500d8218009e0c76445d7343",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/compatibility/expected.bin",
+      "status": "added",
+      "sha256": "655c2f4ab3427092285a763f6bf36d924b38b38a65e8643de5634098e305cbc6",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/compatibility/hybrid-expected.bin",
+      "status": "added",
+      "sha256": "41e57a811ac9776a5931d1ac2f1f354df344c042329b13e20b4b516db8b78410",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/compatibility/hybrid.qka",
+      "status": "added",
+      "sha256": "e5a8cdb6e88ca87a4354dec282025ef34fce9e436c446a65790b9a69e1491e3e",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/compatibility/vector.bin",
+      "status": "added",
+      "sha256": "f96a31084159bde3ad5852d37398235acb014a8d9fd091d08a757e3e0ed547ce",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/COMPUTING_BOUNDARIES.json",
+      "status": "added",
+      "sha256": "3cf8b3ca0d1548cf9528f96bd1cec660511e6c560cc8e96e9fb7c5806a6faa18",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/CROSS_VERSION.json",
+      "status": "added",
+      "sha256": "b47873152f7dab8ef1baca4934c4248bcefa4a314449fe936a58e79d68d48b51",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/EXECUTION_SOURCE_HASHES.json",
+      "status": "added",
+      "sha256": "ddbd3b08d2ea0a30bd7b1297918cd9e7bbc111133866c6c7824b99f47038e8c8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/FRESH_REPLAY.json",
+      "status": "added",
+      "sha256": "7099d92561ebb69fe780cb84079ca870e4b310d37a2ac10daeca9301e6990aa7",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/GPU_INFRASTRUCTURE.json",
+      "status": "added",
+      "sha256": "e6ef9fa3afcf252080e63d8c91d337067a54c42c8db3df14d62a9973bb4c2e7b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/HYBRID_REGRESSION.json",
+      "status": "added",
+      "sha256": "f6b7aa820a6a8cf13495007d15d58cc3fc56982ccd8f05f69f56abf476ae110c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/INHERITED_ADAPTERS.json",
+      "status": "added",
+      "sha256": "7d8dc657d442914226fc77bd3d8039a14a23199dfe020ab263719273a07c89ec",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/INHERITED_INTEROP.json",
+      "status": "added",
+      "sha256": "735b6c04a70900f2af0773811addb0a1f2079660a1543e04a15f351bfc4bc451",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/INHERITED_PROGRAM_UI.json",
+      "status": "added",
+      "sha256": "7fa5e00401e1dcf0d568c26ed29f1d6e02b97eef4d02c9934fbdcb1b11c52f54",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/NATIVE_ACCEPTANCE.json",
+      "status": "added",
+      "sha256": "d26eb3a31d184967d5a7ef9a6f412c85dbf083aaa1c21e5bcb7ab6edc0cc871b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/OFFLINE_CPU.json",
+      "status": "added",
+      "sha256": "51f40cb7f399787239158f8c59588e05de847bb128308ad02c49e73d273fd3d8",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/PRESERVATION.json",
+      "status": "added",
+      "sha256": "ac83fd57df3a289f92f75046fff7dbee70e54f97dbc5575eebffbfb42dc88ae5",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/QK32_ADAPTERS.json",
+      "status": "added",
+      "sha256": "201aca75c8c843709ec359607e3db20968eea3b49a2e27cfc8cc294ef1cb8214",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/QK32_UI.json",
+      "status": "added",
+      "sha256": "71d3969d1d1ce89af7ecc5b44a61ba3295d8a271c6c952be13b93fed06d45c4c",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/READOUT_REPLAY.json",
+      "status": "added",
+      "sha256": "4a41658be9e4b4fd17b7bed1f698c35f5789d755dbd0b577690a66370a1d5829",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/RELIABILITY.json",
+      "status": "added",
+      "sha256": "4b2d3f5f7b27c73a44ffd0aea53126095dd9247258006b3296f5f55c88c2bf4b",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/RESOURCE_UI.json",
+      "status": "added",
+      "sha256": "28aa1ff31280454be163337a52704be9a7f8dcd100205d11b0ba8879b2432a47",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/RUNNER_RECOVERY.json",
+      "status": "added",
+      "sha256": "aeaa0ee7ee1a026374695d89e74d1aab3dc6bd6bcc907a44d11c748b5cd738b2",
+      "baseline_sha256": null
+    },
+    {
+      "path": "verification/qk32/UNIT_TESTS.json",
+      "status": "added",
+      "sha256": "d07045a495465816bb4cc8970e0f695256c98cb0e9f428aacccf32b7d0d9f094",
+      "baseline_sha256": null
+    }
+  ],
+  "scope": "Pre-inventory content changes. LICENSE inventory, manifest and this self-referential record are frozen by the final manifest."
+}

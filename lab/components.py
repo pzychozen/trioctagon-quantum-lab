@@ -43,13 +43,14 @@ def instantiate(document,component,name,offset=(0.,0.,0.)):
     for c in part.connections:
         created=d.add_connection(c.kind,node_map[c.source],node_map[c.target],c.source_port,c.target_port,enabled=c.enabled,rule=c.rule,config=copy.deepcopy(c.config));connection_map[c.id]=created.id
     for link in part.classical_links:d.classical_links.append(Link(**{**asdict(link),'source':index_map[link.source],'target':index_map[link.target]}))
-    op_map={g.operation_id:name+'/'+g.operation_id for g in part.gates};keys={g.key:f'i{len(d.instances):03}m{j:03}' for j,g in enumerate(part.gates) if g.kind=='Measure'}
+    op_map={g.operation_id:name+'/'+g.operation_id for g in part.gates};keys={g.key:f'i{len(d.instances):03}m{j:03}' for j,g in enumerate(part.gates) if g.kind in ('Measure','Reset')}
     for g in part.gates:
         x=copy.deepcopy(g);x.targets=tuple(index_map[q] for q in x.targets);x.operation_id=op_map[x.operation_id]
         if x.route:
             if x.route not in connection_map:raise ValueError('Component references a missing internal route.')
             x.route=connection_map[x.route]
-        if x.kind in ('Measure','Send','Await'):x.key=keys[x.key]
+        if x.kind in ('Measure','Reset','Send','Await'):x.key=keys[x.key]
+        x.routes={k:connection_map[v] for k,v in x.routes.items()}
         if x.condition_key:x.condition_key=keys[x.condition_key]
         d.gates.append(x)
     d.forced_outcomes.update({keys[k]:v for k,v in part.forced_outcomes.items()})

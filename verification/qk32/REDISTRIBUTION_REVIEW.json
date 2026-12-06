@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "private_path_or_credential_findings": [],
+  "excluded": [
+    "environments",
+    "private TORMENT sources",
+    "raw local logs",
+    "full prior research archives",
+    "Git metadata"
+  ],
+  "licensing": "Prior exact assignments preserved; new candidate software Apache-2.0 and engineering data CC BY 4.0 proposed under the existing scope; awaiting review."
+}

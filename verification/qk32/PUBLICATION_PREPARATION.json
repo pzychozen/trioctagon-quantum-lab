@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "date": "2026-12-06",
+  "approved_archive_sha256": "e353a829a675d0d4aa06469484ebb33a66aee985e4923fdb29e74d0bde5739de",
+  "unchanged_python_sources": 222,
+  "unchanged_protected_files": 150,
+  "documentation_and_workflow_changes": [
+    ".github/workflows/beta.yml",
+    "docs/QK32_GATE_GUIDE.md",
+    "docs/QK32_VERIFICATION.md",
+    "LICENSE_SCOPE.md",
+    "QK32_REVIEW_STATUS.md",
+    "README.md",
+    "RELEASE_STATUS.md"
+  ],
+  "scope": "Licensing inventory and manifest regenerated after this receipt. Runtime and existing test code unchanged; CI adds exact artifact and legacy-checkpoint checks."
+}

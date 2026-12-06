@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    "editable QPE example",
+    "QPE result 01",
+    "controlled gate category",
+    "duplicate sequence",
+    "QFT inverse from editor",
+    "insert preserves topology",
+    "U parameter edit",
+    "reset in editor",
+    "v5 JSON load",
+    "complete JSON and CSV",
+    "step pause",
+    "reset execution",
+    "custom numerical input",
+    "native component selection UI"
+  ],
+  "count": 14,
+  "scope": "Actual Windows Tk widgets/callbacks and workers; real save/load/export files. File-dialog selection not manually tested; owner exploratory review remains separate."
+}

@@ -9,12 +9,13 @@ from .program_examples import EXAMPLES,example,spec
 from .components import capture,save_component,load_component,instantiate
 from .view import BG,TEXT,MUTED,TEAL
 from quantum_network import PersistentSession
+from .ui_gates import GateTools
 
-class ProgramLab(ConnectionLab):
+class ProgramLab(GateTools,ConnectionLab):
     def __init__(self,root):
         self.init_repeat=1;self.init_running=False;self.live_outputs={}
         super().__init__(root)
-        root.title('TriOctagon Quantum Lab — v0.1 release candidate')
+        root.title('TriOctagon Quantum Lab — v0.2-beta.2 review candidate')
         self.build_program();self.apply_document(example('Circular memory'))
         self.tabs.select(self.pages['Program'])
         self.status.set('First experiment: click Run. Then Continue with another signal, or Fresh to start again. Network and Connections let you build your own.')
@@ -56,7 +57,7 @@ class ProgramLab(ConnectionLab):
         ttk.Button(row,text='Import / duplicate…',command=self.import_component).pack(side='left',padx=5)
         self.instance_box=ttk.Combobox(row,textvariable=self.component_choice,values=('Whole program',),state='readonly',width=20);self.instance_box.pack(side='left',padx=5)
         ttk.Label(p,text='Ctrl-select modules in Network, then save a component. Import it again with a new instance name to duplicate its architecture. Choose an instance to invoke repeatedly on its existing modules. No live-state cloning.',foreground=MUTED,wraplength=1040).pack(anchor='w')
-        ttk.Label(p,text='Save Network exports the version-4 architecture for the headless Python API. Export Full Experiment preserves the expanded calls, inputs, routing, measurements, RNG and recording scope.',foreground=MUTED,wraplength=1040).pack(anchor='w',pady=10)
+        ttk.Label(p,text='Save Network exports the version-4/5 architecture for the headless Python API. Export Full Experiment preserves the expanded calls, inputs, routing, measurements, RNG and recording scope.',foreground=MUTED,wraplength=1040).pack(anchor='w',pady=10)
         help_row=ttk.Frame(p);help_row.pack(fill='x')
         for title,name in [('Quick start / manual','USER_MANUAL.md'),('Python tutorial','PYTHON_TUTORIAL.md'),('Installation','INSTALL.md')]:ttk.Button(help_row,text=title,command=lambda n=name:self.show_document(n)).pack(side='left',padx=5)
     def apply_document(self,doc):
@@ -214,7 +215,7 @@ class ProgramLab(ConnectionLab):
             for name in list(table):
                 if any(t.get('operation') and t['operation'] not in ids for t in table[name]['targets']):del table[name]
         d.instances={k:v for k,v in d.instances.items() if set(v['operations'])<=ids}
-        keys={g.key for g in d.gates if g.kind=='Measure'};d.forced_outcomes={k:v for k,v in d.forced_outcomes.items() if k in keys}
+        keys={g.key for g in d.gates if g.kind in ('Measure','Reset')};d.forced_outcomes={k:v for k,v in d.forced_outcomes.items() if k in keys}
         d.outputs={k:v for k,v in d.outputs.items() if v['kind']!='measurement' or v['key'] in keys}
     def remove_gate(self):
         try:

@@ -88,6 +88,9 @@ def estimate(doc,rows,config=None,candidates=1,calibration=None):
     repeat=config.get('repetitions',1)
     if type(repeat)is not int or repeat<1:raise ResourceError('Positive repetition count required.')
     operations=rows*len(doc.gates)*repeat*candidates
+    from ..gate_catalog import extended
+    expanded_primitives=sum(len(g.compile(doc.qubits))+(1 if g.kind=='Reset' else 0) for g in doc.gates)*rows*repeat*candidates
+    expanded_events=sum((len(g.compile(doc.qubits))*2048+4096) for g in doc.gates if extended(g))*rows*repeat*candidates
     if operations>b.max_operations:raise ResourceError('Planned operations exceed the explicit max_operations budget.')
     if not 1<=doc.qubits<=62:raise ResourceError('State adapter supports integer indexing through 62 bits; allocation feasibility is checked separately.')
     if device!='CPU' and profile=='Full':raise ResourceError('Full compatibility recording uses the accepted CPU executor. Select Streaming/Training for GPU or Disk.')
@@ -98,11 +101,14 @@ def estimate(doc,rows,config=None,candidates=1,calibration=None):
     buffers=64*1024**2+b.chunk_bytes*8+b.record_chunk_bytes*2+observation*4+2048*min(b.max_pending_messages,operations)
     ram=buffers+(4*state if device=='CPU' else GiB if device=='GPU' else 0);vram=4*state+512*1024**2 if device=='GPU' else 0
     detail=(4096+observation)*operations if profile=='Streaming' else 2048*operations+4096*rows*candidates
+    detail+=expanded_events
     # Two alternating checkpoint generations, one live disk state and bounded chunks.
     temporary=(4*state if device=='Disk' else 3*state)*workers+2*b.record_chunk_bytes*workers
     permanent=detail+2*state*workers+1024**2
     if profile=='Full':ram+=max(4096,16*(4**doc.qubits))*operations+512*operations**2
     estimates=dict(ram_bytes=ram*workers,vram_bytes=vram*workers,temporary_disk_bytes=temporary,permanent_disk_bytes=permanent,state_bytes=state,selected_observation_bytes=observation,operations=operations,rows=rows,experiments=candidates,workers=workers,device=device,profile=profile)
+    estimates['compiled_primitive_upper_bound']=expanded_primitives
+    estimates['expanded_event_bytes']=expanded_events
     estimates['runtime_seconds']=None if calibration is None else operations*calibration['seconds_per_operation']
     estimates['runtime_scope']='Not predicted without matching calibration; recorded timings are hardware/workload dependent.' if calibration is None else 'Calibrated approximation, not a completion guarantee.'
     host=memory();free=disk_free(config.get('storage','.'));gpu=gpu_devices() if device=='GPU' else None;warnings=[]

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "baseline_commit": "1e80cde158aa5c902cbb1b397f7d239c632eafde",
+  "baseline_files_verified": 417,
+  "actual_beta1_scalable_checkpoint": true,
+  "actual_beta1_hybrid_checkpoint": true,
+  "final_vectors": "bitwise identical",
+  "authority_unchanged": true
+}

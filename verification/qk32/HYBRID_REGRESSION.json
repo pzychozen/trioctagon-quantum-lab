@@ -1,0 +1,223 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "positive",
+      "manual": null,
+      "target": 1,
+      "fidelity": 1.0000000000000018
+    },
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "positive",
+      "manual": "positive",
+      "target": 1,
+      "fidelity": 1.0000000000000018
+    },
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "positive",
+      "manual": "negative",
+      "target": 2,
+      "fidelity": 1.0000000000000018
+    },
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "negative",
+      "manual": null,
+      "target": 2,
+      "fidelity": 1.0000000000000018
+    },
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "negative",
+      "manual": "positive",
+      "target": 1,
+      "fidelity": 1.0000000000000018
+    },
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "negative",
+      "manual": "negative",
+      "target": 2,
+      "fidelity": 1.0000000000000018
+    },
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "zero",
+      "manual": null,
+      "target": 0,
+      "fidelity": 1.0000000000000002
+    },
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "zero",
+      "manual": "positive",
+      "target": 1,
+      "fidelity": 1.0000000000000018
+    },
+    {
+      "test": "H1 route preserves arbitrary amplitudes/phase",
+      "sign": "zero",
+      "manual": "negative",
+      "target": 2,
+      "fidelity": 1.0000000000000018
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "positive",
+      "branch": "00",
+      "corrected": false,
+      "fidelity": 0.9999999999999998,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "positive",
+      "branch": "00",
+      "corrected": true,
+      "fidelity": 0.9999999999999998,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "positive",
+      "branch": "01",
+      "corrected": false,
+      "fidelity": 0.31640431905785027,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "positive",
+      "branch": "01",
+      "corrected": true,
+      "fidelity": 0.9999999999999999,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "positive",
+      "branch": "10",
+      "corrected": false,
+      "fidelity": 0.15772644703565536,
+      "probability": 0.2500000000000004
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "positive",
+      "branch": "10",
+      "corrected": true,
+      "fidelity": 0.9999999999999999,
+      "probability": 0.2500000000000004
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "positive",
+      "branch": "11",
+      "corrected": false,
+      "fidelity": 0.5258692339064941,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "positive",
+      "branch": "11",
+      "corrected": true,
+      "fidelity": 0.9999999999999997,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 corrected vs uncorrected probability-weighted ensembles",
+      "sign": "positive",
+      "passed": true
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "negative",
+      "branch": "00",
+      "corrected": false,
+      "fidelity": 0.9999999999999998,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "negative",
+      "branch": "00",
+      "corrected": true,
+      "fidelity": 0.9999999999999998,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "negative",
+      "branch": "01",
+      "corrected": false,
+      "fidelity": 0.31640431905785027,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "negative",
+      "branch": "01",
+      "corrected": true,
+      "fidelity": 0.9999999999999999,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "negative",
+      "branch": "10",
+      "corrected": false,
+      "fidelity": 0.15772644703565536,
+      "probability": 0.2500000000000004
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "negative",
+      "branch": "10",
+      "corrected": true,
+      "fidelity": 0.9999999999999999,
+      "probability": 0.2500000000000004
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "negative",
+      "branch": "11",
+      "corrected": false,
+      "fidelity": 0.5258692339064941,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 controlled branch",
+      "sign": "negative",
+      "branch": "11",
+      "corrected": true,
+      "fidelity": 0.9999999999999997,
+      "probability": 0.2500000000000002
+    },
+    {
+      "test": "H2 corrected vs uncorrected probability-weighted ensembles",
+      "sign": "negative",
+      "passed": true
+    },
+    {
+      "test": "disconnected control",
+      "fidelity": 0.30142605468260975,
+      "skipped": 2
+    },
+    {
+      "test": "explicit simulator observable policy",
+      "passed": true
+    },
+    {
+      "test": "unlabelled state inspection rejected",
+      "passed": true
+    },
+    {
+      "test": "pending classical message continuation",
+      "passed": true
+    }
+  ]
+}

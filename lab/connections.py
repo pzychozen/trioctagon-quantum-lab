@@ -13,7 +13,7 @@ PORTS={'top.g0':(13,5),'top.g1':(17,12),'top.g2':(6,16),
        'bottom.g0':(1,15),'bottom.g1':(8,2),'bottom.g2':(14,9)}
 CAPS=('top','bottom')
 TYPES=('Basic','Core','Gap')
-INTERACTIONS=('CX','CZ','Phase')
+INTERACTIONS=('CX','CZ','Phase','SWAP','CH','CRx','CRy','CRz','CP','CCX','CSWAP','CCZ','Custom')
 
 @lru_cache(maxsize=1)
 def port_geometry():

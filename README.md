@@ -1,12 +1,18 @@
 # TriOctagon Quantum Lab
 
-**v0.2-beta.1 — stable quantum simulation, experimental native geometry and a GPU research observatory.**
+**v0.2-beta.2 — expanded quantum gates and editable circuit components.**
+
+[Download beta.2](https://github.com/pzychozen/trioctagon-quantum-lab/releases/tag/v0.2-beta.2) · [Publication status](QK32_REVIEW_STATUS.md)
+
+[New circuit guide](docs/QK32_GATE_GUIDE.md) · [Backend matrix](docs/QK32_CAPABILITIES.md) · [Verification](docs/QK32_VERIFICATION.md)
+
+Use the existing launcher and open **Circuit** for the expanded gates and editable templates. Native Lab adds **H6 Chiral circuit components**.
 
 [Install the beta](docs/beta/START_HERE.md) · [Research results and limits](docs/beta/RESEARCH.md) · [Verification](docs/beta/VERIFICATION.md) · [Licenses](LICENSE_SCOPE.md)
 
 | Choose | Windows launcher | Status |
 |---|---|---|
-| Quantum Lab | Launch Quantum Lab.cmd | Preserved v0.1 runtime |
+| Quantum Lab | Launch Quantum Lab.cmd | Expanded QK32 editor; original QK20 authority |
 | Native Lab | Launch Native Lab.cmd | Opt-in native and hybrid experiments |
 | Research Observatory | Launch Research Observatory.cmd | Opt-in bounded float64 NVIDIA GPU scanner |
 
@@ -18,8 +24,7 @@ The completed survey found no long-delay native memory advantage over its simple
 classical controls. The beta includes that negative result and the preserved numerical stop.
 
 The original [v0.1 release](https://github.com/pzychozen/trioctagon-quantum-lab/releases/tag/v0.1)
-remains available. Its runtime, tests and launchers are unchanged. The documentation
-below describes that retained quantum environment.
+remains available. QK32 changes isolated application adapters and the main editor; the original scientific authorities remain byte-identical. The documentation below is historical v0.1 context, supplemented by the QK32 guides above.
 
 ---
 

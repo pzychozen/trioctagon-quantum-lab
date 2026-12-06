@@ -7,7 +7,7 @@ from .architecture import wrap,validate,PORT_NAMES
 from lab.program_examples import blank,spec
 from lab.network import NetworkGate as Gate,Link
 
-NAMES=('H1 Chiral router','H2 Adaptive teleportation','H3 Recurrent hybrid','H4 Complex interference','H5 Multi-kernel feedback')
+NAMES=('H1 Chiral router','H2 Adaptive teleportation','H3 Recurrent hybrid','H4 Complex interference','H5 Multi-kernel feedback','H6 Chiral circuit components')
 def network(n=7,topology='ring',seed=3001,coupling=.15,kind='Basic'):
  d=wrap(make_example('Single kernel',seed));d['name']=f'{n}-kernel {topology}';base=copy.deepcopy(d['native']['nodes'][0]);rng=np.random.default_rng(seed);nodes=[]
  for i in range(n):
@@ -31,7 +31,15 @@ def hybrid_example(name=NAMES[0],sign='positive',manual=None,branch=None,correct
  d=wrap(make_example('Six-gap chirality' if name==NAMES[4] else 'Single kernel'));d['name']=name;d['native']['inputs']=[]
  d['native']['nodes'][0]['omega']=complex_pairs([.4,.3j,.2] if sign=='positive' else [.4,-.3j,.2] if sign=='negative' else [.4,.3,.2]);programs={};bridges=[];extra={};epochs=1
  selector=dict(kind='native_route',node='K0',output='chirality.z',choices=dict(positive='positive',negative='negative',zero='zero'),zero_tolerance=1e-12,manual=manual)
- if name==NAMES[0]:
+ if name==NAMES[5]:
+  from lab.circuit_library import gates
+  p=blank(3,name)
+  for a,b in ((0,1),(1,2)):p.add_connection('Basic',p.node_ids[a],p.node_ids[b])
+  for choice,component in [('positive','GHZ'),('negative','Bell'),('zero',None)]:
+   q=copy.deepcopy(p);q.gates=gates(component,range(3) if component=='GHZ' else (0,1)) if component else [Gate('P',(0,),angle=0.)]
+   programs[choice]=q.validate().external()
+  selector['kind']='native_operation';bridges=[selector];d['notes']='Native chirality selects GHZ (positive), Bell on Q0/Q1 (negative), or identity (zero). Classical software selection; no advantage claim.'
+ elif name==NAMES[0]:
   p=blank(3,name);p.initial_states={p.node_ids[0]:dict(theta_pi=.37,phi_pi=.23)}
   for target in (1,2):p.add_connection('Gap',p.node_ids[0],p.node_ids[target],'top.g'+str(target-1),'bottom.g0')
   p.selected_modules=[0,1,2];p.selected_pairs=[[0,1],[0,2]]

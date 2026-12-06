@@ -15,7 +15,7 @@ def validate_spec(spec,doc):
  if type(spec.get('epochs',1))is not int or not 1<=spec.get('epochs',1)<=4096:raise ValueError('Hybrid epoch budget is 1–4096; use bounded continuations')
  programs={k:ProgramDocument.from_external(v) for k,v in spec['programs'].items()};first=next(iter(programs.values()))
  def frame(d):
-  a=d.external();a.pop('schedule');a.pop('program');a['execution'].pop('name',None);a['execution'].pop('notes',None);a['execution'].pop('forced_outcomes',None);return a
+  a=d.external();a.pop('schedule');a.pop('program');a.pop('version');a['execution'].pop('name',None);a['execution'].pop('notes',None);a['execution'].pop('forced_outcomes',None);return a
  if any(frame(p)!=frame(first) for p in programs.values()):raise ValueError('Persistent programs must share preparation, quantum topology, seed and execution settings')
  nodes={n['id'] for n in doc['native']['nodes']};selectors=0
  for b in spec.get('bridges',[]):

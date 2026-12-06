@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-06",
+  "repository": "pzychozen/trioctagon-quantum-lab",
+  "version": "v0.2-beta.2",
+  "owner_authorization": "you can publish it",
+  "approved_review_zip": "QK32_CODEX_DELIVERY_2026-12-06.zip",
+  "approved_review_zip_sha256": "e353a829a675d0d4aa06469484ebb33a66aee985e4923fdb29e74d0bde5739de",
+  "approved_candidate_files": 478,
+  "unchanged_python_sources": 222,
+  "unchanged_protected_files": 150,
+  "scope": "Publish the completed QK32 delivery under existing scoped licenses. No scientific/runtime changes, history rewriting, visibility changes, or unrelated repository changes."
+}

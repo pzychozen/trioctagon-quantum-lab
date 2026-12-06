@@ -68,7 +68,7 @@ class SceneDocument(NetworkDocument):
         return dict(schema='trioctagon-network',version=2,
             nodes=[dict(id=x,type=self.node_types[i],position=self.positions[i],rotation_degrees=self.rotations[i],initial_state=self.initial_states.get(x),parameters=self.parameters.get(x,{})) for i,x in enumerate(ids)],
             topology=dict(quantum=[dict(source=ids[a],target=ids[b],rule=self.quantum_rule) for a,b in self.quantum_links],classical=[{**asdict(x),'source':ids[x.source],'target':ids[x.target]} for x in self.classical_links]),
-            schedule=[{**asdict(g),'targets':[ids[i] for i in g.targets]} for g in self.gates],
+            schedule=[{**__import__('lab.gate_catalog',fromlist=['gate_dict']).gate_dict(g),'targets':[ids[i] for i in g.targets]} for g in self.gates],
             groups=copy.deepcopy(self.groups),execution=settings,layout=dict(arrangement=self.arrangement,camera=self.camera),next_node_id=self.next_node_id)
     def save(self,path):Path(path).write_text(json.dumps(self.external(),indent=2,allow_nan=False)+'\n',encoding='utf-8')
     @classmethod
@@ -106,7 +106,7 @@ class SceneDocument(NetworkDocument):
         removed=set(indices)
         if len(removed)>=self.qubits:raise ValueError('Retain at least one module.')
         keep=[i for i in range(self.qubits) if i not in removed];mapping={old:new for new,old in enumerate(keep)};ids={self.node_ids[i] for i in removed}
-        lost_keys={g.key for g in self.gates if g.kind=='Measure' and any(q in removed for q in g.targets)}
+        lost_keys={g.key for g in self.gates if g.kind in ('Measure','Reset') and any(q in removed for q in g.targets)}
         self.gates=[NetworkGate(**{**asdict(g),'targets':tuple(mapping[q] for q in g.targets)}) for g in self.gates if not any(q in removed for q in g.targets) and g.condition_key not in lost_keys and not (g.kind in ('Send','Await') and g.key in lost_keys)]
         self.forced_outcomes={k:v for k,v in self.forced_outcomes.items() if k not in lost_keys}
         self.quantum_links=[[mapping[a],mapping[b]] for a,b in self.quantum_links if a not in removed and b not in removed]

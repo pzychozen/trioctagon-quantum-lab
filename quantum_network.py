@@ -76,7 +76,7 @@ class PersistentSession:
         call=len(self.invocations)+1;mapping={};forced={};opmap=[]
         for i,g in enumerate(gates):
             original=g.operation_id or f'extra-{i}';g.operation_id=f'call-{call}/{original}';opmap.append(dict(definition=original,execution=g.operation_id))
-            if g.kind=='Measure':
+            if g.kind in ('Measure','Reset'):
                 local=g.key
                 if local in mapping:raise ValueError('Measurement keys must be unique inside an invocation.')
                 mapping[local]=f'c{call:03}m{i:03}';g.key=mapping[local]

@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "600 measurement/message invocations bounded": {
+      "bytes_read": 0,
+      "bytes_written": 0,
+      "checkpoint_seconds": 0.22867589999805205,
+      "checkpoint_writes": 11,
+      "device": "CPU",
+      "device_state_bytes": 0,
+      "diagnostic_observation_seconds": 0.01760650024516508,
+      "execution_seconds": 0.17982339989976026,
+      "explicit_host_buffer_bound_bytes": 8388608,
+      "gate_seconds": 0.06970290021854453,
+      "host_device_transfer_bytes": 0,
+      "host_state_and_tensor_working_bound_bytes": 256,
+      "maximum_causal_items": 6,
+      "observation_seconds": 0.020412900194060057,
+      "peak_rss_bytes": 50958336,
+      "rss_bytes": 49229824,
+      "state_bytes": 64
+    },
+    "causal replay": {
+      "events": 4802,
+      "exact_source_bytes": true,
+      "mode": "exact-source",
+      "passed": true,
+      "profile": "Training",
+      "scope": "Architecture, recorded configuration, software identity, journal anchors, initialization and retained deterministic events verified. Numerical mode explicitly permits changed data bytes; performance/readout prediction fields excluded."
+    },
+    "complete 22-qubit budgeted GHZ": {
+      "bytes_read": 0,
+      "bytes_written": 0,
+      "checkpoint_seconds": 0.21263709999038838,
+      "checkpoint_writes": 2,
+      "device": "CPU",
+      "device_state_bytes": 0,
+      "diagnostic_observation_seconds": 0.17055249999975786,
+      "execution_seconds": 7.6817528000392485,
+      "explicit_host_buffer_bound_bytes": 524288,
+      "gate_seconds": 7.677385099843377,
+      "host_device_transfer_bytes": 0,
+      "host_state_and_tensor_working_bound_bytes": 268435456,
+      "maximum_causal_items": 0,
+      "observation_seconds": 0.1703471000364516,
+      "peak_rss_bytes": 251990016,
+      "rss_bytes": 117653504,
+      "state_bytes": 67108864
+    },
+    "independent campaign resumes after cancellation": true,
+    "unexpected device failure cannot claim completion": true
+  },
+  "passed": true
+}

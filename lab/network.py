@@ -33,6 +33,8 @@ class NetworkGate(Gate):
     operation_id:str=''
     def compile(self,n):
         if self.kind in SPECIAL:
+            from .gate_catalog import extended
+            if extended(self):raise ValueError('Communication/disturbance operations do not accept adjoints, custom matrices, U parameters or composite route maps.')
             count=2 if self.kind=='Send' else 1
             if len(self.targets)!=count or len(set(self.targets))!=count or any(type(q) is not int or not 0<=q<n for q in self.targets):
                 raise ValueError(self.kind+' has invalid module targets.')
@@ -97,7 +99,7 @@ class NetworkDocument:
             g.compile(n)
             if g.route and not hasattr(self,'connections'):raise ValueError('Explicit routes require a version-3 connection document.')
             if g.condition_key and (g.condition_key not in known or g.condition_value not in (0,1)):raise ValueError('Condition must refer to an earlier measurement and bit 0 or 1.')
-            if g.kind=='Measure':
+            if g.kind in ('Measure','Reset'):
                 if not isinstance(g.key,str) or not g.key.isidentifier() or len(g.key)>16 or g.key in known or g.condition_key:raise ValueError('Measurement keys must be unique identifiers (max 16 characters).')
                 known.add(g.key)
             if g.kind in ('Send','Await') and g.key not in known:raise ValueError('Message key must refer to an earlier measurement.')
@@ -221,6 +223,12 @@ class NetworkSession:
                     self.reason='Condition false' if self.skipped else ''
                     self.communication=dict(key=g.condition_key,destination_modules=list(g.targets),received_values=values,required_value=str(g.condition_value),correction_applied=not self.skipped,wait_duration=self.wait_time)
                     self._event('conditional',key=g.condition_key,targets=list(g.targets),applied=not self.skipped,received_values=values)
+            from .gate_catalog import extended
+            if not self.skipped and extended(g):
+                from .composite import execute_network
+                execute_network(self,g)
+                self.index+=1;self.elapsed+=time.perf_counter()-started
+                return self._record()
             chosen=None
             if self.routing is not None and g.kind in ('CX','CZ','Phase'):
                 if self.skipped:self.route_decision=dict(status='skipped',requested=g.route or 'Auto',reason=self.reason,policy_before=self.routing.snapshot(),policy_after=self.routing.snapshot())

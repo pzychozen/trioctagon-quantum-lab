@@ -1,0 +1,274 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "name": "Interacting reservoir",
+      "device": "CPU",
+      "operations": 10,
+      "error": 0.0
+    },
+    {
+      "name": "Interacting reservoir",
+      "device": "Disk",
+      "operations": 10,
+      "error": 2.3797978365217737e-16
+    },
+    {
+      "name": "Interacting reservoir",
+      "device": "GPU",
+      "operations": 10,
+      "error": 2.3797978365217737e-16
+    },
+    {
+      "name": "Repeated measurement feedback",
+      "device": "CPU",
+      "operations": 8,
+      "error": 0.0
+    },
+    {
+      "name": "Repeated measurement feedback",
+      "device": "Disk",
+      "operations": 8,
+      "error": 0.0
+    },
+    {
+      "name": "Repeated measurement feedback",
+      "device": "GPU",
+      "operations": 8,
+      "error": 0.0
+    },
+    {
+      "name": "Transfer through intermediates — Corrected / connected",
+      "device": "CPU",
+      "operations": 30,
+      "error": 0.0
+    },
+    {
+      "name": "Transfer through intermediates — Corrected / connected",
+      "device": "Disk",
+      "operations": 30,
+      "error": 1.5671457702085673e-15
+    },
+    {
+      "name": "Transfer through intermediates — Corrected / connected",
+      "device": "GPU",
+      "operations": 30,
+      "error": 1.5671457702085673e-15
+    },
+    {
+      "name": "Teleportation — Corrected / connected",
+      "device": "CPU",
+      "operations": 22,
+      "error": 0.0
+    },
+    {
+      "name": "Teleportation — Corrected / connected",
+      "device": "Disk",
+      "operations": 22,
+      "error": 3.7238012298709097e-16
+    },
+    {
+      "name": "Teleportation — Corrected / connected",
+      "device": "GPU",
+      "operations": 22,
+      "error": 4.47545209131181e-16
+    },
+    {
+      "name": "Entanglement swapping — Corrected / connected",
+      "device": "CPU",
+      "operations": 26,
+      "error": 1.1102230246251565e-16
+    },
+    {
+      "name": "Entanglement swapping — Corrected / connected",
+      "device": "Disk",
+      "operations": 26,
+      "error": 2.0547460089478099e-16
+    },
+    {
+      "name": "Entanglement swapping — Corrected / connected",
+      "device": "GPU",
+      "operations": 26,
+      "error": 2.0547460089478099e-16
+    },
+    {
+      "name": "Sequential teleportation — Corrected / connected",
+      "device": "CPU",
+      "operations": 44,
+      "error": 3.2368285245694683e-16
+    },
+    {
+      "name": "Sequential teleportation — Corrected / connected",
+      "device": "Disk",
+      "operations": 44,
+      "error": 5.661048867003677e-16
+    },
+    {
+      "name": "Sequential teleportation — Corrected / connected",
+      "device": "GPU",
+      "operations": 44,
+      "error": 6.106226635438361e-16
+    },
+    {
+      "name": "Localized phase disturbance — Corrected / connected",
+      "device": "CPU",
+      "operations": 18,
+      "error": 0.0
+    },
+    {
+      "name": "Localized phase disturbance — Corrected / connected",
+      "device": "Disk",
+      "operations": 18,
+      "error": 3.736409490631574e-16
+    },
+    {
+      "name": "Localized phase disturbance — Corrected / connected",
+      "device": "GPU",
+      "operations": 18,
+      "error": 3.736409490631574e-16
+    },
+    {
+      "name": "Six-module GHZ — Corrected / connected",
+      "device": "CPU",
+      "operations": 12,
+      "error": 0.0
+    },
+    {
+      "name": "Six-module GHZ — Corrected / connected",
+      "device": "Disk",
+      "operations": 12,
+      "error": 6.69553639513796e-16
+    },
+    {
+      "name": "Six-module GHZ — Corrected / connected",
+      "device": "GPU",
+      "operations": 12,
+      "error": 6.69553639513796e-16
+    },
+    {
+      "name": "Opposite cyclic directions",
+      "device": "CPU",
+      "operations": 14,
+      "error": 0.0
+    },
+    {
+      "name": "Opposite cyclic directions",
+      "device": "Disk",
+      "operations": 14,
+      "error": 2.5476231888929306e-16
+    },
+    {
+      "name": "Opposite cyclic directions",
+      "device": "GPU",
+      "operations": 14,
+      "error": 2.5476231888929306e-16
+    },
+    {
+      "name": "Bottom cyclic direction",
+      "device": "CPU",
+      "operations": 14,
+      "error": 0.0
+    },
+    {
+      "name": "Bottom cyclic direction",
+      "device": "Disk",
+      "operations": 14,
+      "error": 2.5476231888929306e-16
+    },
+    {
+      "name": "Bottom cyclic direction",
+      "device": "GPU",
+      "operations": 14,
+      "error": 2.5476231888929306e-16
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 00",
+      "device": "CPU",
+      "operations": 11,
+      "error": 1.1102230246251565e-16
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 00",
+      "device": "Disk",
+      "operations": 11,
+      "error": 2.042792590596499e-16
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 00",
+      "device": "GPU",
+      "operations": 11,
+      "error": 2.042792590596499e-16
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 01",
+      "device": "CPU",
+      "operations": 11,
+      "error": 0.0
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 01",
+      "device": "Disk",
+      "operations": 11,
+      "error": 2.0014830212433607e-16
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 01",
+      "device": "GPU",
+      "operations": 11,
+      "error": 2.0014830212433607e-16
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 10",
+      "device": "CPU",
+      "operations": 11,
+      "error": 0.0
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 10",
+      "device": "Disk",
+      "operations": 11,
+      "error": 6.961688801539572e-17
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 10",
+      "device": "GPU",
+      "operations": 11,
+      "error": 6.961688801539572e-17
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 11",
+      "device": "CPU",
+      "operations": 11,
+      "error": 0.0
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 11",
+      "device": "Disk",
+      "operations": 11,
+      "error": 2.2512253962382407e-16
+    },
+    {
+      "name": "Teleportation — Corrected / connected forced 11",
+      "device": "GPU",
+      "operations": 11,
+      "error": 2.2887833992611187e-16
+    }
+  ],
+  "maximum_state_entry_error": 1.5671457702085673e-15,
+  "checkpoint_pending_message": true,
+  "checkpoint_routing": true,
+  "forced_teleportation_branches": 4,
+  "gpu": {
+    "available": true,
+    "devices": [
+      {
+        "id": 0,
+        "name": "NVIDIA GeForce RTX 4090",
+        "free_bytes": 24146608128,
+        "total_bytes": 25756696576,
+        "compute_capability": "8.9"
+      }
+    ],
+    "cupy_version": "14.2.0"
+  }
+}

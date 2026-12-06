@@ -51,7 +51,7 @@ class ProgramDocument(ConnectionDocument):
                 if not -1000<=lo<=default<=hi<=1000 or not isinstance(spec['targets'],list) or not 1<=len(spec['targets'])<=16:raise ValueError('Invalid binding bounds/default or target count.')
                 for target in spec['targets']:
                     if target.get('kind')=='angle' and set(target)=={'kind','operation'}:
-                        if target['operation'] not in ops or ops[target['operation']].kind not in ('Rx','Ry','Rz','Phase','Disturb'):raise ValueError('Angle binding requires a supported rotation/interaction operation.')
+                        if target['operation'] not in ops or ops[target['operation']].kind not in __import__('lab.gate_catalog',fromlist=['ANGLE_GATES']).ANGLE_GATES:raise ValueError('Angle binding requires a supported rotation/interaction operation.')
                         key=('angle',target['operation'])
                     elif target.get('kind')=='preparation' and set(target)=={'kind','node','field'}:
                         if target['node'] not in self.node_ids or target['field'] not in ('theta_pi','phi_pi'):raise ValueError('Invalid preparation target.')
@@ -78,12 +78,12 @@ class ProgramDocument(ConnectionDocument):
         if isinstance(doc,cls):return copy.deepcopy(doc).validate()
         base=ConnectionDocument.from_network(doc);return cls(**copy.deepcopy(vars(base))).validate()
     def external(self):
-        data=super().external();data['version']=4
+        data=super().external();data['version']=5 if any(__import__('lab.gate_catalog',fromlist=['extended']).extended(g) for g in self.gates) else 4
         data['program']={k:copy.deepcopy(getattr(self,k)) for k in ('inputs','parameters_bindings','outputs','instances','recording_profile','selected_modules','selected_pairs','max_operations','max_invocations','next_operation_id')}
         return data
     @classmethod
     def from_external(cls,data):
-        if data.get('version')!=4:return cls.from_network(ConnectionDocument.from_external(data))
+        if data.get('version') not in (4,5):return cls.from_network(ConnectionDocument.from_external(data))
         data=copy.deepcopy(data);program=data.pop('program');data['version']=3
         schedule=data['schedule'];forced=data['execution']['forced_outcomes'];data['schedule']=[];data['execution']['forced_outcomes']={}
         base=ConnectionDocument.from_external(data);index={n:i for i,n in enumerate(base.node_ids)}
@@ -94,11 +94,11 @@ class ProgramDocument(ConnectionDocument):
         path=Path(path)
         if path.stat().st_size>2_000_000:raise ValueError('Architecture exceeds 2 MB.')
         data=json.loads(path.read_text(encoding='utf-8'))
-        if data.get('version')==4:return cls.from_external(data)
+        if data.get('version') in (4,5):return cls.from_external(data)
         return cls.from_network(ConnectionDocument.load(path))
     def delete_nodes(self,indices):
         # Remove bindings/outputs of removed operations/nodes explicitly with the architecture.
-        removed={self.node_ids[i] for i in indices};lost_keys={g.key for g in self.gates if g.kind=='Measure' and any(q in indices for q in g.targets)}
+        removed={self.node_ids[i] for i in indices};lost_keys={g.key for g in self.gates if g.kind in ('Measure','Reset') and any(q in indices for q in g.targets)}
         lost_ops={g.operation_id for g in self.gates if any(q in indices for q in g.targets) or g.condition_key in lost_keys or g.kind in ('Send','Await') and g.key in lost_keys}
         for table in (self.inputs,self.parameters_bindings):
             for name in list(table):

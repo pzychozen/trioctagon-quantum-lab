@@ -1,0 +1,28 @@
+{
+  "checks": [
+    "Quota scan tolerates a deleted SQLite journal",
+    "Original completes",
+    "Exact-source replay",
+    "Changed CSV bytes rejected even with identical rows",
+    "Explicit numerical-equivalence mode labels changed bytes",
+    "architecture tampering rejected",
+    "configuration tampering rejected",
+    "Missing head chunk rejected",
+    "Missing middle chunk rejected",
+    "Missing tail chunk rejected",
+    "Rolled-back commit cannot pass completion replay",
+    "Uncommitted tails explicitly reported and preserved",
+    "Duplicate JSON keys rejected",
+    "Imported authorization stripped",
+    "Imported authorization cannot suppress local warning",
+    "Explicit current-user authorization works",
+    "Concurrent controller rejected",
+    "Released controller can restart",
+    "Extensionless original Apache license included",
+    "Cgroup v2 ancestor capacity and fractional CPU quota",
+    "Cgroup v1 capacity",
+    "Address/data limits and affinity further constrain capacity"
+  ],
+  "passed": true,
+  "scope": "Windows execution plus Linux cgroup fixtures; not a live Linux-server claim."
+}

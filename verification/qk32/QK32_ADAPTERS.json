@@ -1,0 +1,1048 @@
+{
+  "passed": true,
+  "gates": [
+    {
+      "gate": "S",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 1,
+      "interactions": 0,
+      "model_duration": 1.0,
+      "control_action": 0.7853981633974483
+    },
+    {
+      "gate": "Sdg",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 1,
+      "interactions": 0,
+      "model_duration": 1.0,
+      "control_action": 0.7853981633974483
+    },
+    {
+      "gate": "T",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 1,
+      "interactions": 0,
+      "model_duration": 1.0,
+      "control_action": 0.39269908169872414
+    },
+    {
+      "gate": "Tdg",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 1,
+      "interactions": 0,
+      "model_duration": 1.0,
+      "control_action": 0.39269908169872414
+    },
+    {
+      "gate": "P",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 1,
+      "interactions": 0,
+      "model_duration": 1.0,
+      "control_action": 0.5811946409141118
+    },
+    {
+      "gate": "SWAP",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 21,
+      "interactions": 3,
+      "model_duration": 21.0,
+      "control_action": 23.561944901923454
+    },
+    {
+      "gate": "CH",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 5,
+      "interactions": 1,
+      "model_duration": 5.0,
+      "control_action": 3.9269908169872414
+    },
+    {
+      "gate": "CRx",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 20,
+      "interactions": 2,
+      "model_duration": 20.0,
+      "control_action": 21.00154688924777
+    },
+    {
+      "gate": "CRy",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 16,
+      "interactions": 2,
+      "model_duration": 16.0,
+      "control_action": 16.289157908863082
+    },
+    {
+      "gate": "CRz",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 16,
+      "interactions": 2,
+      "model_duration": 16.0,
+      "control_action": 16.289157908863082
+    },
+    {
+      "gate": "CP",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 3,
+      "interactions": 1,
+      "model_duration": 3.0,
+      "control_action": 1.1623892818282235
+    },
+    {
+      "gate": "CCX",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 53,
+      "interactions": 6,
+      "model_duration": 53.0,
+      "control_action": 54.58517235612264
+    },
+    {
+      "gate": "CSWAP",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 67,
+      "interactions": 8,
+      "model_duration": 67.0,
+      "control_action": 70.29313562407158
+    },
+    {
+      "gate": "CCZ",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 57,
+      "interactions": 6,
+      "model_duration": 57.0,
+      "control_action": 59.29756133650733
+    },
+    {
+      "gate": "U",
+      "backends": [
+        "CPU",
+        "GPU",
+        "Disk",
+        "Aer MPS",
+        "Qiskit",
+        "QASM3",
+        "QK20 geometry"
+      ],
+      "primitive_count": 3,
+      "interactions": 0,
+      "model_duration": 3.0,
+      "control_action": 1.1152653920243765
+    }
+  ],
+  "max_phase_aligned_error": 6.206335383118183e-16,
+  "seconds": 4.731719199975487,
+  "reset_devices": [
+    "CPU",
+    "GPU",
+    "Disk",
+    "Aer MPS",
+    "Aer density"
+  ],
+  "reset_shots": 8192,
+  "hybrid": [
+    {
+      "sign": "positive",
+      "selected": "positive",
+      "events": [
+        {
+          "engine": "quantum",
+          "native_tick": 0,
+          "epoch": 0,
+          "kind": "initialize",
+          "inputs": {},
+          "parameters": {},
+          "preparation": {
+            "requested_inputs": {},
+            "effective_inputs": {},
+            "requested_parameters": {},
+            "effective_parameters": {},
+            "operation_values": [
+              {
+                "field": "op-0.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-1.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-2.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              }
+            ]
+          },
+          "state": {
+            "operation": 0,
+            "model_time": 0.0,
+            "branch_probability": 1.0,
+            "branch_log_probability": 0.0,
+            "policy": {},
+            "pending_messages": 0,
+            "state_bytes": 128,
+            "leakage": 0.0,
+            "scope": "Exact conditional logical state; no geometric noise or erasure sector."
+          }
+        },
+        {
+          "engine": "bridge",
+          "kind": "native_operation",
+          "epoch": 1,
+          "native_tick": 1,
+          "quantum_time": 0.0,
+          "value": 0.051164182334699645,
+          "sign": "positive",
+          "program": "positive",
+          "manual": null
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "invocation",
+          "id": "call-1",
+          "start": 0,
+          "inputs": {},
+          "parameters": {},
+          "quantization": {
+            "requested_inputs": {},
+            "effective_inputs": {},
+            "requested_parameters": {},
+            "effective_parameters": {},
+            "operation_values": [
+              {
+                "field": "op-0.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-1.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-2.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              }
+            ]
+          },
+          "gates": [
+            {
+              "kind": "H",
+              "targets": [
+                0
+              ],
+              "angle": 0.5,
+              "duration": 1.0,
+              "key": "m",
+              "condition_key": "",
+              "condition_value": 1,
+              "phi": 0.0,
+              "lam": 0.0,
+              "adjoint": false,
+              "matrix": [],
+              "routes": {},
+              "route": "",
+              "operation_id": "call-1/op-0"
+            },
+            {
+              "kind": "CX",
+              "targets": [
+                0,
+                1
+              ],
+              "angle": 0.5,
+              "duration": 1.0,
+              "key": "m",
+              "condition_key": "",
+              "condition_value": 1,
+              "phi": 0.0,
+              "lam": 0.0,
+              "adjoint": false,
+              "matrix": [],
+              "routes": {},
+              "route": "",
+              "operation_id": "call-1/op-1"
+            },
+            {
+              "kind": "CX",
+              "targets": [
+                1,
+                2
+              ],
+              "angle": 0.5,
+              "duration": 1.0,
+              "key": "m",
+              "condition_key": "",
+              "condition_value": 1,
+              "phi": 0.0,
+              "lam": 0.0,
+              "adjoint": false,
+              "matrix": [],
+              "routes": {},
+              "route": "",
+              "operation_id": "call-1/op-2"
+            }
+          ],
+          "measurement_scope": {},
+          "rng_before": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 251166090600823187151117637011114613654,
+              "inc": 63109255541229651614859716675719115327
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "operation",
+          "number": 1,
+          "call": "call-1",
+          "operation": {
+            "kind": "H",
+            "targets": [
+              0
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "phi": 0.0,
+            "lam": 0.0,
+            "adjoint": false,
+            "matrix": [],
+            "routes": {},
+            "route": "",
+            "operation_id": "call-1/op-0"
+          },
+          "skipped": false,
+          "reason": "",
+          "events": [],
+          "route": null,
+          "policy": {},
+          "model_time": 2.0,
+          "branch_probability": 1.0,
+          "branch_log_probability": 0.0
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "operation",
+          "number": 2,
+          "call": "call-1",
+          "operation": {
+            "kind": "CX",
+            "targets": [
+              0,
+              1
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "phi": 0.0,
+            "lam": 0.0,
+            "adjoint": false,
+            "matrix": [],
+            "routes": {},
+            "route": "",
+            "operation_id": "call-1/op-1"
+          },
+          "skipped": false,
+          "reason": "",
+          "events": [
+            {
+              "kind": "quantum_route",
+              "operation": 2,
+              "model_time": 9.0,
+              "connection_id": "connection-0",
+              "connection_type": "Basic"
+            }
+          ],
+          "route": {
+            "operation": 2,
+            "model_time": 2.0,
+            "requested": "Auto",
+            "eligible": [
+              "connection-0"
+            ],
+            "policy_before": {},
+            "status": "executed",
+            "connection": {
+              "id": "connection-0",
+              "kind": "Basic",
+              "source": "node-0",
+              "target": "node-1",
+              "source_port": null,
+              "target_port": null,
+              "enabled": true,
+              "rule": "declared-gates",
+              "config": {}
+            },
+            "completed_time": 9.0,
+            "policy_after": {},
+            "transitions": []
+          },
+          "policy": {},
+          "model_time": 9.0,
+          "branch_probability": 1.0,
+          "branch_log_probability": 0.0
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "operation",
+          "number": 3,
+          "call": "call-1",
+          "operation": {
+            "kind": "CX",
+            "targets": [
+              1,
+              2
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "phi": 0.0,
+            "lam": 0.0,
+            "adjoint": false,
+            "matrix": [],
+            "routes": {},
+            "route": "",
+            "operation_id": "call-1/op-2"
+          },
+          "skipped": false,
+          "reason": "",
+          "events": [
+            {
+              "kind": "quantum_route",
+              "operation": 3,
+              "model_time": 16.0,
+              "connection_id": "connection-1",
+              "connection_type": "Basic"
+            }
+          ],
+          "route": {
+            "operation": 3,
+            "model_time": 9.0,
+            "requested": "Auto",
+            "eligible": [
+              "connection-1"
+            ],
+            "policy_before": {},
+            "status": "executed",
+            "connection": {
+              "id": "connection-1",
+              "kind": "Basic",
+              "source": "node-1",
+              "target": "node-2",
+              "source_port": null,
+              "target_port": null,
+              "enabled": true,
+              "rule": "declared-gates",
+              "config": {}
+            },
+            "completed_time": 16.0,
+            "policy_after": {},
+            "transitions": []
+          },
+          "policy": {},
+          "model_time": 16.0,
+          "branch_probability": 1.0,
+          "branch_log_probability": 0.0
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "invocation_end",
+          "id": "call-1",
+          "operation": 3,
+          "rng_after": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 251166090600823187151117637011114613654,
+              "inc": 63109255541229651614859716675719115327
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        }
+      ]
+    },
+    {
+      "sign": "negative",
+      "selected": "negative",
+      "events": [
+        {
+          "engine": "quantum",
+          "native_tick": 0,
+          "epoch": 0,
+          "kind": "initialize",
+          "inputs": {},
+          "parameters": {},
+          "preparation": {
+            "requested_inputs": {},
+            "effective_inputs": {},
+            "requested_parameters": {},
+            "effective_parameters": {},
+            "operation_values": [
+              {
+                "field": "op-0.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-1.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-2.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              }
+            ]
+          },
+          "state": {
+            "operation": 0,
+            "model_time": 0.0,
+            "branch_probability": 1.0,
+            "branch_log_probability": 0.0,
+            "policy": {},
+            "pending_messages": 0,
+            "state_bytes": 128,
+            "leakage": 0.0,
+            "scope": "Exact conditional logical state; no geometric noise or erasure sector."
+          }
+        },
+        {
+          "engine": "bridge",
+          "kind": "native_operation",
+          "epoch": 1,
+          "native_tick": 1,
+          "quantum_time": 0.0,
+          "value": -0.051164182334699645,
+          "sign": "negative",
+          "program": "negative",
+          "manual": null
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "invocation",
+          "id": "call-1",
+          "start": 0,
+          "inputs": {},
+          "parameters": {},
+          "quantization": {
+            "requested_inputs": {},
+            "effective_inputs": {},
+            "requested_parameters": {},
+            "effective_parameters": {},
+            "operation_values": [
+              {
+                "field": "op-0.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-1.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              }
+            ]
+          },
+          "gates": [
+            {
+              "kind": "H",
+              "targets": [
+                0
+              ],
+              "angle": 0.5,
+              "duration": 1.0,
+              "key": "m",
+              "condition_key": "",
+              "condition_value": 1,
+              "phi": 0.0,
+              "lam": 0.0,
+              "adjoint": false,
+              "matrix": [],
+              "routes": {},
+              "route": "",
+              "operation_id": "call-1/op-0"
+            },
+            {
+              "kind": "CX",
+              "targets": [
+                0,
+                1
+              ],
+              "angle": 0.5,
+              "duration": 1.0,
+              "key": "m",
+              "condition_key": "",
+              "condition_value": 1,
+              "phi": 0.0,
+              "lam": 0.0,
+              "adjoint": false,
+              "matrix": [],
+              "routes": {},
+              "route": "",
+              "operation_id": "call-1/op-1"
+            }
+          ],
+          "measurement_scope": {},
+          "rng_before": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 251166090600823187151117637011114613654,
+              "inc": 63109255541229651614859716675719115327
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "operation",
+          "number": 1,
+          "call": "call-1",
+          "operation": {
+            "kind": "H",
+            "targets": [
+              0
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "phi": 0.0,
+            "lam": 0.0,
+            "adjoint": false,
+            "matrix": [],
+            "routes": {},
+            "route": "",
+            "operation_id": "call-1/op-0"
+          },
+          "skipped": false,
+          "reason": "",
+          "events": [],
+          "route": null,
+          "policy": {},
+          "model_time": 2.0,
+          "branch_probability": 1.0,
+          "branch_log_probability": 0.0
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "operation",
+          "number": 2,
+          "call": "call-1",
+          "operation": {
+            "kind": "CX",
+            "targets": [
+              0,
+              1
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "phi": 0.0,
+            "lam": 0.0,
+            "adjoint": false,
+            "matrix": [],
+            "routes": {},
+            "route": "",
+            "operation_id": "call-1/op-1"
+          },
+          "skipped": false,
+          "reason": "",
+          "events": [
+            {
+              "kind": "quantum_route",
+              "operation": 2,
+              "model_time": 9.0,
+              "connection_id": "connection-0",
+              "connection_type": "Basic"
+            }
+          ],
+          "route": {
+            "operation": 2,
+            "model_time": 2.0,
+            "requested": "Auto",
+            "eligible": [
+              "connection-0"
+            ],
+            "policy_before": {},
+            "status": "executed",
+            "connection": {
+              "id": "connection-0",
+              "kind": "Basic",
+              "source": "node-0",
+              "target": "node-1",
+              "source_port": null,
+              "target_port": null,
+              "enabled": true,
+              "rule": "declared-gates",
+              "config": {}
+            },
+            "completed_time": 9.0,
+            "policy_after": {},
+            "transitions": []
+          },
+          "policy": {},
+          "model_time": 9.0,
+          "branch_probability": 1.0,
+          "branch_log_probability": 0.0
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "invocation_end",
+          "id": "call-1",
+          "operation": 2,
+          "rng_after": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 251166090600823187151117637011114613654,
+              "inc": 63109255541229651614859716675719115327
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        }
+      ]
+    },
+    {
+      "sign": "zero",
+      "selected": "zero",
+      "events": [
+        {
+          "engine": "quantum",
+          "native_tick": 0,
+          "epoch": 0,
+          "kind": "initialize",
+          "inputs": {},
+          "parameters": {},
+          "preparation": {
+            "requested_inputs": {},
+            "effective_inputs": {},
+            "requested_parameters": {},
+            "effective_parameters": {},
+            "operation_values": [
+              {
+                "field": "op-0.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-1.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              },
+              {
+                "field": "op-2.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              }
+            ]
+          },
+          "state": {
+            "operation": 0,
+            "model_time": 0.0,
+            "branch_probability": 1.0,
+            "branch_log_probability": 0.0,
+            "policy": {},
+            "pending_messages": 0,
+            "state_bytes": 128,
+            "leakage": 0.0,
+            "scope": "Exact conditional logical state; no geometric noise or erasure sector."
+          }
+        },
+        {
+          "engine": "bridge",
+          "kind": "native_operation",
+          "epoch": 1,
+          "native_tick": 1,
+          "quantum_time": 0.0,
+          "value": 0.0,
+          "sign": "zero",
+          "program": "zero",
+          "manual": null
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "invocation",
+          "id": "call-1",
+          "start": 0,
+          "inputs": {},
+          "parameters": {},
+          "quantization": {
+            "requested_inputs": {},
+            "effective_inputs": {},
+            "requested_parameters": {},
+            "effective_parameters": {},
+            "operation_values": [
+              {
+                "field": "op-0.duration",
+                "domain": "durations",
+                "requested": 1.0,
+                "effective": 1.0
+              }
+            ]
+          },
+          "gates": [
+            {
+              "kind": "P",
+              "targets": [
+                0
+              ],
+              "angle": 0.0,
+              "duration": 1.0,
+              "key": "m",
+              "condition_key": "",
+              "condition_value": 1,
+              "phi": 0.0,
+              "lam": 0.0,
+              "adjoint": false,
+              "matrix": [],
+              "routes": {},
+              "route": "",
+              "operation_id": "call-1/op-0"
+            }
+          ],
+          "measurement_scope": {},
+          "rng_before": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 251166090600823187151117637011114613654,
+              "inc": 63109255541229651614859716675719115327
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "operation",
+          "number": 1,
+          "call": "call-1",
+          "operation": {
+            "kind": "P",
+            "targets": [
+              0
+            ],
+            "angle": 0.0,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "phi": 0.0,
+            "lam": 0.0,
+            "adjoint": false,
+            "matrix": [],
+            "routes": {},
+            "route": "",
+            "operation_id": "call-1/op-0"
+          },
+          "skipped": false,
+          "reason": "",
+          "events": [
+            {
+              "kind": "primitive",
+              "operation": 1,
+              "model_time": 1.0,
+              "primitive_index": 0,
+              "control": {
+                "kind": "Z",
+                "targets": [
+                  0
+                ],
+                "angle": 0.0,
+                "duration": 1.0
+              }
+            }
+          ],
+          "route": null,
+          "policy": {},
+          "model_time": 1.0,
+          "branch_probability": 1.0,
+          "branch_log_probability": 0.0
+        },
+        {
+          "engine": "quantum",
+          "native_tick": 1,
+          "epoch": 1,
+          "kind": "invocation_end",
+          "id": "call-1",
+          "operation": 1,
+          "rng_after": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 251166090600823187151117637011114613654,
+              "inc": 63109255541229651614859716675719115327
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        }
+      ]
+    }
+  ],
+  "noise": "Five expanded gates under original symmetric noise",
+  "scope": "Bounded engineering verification; no new research campaign"
+}

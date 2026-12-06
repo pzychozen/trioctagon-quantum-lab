@@ -18,7 +18,7 @@ class ComputingLab(ResearchLab):
     def __init__(self,root):
         self.compute_future=None;self.compute_cancel=threading.Event();self.compute_queue=queue.Queue(maxsize=8);self.compute_last=None;self.compute_result=None
         self.compute_retry=None
-        super().__init__(root);root.title('TriOctagon Quantum Lab — Production Candidate · QK26-D');self.build_computing();root.after(100,self.poll_computing)
+        super().__init__(root);root.title('TriOctagon Quantum Lab — v0.2-beta.2 · GPT review candidate');self.build_computing();root.after(100,self.poll_computing)
     def build_computing(self):
         page=ttk.Frame(self.tabs,padding=12);self.pages['Computing']=page;self.tabs.add(page,text='Computing & Resources')
         ttk.Label(page,text='Larger experiments, explicit resources',font=('Segoe UI',15,'bold')).pack(anchor='w')

@@ -1,3 +1,5 @@
+> Historical preparation/release record. Current beta.2 publication authority is documented in [QK32 release status](QK32_REVIEW_STATUS.md). Original findings and limitations below remain unchanged.
+
 # v0.1 release status and evidence
 
 Owner authorization of 2026-12-06 approves publication, the scoped licensing

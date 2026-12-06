@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "task": "tests/run_checks.py",
+      "exit_code": 0,
+      "seconds": 26.02714500000002
+    },
+    {
+      "task": "tests/beta_cpu.py",
+      "exit_code": 0,
+      "seconds": 1.9082519999938086
+    },
+    {
+      "task": "tests/beta_portability.py",
+      "exit_code": 0,
+      "seconds": 1.576362899999367
+    },
+    {
+      "task": "tests/qk32_adapters.py",
+      "exit_code": 0,
+      "seconds": 6.710953500005417
+    },
+    {
+      "task": "tests/qk32_ui.py",
+      "exit_code": 0,
+      "seconds": 8.094445399998222
+    }
+  ],
+  "source_files": 222,
+  "scope": "Fresh relocated source copy, new isolated Python environment. Source bytes checked against the final candidate; only documentation and verification metadata finalized afterward."
+}

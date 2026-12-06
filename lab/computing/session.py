@@ -58,7 +58,7 @@ class ScalableSession:
             return mapping[key]
         for i,g in enumerate(gates):
             g.operation_id=f'call-{self.calls}/{g.operation_id}'
-            if g.kind=='Measure':
+            if g.kind in ('Measure','Reset'):
                 local=g.key;mapping[local]=f'c{self.calls:03}m{i:03}';g.key=mapping[local]
                 if local in d.forced_outcomes:forced[g.key]=d.forced_outcomes[local]
             if g.kind in ('Send','Await'):g.key=resolve(g.key)
@@ -88,7 +88,12 @@ class ScalableSession:
                     if not self.wait_for([(q,g.condition_key) for q in g.targets]):skip=self._missing('Conditional operation has no delivered/scheduled message')
                     if not skip:
                         values=[self.available[(q,g.condition_key)] for q in g.targets];skip=not all(v==str(g.condition_value) for v in values);reason='Condition false' if skip else '';self._event('conditional',key=g.condition_key,targets=list(g.targets),applied=not skip,received_values=values)
-                if g.kind in ('CX','CZ','Phase'):
+                from ..gate_catalog import extended
+                handled=False
+                if not skip and extended(g):
+                    from ..composite import execute_scalable
+                    execute_scalable(self,g);handled=True
+                if not handled and g.kind in ('CX','CZ','Phase'):
                     if skip:route=dict(status='skipped',requested=g.route or 'Auto',reason=reason)
                     else:
                         try:chosen=self.routing.resolve(g,self.index+1,self.model_time)
@@ -96,9 +101,9 @@ class ScalableSession:
                             route=exc.decision;targets={self.doc.node_ids[q] for q in g.targets};absent=not any({c.source,c.target}==targets for c in self.doc.connections)
                             if self.doc.disconnected_control and absent and not g.route:skip=self._missing(str(exc))
                             else:raise
-                if not skip and g.kind=='Measure':
+                if not handled and not skip and g.kind in ('Measure','Reset'):
                     forced=self.current['forced'].get(g.key);outcome,weights=self.state.measure(g.targets[0],self.rng,forced);self.available[(g.targets[0],g.key)]=outcome;self.branch_probability*=weights[outcome];self.branch_log_probability+=math.log(weights[outcome]);self._event('measurement',module=g.targets[0],key=g.key,outcome=outcome,probabilities=weights,conditional_probability=weights[outcome],branch_probability=self.branch_probability,forced=forced is not None)
-                elif not skip:
+                elif not handled and not skip:
                     operations=g.compile(self.doc.qubits)
                     for op in operations:self.state.primitive(op)
                     self.advance(self.model_time+sum(o.duration for o in operations))
@@ -163,7 +168,7 @@ class ScalableSession:
         if data['current']:
             probe=copy.copy(self);probe.sink=lambda _:None;probe.current=None;probe.calls=data['calls']-1;probe.last_scope=copy.deepcopy(data['previous_scope']);probe.parameters=copy.deepcopy(data['parameters'])
             probe.queue(data['current']['inputs'],data['current']['parameters'])
-            if [asdict(g) for g in probe.current['gates']]!=[{**g,'targets':tuple(g['targets'])} for g in data['current']['gates']] or probe.last_scope!=data['last_scope'] or probe.current['forced']!=data['current']['forced']:raise ValueError('Checkpoint compiled invocation differs from the declared architecture.')
+            if [asdict(g) for g in probe.current['gates']]!=[asdict(NetworkGate(**{**g,'targets':tuple(g['targets'])})) for g in data['current']['gates']] or probe.last_scope!=data['last_scope'] or probe.current['forced']!=data['current']['forced']:raise ValueError('Checkpoint compiled invocation differs from the declared architecture.')
         self.state.restore(vector)
         norm=self.state.norm()
         if not math.isfinite(norm) or abs(norm-1)>2e-10:raise ValueError('Checkpoint state is not normalized.')

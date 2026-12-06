@@ -81,3 +81,12 @@ Complete raw campaigns, private provenance and historical manuscripts are not re
 
 This file and the per-file inventory supersede the earlier v0.1-only heading for
 these additions only. Existing notices and dependency terms remain effective.
+
+## QK32 approved extension (2026-12-06)
+
+The owner authorized public release of QK32, carrying forward the approved
+Apache-2.0 software/documentation and CC BY 4.0 engineering-support-data scopes.
+The exact new membership is listed in LICENSING_FILE_INVENTORY.json. Original
+license texts, Nornweave MIT and kernel_physics Apache-2.0 notices remain intact.
+The grant does not include private research, unrelated sources or environments.
+Prior candidate/pending wording is superseded only for this named release.

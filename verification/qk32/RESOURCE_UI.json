@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "Current-user confirmation retries the declared workload": true,
+    "Declining allocates no experiment": true,
+    "Imported budget flag cannot replace local authorization": true,
+    "Impossible allocation rejects despite authorization": true,
+    "Saved job does not carry warning authorization": true,
+    "Warning dialog runs on Tk main thread": true
+  },
+  "passed": true,
+  "scope": "Real Tk callbacks/worker with controlled responses to the actual dialog API; native pointer confirmation is separate."
+}

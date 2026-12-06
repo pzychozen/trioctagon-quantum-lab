@@ -27,6 +27,8 @@ KINDS=('H','X','Y','Z','Rx','Ry','Rz','CX','CZ','Phase','Wait')
 BACKENDS=('TriOctagon','Conventional')
 NOISES=('Off','Symmetric','Broken symmetry')
 AUXILIARIES=('Basis 0','Random pure','Maximally mixed','Matched uniform')
+from .gate_catalog import NEW,extended,compile_gate,gate_dict
+# Preserve the small legacy Observer selector; the main editor uses CATEGORIES.
 EDITOR_KINDS=KINDS+('Measure',)
 
 @dataclass
@@ -38,7 +40,13 @@ class Gate:
     key:str='m'
     condition_key:str=''
     condition_value:int=1
+    phi:float=0.
+    lam:float=0.
+    adjoint:bool=False
+    matrix:list=field(default_factory=list)
+    routes:dict=field(default_factory=dict)
     def compile(self,n):
+        if extended(self):return compile_gate(self,n)
         if self.kind not in EDITOR_KINDS:raise ValueError('Unsupported gate: '+str(self.kind))
         count=0 if self.kind=='Wait' else 2 if self.kind in ('CX','CZ','Phase') else 1
         if len(self.targets)!=count or len(set(self.targets))!=count or any(type(q) is not int or not 0<=q<n for q in self.targets):
@@ -55,7 +63,7 @@ class Gate:
         else:ops=[rt.Operation(self.kind[-1].upper(),t,a if self.kind.startswith('R') else np.pi)]
         return [rt.Operation(o.kind,o.targets,o.angle,self.duration) for o in ops]
     def label(self):
-        return self.kind+(' '+','.join('Q'+str(q) for q in self.targets) if self.targets else '')+(f' ({self.angle:g}π)' if self.kind.startswith('R') or self.kind=='Phase' else '')
+        return self.kind+('†' if self.adjoint else '')+(' '+','.join('Q'+str(q) for q in self.targets) if self.targets else '')+(f' ({self.angle:g}π)' if self.kind.startswith('R') or self.kind=='Phase' else '')
 
 @dataclass
 class Document:
@@ -89,13 +97,13 @@ class Document:
         for g in self.gates:
             g.compile(self.qubits)
             if g.condition_key and (g.condition_key not in known or g.condition_value not in (0,1)):raise ValueError('A condition must refer to an earlier measurement and bit 0 or 1.')
-            if g.kind=='Measure':
+            if g.kind in ('Measure','Reset'):
                 if not isinstance(g.key,str) or not g.key.isidentifier() or len(g.key)>16 or g.key in known or g.condition_key:raise ValueError('Use a unique measurement name (up to 16 identifier characters); conditional measurements are unsupported.')
                 known.add(g.key)
         return self
     def circuit(self):
         self.validate()
-        if any(g.kind=='Measure' or g.condition_key for g in self.gates):raise ValueError('Adaptive circuits must execute through Session; they are not a single unitary circuit.')
+        if any(g.kind in ('Measure','Reset','Custom') or g.condition_key for g in self.gates):raise ValueError('Adaptive circuits must execute through Session; they are not a single unitary circuit.')
         return rt.Circuit(self.qubits,[o for g in self.gates for o in g.compile(self.qubits)],self.name)
     def costs(self):
         c=rt.Circuit(self.qubits,[o for g in self.gates for o in g.compile(self.qubits)]).costs()
@@ -214,15 +222,26 @@ class Session:
     def step(self):
         from .instruments import measure_physical,measure_logical,logical_branch
         if self.index>=len(self.doc.gates):return self.snapshot()
-        start=time.perf_counter();g=self.doc.gates[self.index];c=rt.Circuit(self.doc.qubits,g.compile(self.doc.qubits),g.label())
+        start=time.perf_counter();g=self.doc.gates[self.index]
+        if g.kind=='Custom':raise ValueError('Custom matrices require the ideal network/Computing CPU backend.')
+        if g.kind=='Reset' and self.hnoise is not None:raise ValueError('Reset is verified for ideal instruments only. Disable noise for reset; no noisy instrument model is supplied.')
+        c=rt.Circuit(self.doc.qubits,g.compile(self.doc.qubits),g.label())
         self.skipped=not self.classical.allows(g.condition_key,g.condition_value)
         self.active_noise=self.hnoise is not None and (self.doc.noise_schedule=='Sustained' or self.index==0) and not self.skipped and g.kind!='Measure'
-        if g.kind=='Measure':
+        if g.kind in ('Measure','Reset'):
             forced=self.forced_outcomes.get(g.key)
             if self.state is not None:self.state,outcome,weights=measure_physical(self.state,g.targets[0],self.rng,forced)
             else:self.rho,outcome,weights=measure_logical(self.rho,g.targets[0],self.doc.qubits,self.rng,forced)
             self.ideal,_=logical_branch(self.ideal,g.targets[0],self.doc.qubits,outcome)
             self.classical.record(g.key,outcome,weights,self.index+1,self.model_time,forced is not None)
+            if g.kind=='Reset':
+                self.model_time+=g.duration
+                if outcome=='1':
+                    correction=rt.Circuit(self.doc.qubits,Gate('X',g.targets,duration=g.duration).compile(self.doc.qubits))
+                    self.ideal=rt.logical_execute(self.ideal,correction)
+                    if self.state is None:self.rho=rt.logical_execute(self.rho,correction)
+                    else:self.state,_=rt.execute(self.state,correction)
+                    self.model_time+=g.duration
         elif not self.skipped:
             self.ideal=rt.logical_execute(self.ideal,c)
             if self.state is None:self.rho=self.ideal.copy()
