@@ -1,0 +1,145 @@
+{
+  "schema": "trioctagon-observatory",
+  "version": 1,
+  "name": "H4 Complex interference",
+  "native": {
+    "schema": "trioctagon-native-network",
+    "version": 1,
+    "execution_mode": "native-nornweave",
+    "name": "3-kernel disconnected",
+    "seed": 3001,
+    "nodes": [
+      {
+        "id": "K0",
+        "position": [
+          2.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            0.6,
+            0.0
+          ],
+          [
+            0.2,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      },
+      {
+        "id": "K1",
+        "position": [
+          -0.9999999999999996,
+          1.7320508075688774,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            -0.6,
+            0.0
+          ],
+          [
+            -0.2,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      },
+      {
+        "id": "K2",
+        "position": [
+          -1.0000000000000009,
+          -1.732050807568877,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      }
+    ],
+    "links": [
+      {
+        "id": "L0",
+        "source": "K0",
+        "target": "K2",
+        "kind": "Core",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true
+      },
+      {
+        "id": "L1",
+        "source": "K1",
+        "target": "K2",
+        "kind": "Core",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true
+      }
+    ],
+    "inputs": [],
+    "settings": {
+      "coupling": 1.0,
+      "message_norm_limit": 2.0,
+      "max_records": 512,
+      "record_budget_bytes": 67108864
+    },
+    "notes": "Port/channel assignments and communication are explicit host policies. Positions do not enter the native recurrence. No physical transport law is claimed."
+  },
+  "groups": [],
+  "exclusive_ports": false,
+  "recording": {
+    "mode": "summary",
+    "stride": 8,
+    "chunk_records": 32
+  },
+  "hybrid": null,
+  "notes": "Classical complex cancellation at K2: analytic incoming mean is zero. No quantum engine is involved."
+}

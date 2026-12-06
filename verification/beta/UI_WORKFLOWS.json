@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": [
+    "initial real Tk scene",
+    "grow from peripheral kernel",
+    "duplicate group",
+    "GPU explicitly selected",
+    "actual GPU UI worker",
+    "pause suppresses future work",
+    "pose preserves complete computational state",
+    "coordinate link editor",
+    "remove link editor",
+    "adaptive teleportation UI",
+    "GUI complete checkpoint reload",
+    "recurrent hybrid full workflow",
+    "public examples load without private evidence",
+    "observatory pause at committed boundary",
+    "independent CPU inspector",
+    "observatory resume completes bounded plan",
+    "eight analyzer categories",
+    "all 512 native shells visible in view model"
+  ],
+  "actual_windows_tk": true,
+  "actual_gpu": true,
+  "manual_owner_review": false
+}

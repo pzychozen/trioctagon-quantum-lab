@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": [
+    "native trajectory 1",
+    "native trajectory 7",
+    "native trajectory 32",
+    "native trajectory 128",
+    "native trajectory 256",
+    "native trajectory 512",
+    "numerical failure isolation and frozen last valid state",
+    "heterogeneous failure continuation",
+    "recover interrupted checkpoint before_write",
+    "recover interrupted checkpoint after_fsync",
+    "recover interrupted checkpoint after_replace",
+    "recover interrupted checkpoint before_current",
+    "canonical journal branch excludes but preserves orphan evidence",
+    "disk exhaustion retains a recoverable complete checkpoint",
+    "cross-platform floating metrics use declared tolerance",
+    "discrete metrics remain exact"
+  ],
+  "numerics": {
+    "comparisons": 37750,
+    "maximum_absolute_error": 1.0322089227061201e-14
+  },
+  "scope": "GPU mathematical correspondence through 512 connected kernels; explicit fault injection, not a physical disk-fill attack"
+}

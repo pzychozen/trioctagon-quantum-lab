@@ -1,0 +1,35 @@
+{
+  "schema": "trioctagon-beta-prepublication/1",
+  "version": "v0.2-beta.1",
+  "date": "2026-12-06",
+  "passed": true,
+  "stable_runtime_files": 129,
+  "native_original_files": 35,
+  "private_path_scan": "passed",
+  "source_only": true,
+  "frozen_results_modified": false,
+  "owner_manual_ui_review": false,
+  "actual_windows_launchers": [
+    "Quantum Lab",
+    "Native Lab",
+    "Research Observatory"
+  ],
+  "actual_windows_ui": true,
+  "actual_gpu": "NVIDIA GeForce RTX 4090",
+  "public_fixtures": 27,
+  "full_saved_fit_audit": 216,
+  "categories": [
+    "artifact integrity",
+    "numerical reconstruction",
+    "independent coefficient refit",
+    "classifier predictions",
+    "selected regularization",
+    "scientific metrics"
+  ],
+  "platforms": {
+    "Windows": "fresh isolated install, CPU/GPU/UI",
+    "Linux": "separate CI receipt; no local Linux environment",
+    "macOS": "not independently tested"
+  },
+  "remote_verification": "Separate final receipt, produced only after download; not asserted by this candidate receipt"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/__init__.py",
+    "sha256": "9639b7917bcaaa8671623363e4da292b2194bf5eb31ebe285e1f45ecc17a88ef"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/_contract_types.py",
+    "sha256": "4e7dbdfaad9bc231d932d88bae5a8a9e565b4b80754a678f9a25f9faa1190903"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/_geometry_records.py",
+    "sha256": "7313d6bcea2e03615a0ac5ceec177d7abd9bc695e1a2ac6d9b8aa629838c1f60"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/_presets.py",
+    "sha256": "cd8ff8c412391aa51a19d842dee4445537aac19d573412bac33b54f7da0d2e84"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/_records.py",
+    "sha256": "31ddf7ee819d2f58a6399c1405b2a236a371b3f2daa561b9aed8162ecebb702b"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/_response_numeric.py",
+    "sha256": "cc33f797e76f7dbeff6fbd58ab52003fde2acbadf35ae299d827b4b55ba29655"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/_runner.py",
+    "sha256": "3a9f3ce718b1600f445bf963b968b9dbb3c41b03e6f2acf15239e2ae1512bcf6"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/api.py",
+    "sha256": "a54db45197ad01f02efbc02527dfa8581962e5f0571ec85795297c8b4b6f7417"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/axial_observables.py",
+    "sha256": "bdd7d8827b95dd5e489146a0f5624cbcafd9b74538c317e80b73011c57025ca2"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/boundary_response.py",
+    "sha256": "febcd7d4dd8c51104dd0b75c7d2fbf14779895099897525aaf892e1833f8116c"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/covering.py",
+    "sha256": "5e6af1b665ece26cbc44bc63a85e08ff9bdf897c7efb2a03ef96f3a6cec550cf"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/dynamics.py",
+    "sha256": "ed1af486a2de5176057d49a795bf32f83705f91507a7f108402623a095d535c4"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/face_state.py",
+    "sha256": "be9d1e25a6f368e644ecfa9b1af70ba9382599e8b4d43d529d1783004d86ded7"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/geometry.py",
+    "sha256": "18398bd15b12c2dc1711c3ea2769f50215f2bcad5335ced9ee23e4e6baf1ddbf"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/operating_region.py",
+    "sha256": "4428dc5d1b9a8328da818550c51e1aef489d42ddd8338c19c3185fed9300f160"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/readouts.py",
+    "sha256": "3889051f08c09197224a30263195f8f0d474e5f7b93671fb56e6c240c58e91c9"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/reference_scaffold.py",
+    "sha256": "39723db1d5e808fa8aeb3585eb47ac4b1cbc01310e07e9171b6d6e04111c4aaf"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/srg.py",
+    "sha256": "90a563d8ef0a18ef769c76d4884e94badbaa38771d4dd192610a4cc74d709d34"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/z_diagnostics.py",
+    "sha256": "db6c5d87fcecd492ac76fbc3cbcd6b71520d2ab4c9bbe4b1686c138aa0549d09"
+  },
+  {
+    "snapshot": "native_lab/vendor/kernel_physics/z_manifold.py",
+    "sha256": "97ebdbb37103e736d2ae86c272541c458a5b585e1889e6d14ff056b316494f4f"
+  },
+  {
+    "snapshot": "native_lab/vendor/notices/TORMENT_LICENSE.txt",
+    "sha256": "b9f2ddc5e8fcaf6ce35fd22959237f5f74a26669e6415daebfe67c264835d5ec"
+  },
+  {
+    "snapshot": "native_lab/vendor/notices/TRIOCTAGON_LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "snapshot": "native_lab/vendor/notices/TRIOCTAGON_LICENSE_SCOPE.md",
+    "sha256": "5da42df1c921eef7a244e15b4b06060d8be70ff13832b3714f48196d084c4449"
+  },
+  {
+    "snapshot": "native_lab/vendor/notices/TRIOCTAGON_requirements_upstream.txt",
+    "sha256": "f4d13ae7efa2b01c5388cc7ac44cceee83cd6f8b90b9b3c61535c4a87ead592a"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/__init__.py",
+    "sha256": "95e58397bea0cd385b66b285c6fd134af6221a7297b556add88a4b37135ccb5f"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/__init__.py",
+    "sha256": "6c010626822f69510ca8a0d1fdee16d4e6cd5dcbaa570623eecee80af3a6e685"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/constants_selector.py",
+    "sha256": "6261c971b15ab22fe0e1af4fa354167987e4ceb1cfddc665d2ab700a61fbab22"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/identity_rules.py",
+    "sha256": "889eb7e759aabbc509a852094cdf778e164e02c9a82a0a55a47b269f60bea751"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/latent_foreclosure.py",
+    "sha256": "60de93e8ad198ed3b94f3e43a5b4414b58d493269deaeb897efa6a5ec2ec3318"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/model_core.py",
+    "sha256": "250e33ba1070f411fb7050a7343be63a66352d0f2e7af1577de36d8caa91146f"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/model_history.py",
+    "sha256": "ce2bb9e1a328f68e927160ffa27f90f08197b9740cab8e11a49b0a73d6d29d0b"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/phase_triad_sync.py",
+    "sha256": "15e94505696f409fe82da24cd7e830a7b8ecfc25cc4cbdc264f4c1c05702aea6"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/staged_readouts.py",
+    "sha256": "00b3ead3288b632e8f31705b981dcf2165730b941bf2ab8efe9ff948b586aad2"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/stochastic_forcing.py",
+    "sha256": "3685c1c008b7e70e8ab59590bd0291b498cabbdf3db8ca0579e1d822468cfdd8"
+  },
+  {
+    "snapshot": "native_lab/vendor/torment_service/kernel/su3_basis.py",
+    "sha256": "2ccac73c3aac18f79b76eaa432f27bfa23accc1acc99502a3a6a05b71f4617b4"
+  }
+]

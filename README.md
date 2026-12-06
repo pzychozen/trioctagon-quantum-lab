@@ -1,5 +1,28 @@
 # TriOctagon Quantum Lab
 
+**v0.2-beta.1 — stable quantum simulation, experimental native geometry and a GPU research observatory.**
+
+[Install the beta](docs/beta/START_HERE.md) · [Research results and limits](docs/beta/RESEARCH.md) · [Verification](docs/beta/VERIFICATION.md) · [Licenses](LICENSE_SCOPE.md)
+
+| Choose | Windows launcher | Status |
+|---|---|---|
+| Quantum Lab | Launch Quantum Lab.cmd | Preserved v0.1 runtime |
+| Native Lab | Launch Native Lab.cmd | Opt-in native and hybrid experiments |
+| Research Observatory | Launch Research Observatory.cmd | Opt-in bounded float64 NVIDIA GPU scanner |
+
+![The actual Native Lab](docs/beta/images/native_live_analyzers.png)
+
+Free and open source. Native kernels are classical nonlinear units, not qubits.
+Geometric connections are explicit software rules, not established physical couplings.
+The completed survey found no long-delay native memory advantage over its simple
+classical controls. The beta includes that negative result and the preserved numerical stop.
+
+The original [v0.1 release](https://github.com/pzychozen/trioctagon-quantum-lab/releases/tag/v0.1)
+remains available. Its runtime, tests and launchers are unchanged. The documentation
+below describes that retained quantum environment.
+
+---
+
 **A free, open-source experimental environment for building, programming, training and exploring geometric quantum networks.**
 
 Build a network in 3D, connect its modules, run circuits and watch information move through shared quantum states. Repeat operations with new inputs while retaining the state, package parts of your network as reusable components, or evaluate an exported architecture from Python.

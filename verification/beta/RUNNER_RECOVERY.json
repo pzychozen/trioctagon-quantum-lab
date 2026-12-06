@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "pause at completed chunk with pending buffer flushed",
+    "pause/resume matches uninterrupted complete metrics",
+    "interrupted commit recovers canonical evidence and recomputes uncommitted tail",
+    "no duplicate or missing canonical observations after recovery",
+    "dashboard mailbox stays at one pending snapshot",
+    "bounded metric and frame memory"
+  ]
+}

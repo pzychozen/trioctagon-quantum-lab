@@ -57,3 +57,27 @@ own rights review; this grant does not license arbitrary user data.
 
 The licenses apply regardless of older preparatory wording in preserved reports
 or the unchanged runtime's generated DEPLOYMENT.md. See [release status](RELEASE_STATUS.md).
+
+## v0.2-beta.1 scoped extension (2026-12-06)
+
+The original v0.1 assignments above remain effective. The owner authorizes
+Apache-2.0 for new application/adapters, survey software, tests, examples,
+software documentation, screenshots and release metadata. Exact assignments
+are listed in `LICENSING_FILE_INVENTORY.json`.
+
+`native_lab/vendor/torment_service/` and `native_lab/preparation_source.py` retain
+the Nornweave MIT license and notices in
+`native_lab/vendor/notices/TORMENT_LICENSE.txt`. The pinned original recurrence
+is unchanged. `native_lab/vendor/kernel_physics/` retains its original Apache-2.0
+software scope, with the unchanged upstream scope and license in `native_lab/vendor/notices/`.
+These grants do not extend to unrelated upstream research or private sources.
+
+The specifically approved new CC BY 4.0 support data consists of
+`data/readout_fixtures/*.json`, `data/survey_summary.json` and numerical JSON
+verification receipts under `verification/beta/`. Attribution: Hilmir Frímann
+Halldórsson / pzychozen, TriOctagon Quantum Lab, QK31 public support data (2026),
+with the contributions in NOTICE. Link the license and identify adaptations.
+Complete raw campaigns, private provenance and historical manuscripts are not redistributed.
+
+This file and the per-file inventory supersede the earlier v0.1-only heading for
+these additions only. Existing notices and dependency terms remain effective.

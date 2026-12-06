@@ -1,0 +1,2467 @@
+{
+  "schema": "qk31-survey-plan",
+  "version": 1,
+  "stage": "A",
+  "device": "GPU",
+  "precision": "complex128/float64",
+  "seeds": [
+    31011,
+    31029
+  ],
+  "cases": [
+    {
+      "id": "demo-A-ring-0",
+      "kernels": 7,
+      "topology": "ring",
+      "seed": 31011,
+      "alpha": 0.0,
+      "variant": "reference",
+      "steps": 128,
+      "document": {
+        "schema": "trioctagon-observatory",
+        "version": 1,
+        "name": "ring n=7 alpha=0 reference seed=31011",
+        "native": {
+          "schema": "trioctagon-native-network",
+          "version": 1,
+          "execution_mode": "native-nornweave",
+          "name": "ring n=7 alpha=0 reference seed=31011",
+          "seed": 31011,
+          "nodes": [
+            {
+              "id": "K0",
+              "position": [
+                2.66,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  0.194074120318206,
+                  0.2591137167356337
+                ],
+                [
+                  -0.18436471400403928,
+                  0.2901541201255625
+                ],
+                [
+                  -0.14046268943783893,
+                  -0.10536875675943798
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K1",
+              "position": [
+                1.6584828729442314,
+                2.079671743364959,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.12378733020166674,
+                  0.23988320027273832
+                ],
+                [
+                  -0.024373611346988854,
+                  0.08639303736766078
+                ],
+                [
+                  -0.18059888438781177,
+                  -0.03143566079333285
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K2",
+              "position": [
+                -0.5919056843237962,
+                2.5933082464036508,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.020547494535643727,
+                  0.06396351257288893
+                ],
+                [
+                  0.06479562850810867,
+                  -0.16333581999358399
+                ],
+                [
+                  0.04689526597426971,
+                  0.09027366799513244
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K3",
+              "position": [
+                -2.3965771886204346,
+                1.154130746052705,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  0.10498460795837633,
+                  -0.2992997850077433
+                ],
+                [
+                  -0.0016124137637116762,
+                  0.04248212897977618
+                ],
+                [
+                  -0.24698478598564302,
+                  -0.2776587533244445
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K4",
+              "position": [
+                -2.396577188620435,
+                -1.1541307460527044,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.18007560837077838,
+                  0.04223973470222573
+                ],
+                [
+                  -0.16606580372641858,
+                  0.017595501251867495
+                ],
+                [
+                  0.17006197559292505,
+                  -0.07135881146830823
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K5",
+              "position": [
+                -0.5919056843237969,
+                -2.5933082464036508,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.07181912567914313,
+                  -0.06249640946510044
+                ],
+                [
+                  -0.0009217386332550327,
+                  -0.12512711096005838
+                ],
+                [
+                  0.07370684911963962,
+                  -0.07522040671435447
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K6",
+              "position": [
+                1.658482872944231,
+                -2.0796717433649596,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.12158016016249401,
+                  0.10852535909906559
+                ],
+                [
+                  0.05989705377671724,
+                  -0.1122598311141694
+                ],
+                [
+                  -0.1392082576957496,
+                  0.028397793390502777
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            }
+          ],
+          "links": [
+            {
+              "id": "L0",
+              "source": "K0",
+              "target": "K1",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L1",
+              "source": "K1",
+              "target": "K0",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L2",
+              "source": "K1",
+              "target": "K2",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L3",
+              "source": "K2",
+              "target": "K1",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L4",
+              "source": "K2",
+              "target": "K3",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L5",
+              "source": "K3",
+              "target": "K2",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L6",
+              "source": "K3",
+              "target": "K4",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L7",
+              "source": "K4",
+              "target": "K3",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L8",
+              "source": "K4",
+              "target": "K5",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L9",
+              "source": "K5",
+              "target": "K4",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L10",
+              "source": "K5",
+              "target": "K6",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L11",
+              "source": "K6",
+              "target": "K5",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L12",
+              "source": "K6",
+              "target": "K0",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L13",
+              "source": "K0",
+              "target": "K6",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            }
+          ],
+          "inputs": [],
+          "settings": {
+            "coupling": 0.0,
+            "message_norm_limit": 2.0,
+            "max_records": 512,
+            "record_budget_bytes": 67108864
+          },
+          "notes": "Port/channel assignments and communication are explicit host policies. Positions do not enter the native recurrence. No physical transport law is claimed."
+        },
+        "groups": [],
+        "exclusive_ports": false,
+        "recording": {
+          "mode": "summary",
+          "stride": 8,
+          "chunk_records": 32
+        },
+        "hybrid": null
+      }
+    },
+    {
+      "id": "demo-A-ring-0.5",
+      "kernels": 7,
+      "topology": "ring",
+      "seed": 31011,
+      "alpha": 0.5,
+      "variant": "reference",
+      "steps": 128,
+      "document": {
+        "schema": "trioctagon-observatory",
+        "version": 1,
+        "name": "ring n=7 alpha=0.5 reference seed=31011",
+        "native": {
+          "schema": "trioctagon-native-network",
+          "version": 1,
+          "execution_mode": "native-nornweave",
+          "name": "ring n=7 alpha=0.5 reference seed=31011",
+          "seed": 31011,
+          "nodes": [
+            {
+              "id": "K0",
+              "position": [
+                2.66,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  0.194074120318206,
+                  0.2591137167356337
+                ],
+                [
+                  -0.18436471400403928,
+                  0.2901541201255625
+                ],
+                [
+                  -0.14046268943783893,
+                  -0.10536875675943798
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K1",
+              "position": [
+                1.6584828729442314,
+                2.079671743364959,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.12378733020166674,
+                  0.23988320027273832
+                ],
+                [
+                  -0.024373611346988854,
+                  0.08639303736766078
+                ],
+                [
+                  -0.18059888438781177,
+                  -0.03143566079333285
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K2",
+              "position": [
+                -0.5919056843237962,
+                2.5933082464036508,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.020547494535643727,
+                  0.06396351257288893
+                ],
+                [
+                  0.06479562850810867,
+                  -0.16333581999358399
+                ],
+                [
+                  0.04689526597426971,
+                  0.09027366799513244
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K3",
+              "position": [
+                -2.3965771886204346,
+                1.154130746052705,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  0.10498460795837633,
+                  -0.2992997850077433
+                ],
+                [
+                  -0.0016124137637116762,
+                  0.04248212897977618
+                ],
+                [
+                  -0.24698478598564302,
+                  -0.2776587533244445
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K4",
+              "position": [
+                -2.396577188620435,
+                -1.1541307460527044,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.18007560837077838,
+                  0.04223973470222573
+                ],
+                [
+                  -0.16606580372641858,
+                  0.017595501251867495
+                ],
+                [
+                  0.17006197559292505,
+                  -0.07135881146830823
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K5",
+              "position": [
+                -0.5919056843237969,
+                -2.5933082464036508,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.07181912567914313,
+                  -0.06249640946510044
+                ],
+                [
+                  -0.0009217386332550327,
+                  -0.12512711096005838
+                ],
+                [
+                  0.07370684911963962,
+                  -0.07522040671435447
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K6",
+              "position": [
+                1.658482872944231,
+                -2.0796717433649596,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.12158016016249401,
+                  0.10852535909906559
+                ],
+                [
+                  0.05989705377671724,
+                  -0.1122598311141694
+                ],
+                [
+                  -0.1392082576957496,
+                  0.028397793390502777
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            }
+          ],
+          "links": [
+            {
+              "id": "L0",
+              "source": "K0",
+              "target": "K1",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L1",
+              "source": "K1",
+              "target": "K0",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L2",
+              "source": "K1",
+              "target": "K2",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L3",
+              "source": "K2",
+              "target": "K1",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L4",
+              "source": "K2",
+              "target": "K3",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L5",
+              "source": "K3",
+              "target": "K2",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L6",
+              "source": "K3",
+              "target": "K4",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L7",
+              "source": "K4",
+              "target": "K3",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L8",
+              "source": "K4",
+              "target": "K5",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L9",
+              "source": "K5",
+              "target": "K4",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L10",
+              "source": "K5",
+              "target": "K6",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L11",
+              "source": "K6",
+              "target": "K5",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L12",
+              "source": "K6",
+              "target": "K0",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L13",
+              "source": "K0",
+              "target": "K6",
+              "kind": "Basic",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            }
+          ],
+          "inputs": [],
+          "settings": {
+            "coupling": 0.5,
+            "message_norm_limit": 2.0,
+            "max_records": 512,
+            "record_budget_bytes": 67108864
+          },
+          "notes": "Port/channel assignments and communication are explicit host policies. Positions do not enter the native recurrence. No physical transport law is claimed."
+        },
+        "groups": [],
+        "exclusive_ports": false,
+        "recording": {
+          "mode": "summary",
+          "stride": 8,
+          "chunk_records": 32
+        },
+        "hybrid": null
+      }
+    },
+    {
+      "id": "demo-A-six_gap-0",
+      "kernels": 7,
+      "topology": "six_gap",
+      "seed": 31011,
+      "alpha": 0.0,
+      "variant": "reference",
+      "steps": 128,
+      "document": {
+        "schema": "trioctagon-observatory",
+        "version": 1,
+        "name": "six_gap n=7 alpha=0 reference seed=31011",
+        "native": {
+          "schema": "trioctagon-native-network",
+          "version": 1,
+          "execution_mode": "native-nornweave",
+          "name": "six_gap n=7 alpha=0 reference seed=31011",
+          "seed": 31011,
+          "nodes": [
+            {
+              "id": "K0",
+              "position": [
+                2.66,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  0.194074120318206,
+                  0.2591137167356337
+                ],
+                [
+                  -0.18436471400403928,
+                  0.2901541201255625
+                ],
+                [
+                  -0.14046268943783893,
+                  -0.10536875675943798
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K1",
+              "position": [
+                1.6584828729442314,
+                2.079671743364959,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.12378733020166674,
+                  0.23988320027273832
+                ],
+                [
+                  -0.024373611346988854,
+                  0.08639303736766078
+                ],
+                [
+                  -0.18059888438781177,
+                  -0.03143566079333285
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K2",
+              "position": [
+                -0.5919056843237962,
+                2.5933082464036508,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.020547494535643727,
+                  0.06396351257288893
+                ],
+                [
+                  0.06479562850810867,
+                  -0.16333581999358399
+                ],
+                [
+                  0.04689526597426971,
+                  0.09027366799513244
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K3",
+              "position": [
+                -2.3965771886204346,
+                1.154130746052705,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  0.10498460795837633,
+                  -0.2992997850077433
+                ],
+                [
+                  -0.0016124137637116762,
+                  0.04248212897977618
+                ],
+                [
+                  -0.24698478598564302,
+                  -0.2776587533244445
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K4",
+              "position": [
+                -2.396577188620435,
+                -1.1541307460527044,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.18007560837077838,
+                  0.04223973470222573
+                ],
+                [
+                  -0.16606580372641858,
+                  0.017595501251867495
+                ],
+                [
+                  0.17006197559292505,
+                  -0.07135881146830823
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K5",
+              "position": [
+                -0.5919056843237969,
+                -2.5933082464036508,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.07181912567914313,
+                  -0.06249640946510044
+                ],
+                [
+                  -0.0009217386332550327,
+                  -0.12512711096005838
+                ],
+                [
+                  0.07370684911963962,
+                  -0.07522040671435447
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K6",
+              "position": [
+                1.658482872944231,
+                -2.0796717433649596,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.12158016016249401,
+                  0.10852535909906559
+                ],
+                [
+                  0.05989705377671724,
+                  -0.1122598311141694
+                ],
+                [
+                  -0.1392082576957496,
+                  0.028397793390502777
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            }
+          ],
+          "links": [
+            {
+              "id": "L0",
+              "source": "K0",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L1",
+              "source": "K0",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L2",
+              "source": "K0",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L3",
+              "source": "K0",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L4",
+              "source": "K0",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L5",
+              "source": "K0",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L6",
+              "source": "K1",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L7",
+              "source": "K1",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L8",
+              "source": "K1",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L9",
+              "source": "K1",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L10",
+              "source": "K1",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L11",
+              "source": "K1",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L12",
+              "source": "K2",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L13",
+              "source": "K2",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L14",
+              "source": "K2",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L15",
+              "source": "K2",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L16",
+              "source": "K2",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L17",
+              "source": "K2",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L18",
+              "source": "K3",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L19",
+              "source": "K3",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L20",
+              "source": "K3",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L21",
+              "source": "K3",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L22",
+              "source": "K3",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L23",
+              "source": "K3",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L24",
+              "source": "K4",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L25",
+              "source": "K4",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L26",
+              "source": "K4",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L27",
+              "source": "K4",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L28",
+              "source": "K4",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L29",
+              "source": "K4",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L30",
+              "source": "K5",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L31",
+              "source": "K5",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L32",
+              "source": "K5",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L33",
+              "source": "K5",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L34",
+              "source": "K5",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L35",
+              "source": "K5",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L36",
+              "source": "K6",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L37",
+              "source": "K6",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L38",
+              "source": "K6",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L39",
+              "source": "K6",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L40",
+              "source": "K6",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L41",
+              "source": "K6",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            }
+          ],
+          "inputs": [],
+          "settings": {
+            "coupling": 0.0,
+            "message_norm_limit": 2.0,
+            "max_records": 512,
+            "record_budget_bytes": 67108864
+          },
+          "notes": "Port/channel assignments and communication are explicit host policies. Positions do not enter the native recurrence. No physical transport law is claimed."
+        },
+        "groups": [],
+        "exclusive_ports": false,
+        "recording": {
+          "mode": "summary",
+          "stride": 8,
+          "chunk_records": 32
+        },
+        "hybrid": null
+      }
+    },
+    {
+      "id": "demo-A-six_gap-0.5",
+      "kernels": 7,
+      "topology": "six_gap",
+      "seed": 31011,
+      "alpha": 0.5,
+      "variant": "reference",
+      "steps": 128,
+      "document": {
+        "schema": "trioctagon-observatory",
+        "version": 1,
+        "name": "six_gap n=7 alpha=0.5 reference seed=31011",
+        "native": {
+          "schema": "trioctagon-native-network",
+          "version": 1,
+          "execution_mode": "native-nornweave",
+          "name": "six_gap n=7 alpha=0.5 reference seed=31011",
+          "seed": 31011,
+          "nodes": [
+            {
+              "id": "K0",
+              "position": [
+                2.66,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  0.194074120318206,
+                  0.2591137167356337
+                ],
+                [
+                  -0.18436471400403928,
+                  0.2901541201255625
+                ],
+                [
+                  -0.14046268943783893,
+                  -0.10536875675943798
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K1",
+              "position": [
+                1.6584828729442314,
+                2.079671743364959,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.12378733020166674,
+                  0.23988320027273832
+                ],
+                [
+                  -0.024373611346988854,
+                  0.08639303736766078
+                ],
+                [
+                  -0.18059888438781177,
+                  -0.03143566079333285
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K2",
+              "position": [
+                -0.5919056843237962,
+                2.5933082464036508,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.020547494535643727,
+                  0.06396351257288893
+                ],
+                [
+                  0.06479562850810867,
+                  -0.16333581999358399
+                ],
+                [
+                  0.04689526597426971,
+                  0.09027366799513244
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K3",
+              "position": [
+                -2.3965771886204346,
+                1.154130746052705,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  0.10498460795837633,
+                  -0.2992997850077433
+                ],
+                [
+                  -0.0016124137637116762,
+                  0.04248212897977618
+                ],
+                [
+                  -0.24698478598564302,
+                  -0.2776587533244445
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K4",
+              "position": [
+                -2.396577188620435,
+                -1.1541307460527044,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.18007560837077838,
+                  0.04223973470222573
+                ],
+                [
+                  -0.16606580372641858,
+                  0.017595501251867495
+                ],
+                [
+                  0.17006197559292505,
+                  -0.07135881146830823
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K5",
+              "position": [
+                -0.5919056843237969,
+                -2.5933082464036508,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.07181912567914313,
+                  -0.06249640946510044
+                ],
+                [
+                  -0.0009217386332550327,
+                  -0.12512711096005838
+                ],
+                [
+                  0.07370684911963962,
+                  -0.07522040671435447
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            },
+            {
+              "id": "K6",
+              "position": [
+                1.658482872944231,
+                -2.0796717433649596,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "omega": [
+                [
+                  -0.12158016016249401,
+                  0.10852535909906559
+                ],
+                [
+                  0.05989705377671724,
+                  -0.1122598311141694
+                ],
+                [
+                  -0.1392082576957496,
+                  0.028397793390502777
+                ]
+              ],
+              "parameters": {},
+              "dt": 0.05,
+              "policies": {}
+            }
+          ],
+          "links": [
+            {
+              "id": "L0",
+              "source": "K0",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L1",
+              "source": "K0",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L2",
+              "source": "K0",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L3",
+              "source": "K0",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L4",
+              "source": "K0",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L5",
+              "source": "K0",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L6",
+              "source": "K1",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L7",
+              "source": "K1",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L8",
+              "source": "K1",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L9",
+              "source": "K1",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L10",
+              "source": "K1",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L11",
+              "source": "K1",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L12",
+              "source": "K2",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L13",
+              "source": "K2",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L14",
+              "source": "K2",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L15",
+              "source": "K2",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L16",
+              "source": "K2",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L17",
+              "source": "K2",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L18",
+              "source": "K3",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L19",
+              "source": "K3",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L20",
+              "source": "K3",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L21",
+              "source": "K3",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L22",
+              "source": "K3",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L23",
+              "source": "K3",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L24",
+              "source": "K4",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L25",
+              "source": "K4",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L26",
+              "source": "K4",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L27",
+              "source": "K4",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L28",
+              "source": "K4",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L29",
+              "source": "K4",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L30",
+              "source": "K5",
+              "target": "K6",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L31",
+              "source": "K5",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L32",
+              "source": "K5",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L33",
+              "source": "K5",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L34",
+              "source": "K5",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L35",
+              "source": "K5",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L36",
+              "source": "K6",
+              "target": "K0",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g0",
+              "target_port": "bottom.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L37",
+              "source": "K6",
+              "target": "K1",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g1",
+              "target_port": "bottom.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L38",
+              "source": "K6",
+              "target": "K2",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "top.g2",
+              "target_port": "bottom.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L39",
+              "source": "K6",
+              "target": "K5",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g0",
+              "target_port": "top.g0",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L40",
+              "source": "K6",
+              "target": "K4",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g1",
+              "target_port": "top.g1",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            },
+            {
+              "id": "L41",
+              "source": "K6",
+              "target": "K3",
+              "kind": "Gap",
+              "source_endpoint": "Omega",
+              "target_endpoint": "Omega",
+              "source_port": "bottom.g2",
+              "target_port": "top.g2",
+              "codec": "continuous",
+              "weight": 1.0,
+              "enabled": true
+            }
+          ],
+          "inputs": [],
+          "settings": {
+            "coupling": 0.5,
+            "message_norm_limit": 2.0,
+            "max_records": 512,
+            "record_budget_bytes": 67108864
+          },
+          "notes": "Port/channel assignments and communication are explicit host policies. Positions do not enter the native recurrence. No physical transport law is claimed."
+        },
+        "groups": [],
+        "exclusive_ports": false,
+        "recording": {
+          "mode": "summary",
+          "stride": 8,
+          "chunk_records": 32
+        },
+        "hybrid": null
+      }
+    }
+  ],
+  "refinement": {},
+  "budget": {
+    "ram_mb": 4096,
+    "vram_mb": 4096,
+    "gpu_reserve_mb": 4096,
+    "disk_mb": 256,
+    "seconds": 180.0,
+    "authorize_large": true
+  },
+  "frequencies": {
+    "device_chunk": 16,
+    "observation": 16,
+    "chunk_frames": 8,
+    "checkpoint": 32,
+    "dashboard_seconds": 1.0,
+    "telemetry_seconds": 2.0
+  },
+  "batch_limits": {
+    "kernels": 4096,
+    "estimated_scratch_mb": 512
+  },
+  "verification": {
+    "state_atol": 1e-10,
+    "state_rtol": 1e-09,
+    "metric_atol": 1e-12,
+    "metric_rtol": 1e-10,
+    "segment_steps": 32,
+    "full_cpu_cases": 2,
+    "minimum_healthy_fraction": 0.95
+  },
+  "memory": {
+    "pairs_train": 48,
+    "pairs_validation": 16,
+    "pairs_test": 64,
+    "delays": [
+      0,
+      8,
+      32
+    ],
+    "configurations": [
+      "disconnected",
+      "six_gap"
+    ],
+    "disturbance_strengths": [
+      0.0,
+      0.05
+    ]
+  },
+  "notes": "Bounded public demonstration; these examples are not the completed research campaigns. No automatic stage advancement.",
+  "sha256": "7a5c272b0aece48c992878d775fb0893ddeff7884a511eb1dfc5fcea8a8c562b"
+}

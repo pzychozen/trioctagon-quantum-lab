@@ -23,3 +23,13 @@ The official license texts were obtained from
 [Apache](https://www.apache.org/licenses/LICENSE-2.0.txt) and
 [Creative Commons](https://creativecommons.org/licenses/by/4.0/legalcode.txt).
 The root Apache text is byte-identical to the retained native license text.
+
+## Experimental beta dependencies
+
+Pillow (HPND and its bundled-library notices), psutil (BSD-3-Clause), Matplotlib
+(project license and dependency notices), SymPy/mpmath and NumPy are installed
+separately. CuPy and the optional NVIDIA CUDA toolkit components retain their
+own MIT/NVIDIA terms; no toolkit binaries are bundled. Consult the actual
+installed distributions' license files. Nornweave's MIT source notice and the
+native scientific kernel's Apache-2.0 scope are included verbatim in
+`native_lab/vendor/notices/`.

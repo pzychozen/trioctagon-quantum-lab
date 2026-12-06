@@ -1,0 +1,51 @@
+{
+  "stages": [
+    {
+      "stage": "A",
+      "configurations": 254,
+      "kernel_updates": 1423360,
+      "scheduled_kernel_updates": 1423360,
+      "memory_conditions": 12,
+      "hybrid_cases": 54,
+      "failures": 0,
+      "native_gpu_seconds": 9.578956588745116,
+      "native_elapsed_seconds": 16.51816730000428,
+      "peak_rss_bytes": 658337792,
+      "peak_pool_reserved_bytes": 24056832,
+      "maximum_cpu_error": 5.510342325077358e-14,
+      "disk_bytes": 71456375
+    },
+    {
+      "stage": "B",
+      "configurations": 150,
+      "kernel_updates": 17563648,
+      "scheduled_kernel_updates": 17563648,
+      "memory_conditions": 8,
+      "hybrid_cases": 54,
+      "failures": 0,
+      "native_gpu_seconds": 46.15550453186035,
+      "native_elapsed_seconds": 68.47518749997835,
+      "peak_rss_bytes": 732991488,
+      "peak_pool_reserved_bytes": 84647936,
+      "maximum_cpu_error": 1.4348720978880433e-13,
+      "disk_bytes": 107273727
+    },
+    {
+      "stage": "C",
+      "configurations": 150,
+      "kernel_updates": 165435904,
+      "scheduled_kernel_updates": 165675008,
+      "memory_conditions": 4,
+      "hybrid_cases": 54,
+      "failures": 1,
+      "native_gpu_seconds": 348.50033470535277,
+      "native_elapsed_seconds": 433.3091541000176,
+      "peak_rss_bytes": 1115353088,
+      "peak_pool_reserved_bytes": 260499968,
+      "maximum_cpu_error": 2.2953613388951757e-13,
+      "disk_bytes": 316567003
+    }
+  ],
+  "stage_D": "Not run; separate review required",
+  "scope": "Aggregate accepted results. Full raw campaigns retained privately; this release performs bounded engineering verification, not a new campaign."
+}

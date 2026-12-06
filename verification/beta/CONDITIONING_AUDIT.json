@@ -1,0 +1,12 @@
+{
+  "fits": 216,
+  "fixtures": 27,
+  "prediction_mismatches": [],
+  "regularization_mismatches": [],
+  "metric_mismatches": [],
+  "maximum_condition": 49752028.501049854,
+  "maximum_svd_coefficient_difference": 1.190697407338348e-07,
+  "maximum_normal_equation_difference": 0.0,
+  "maximum_reconstruction_error": 0.0,
+  "maximum_scaled_residual": 1.7404671430534636e-14
+}

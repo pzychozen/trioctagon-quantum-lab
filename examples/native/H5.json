@@ -1,0 +1,976 @@
+{
+  "schema": "trioctagon-observatory",
+  "version": 1,
+  "name": "H5 Multi-kernel feedback",
+  "native": {
+    "schema": "trioctagon-native-network",
+    "version": 1,
+    "execution_mode": "native-nornweave",
+    "name": "Six-gap chirality",
+    "seed": 2902,
+    "nodes": [
+      {
+        "id": "K0",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            0.4,
+            0.0
+          ],
+          [
+            0.0,
+            0.3
+          ],
+          [
+            0.2,
+            0.0
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {
+          "top": {
+            "mode": "chirality",
+            "initial": "top.g0",
+            "component": 2,
+            "zero_tolerance": 1e-12
+          },
+          "bottom": {
+            "mode": "chirality",
+            "initial": "bottom.g0",
+            "component": 2,
+            "zero_tolerance": 1e-12
+          }
+        }
+      },
+      {
+        "id": "K1",
+        "position": [
+          -1.600180955942444,
+          -0.9238649056654825,
+          2.854101354948495
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            -0.07380880267442574,
+            0.29818828433120886
+          ],
+          [
+            0.0961220288247049,
+            -0.18515877779583248
+          ],
+          [
+            -0.0017280215472332734,
+            -0.054903998591167354
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      },
+      {
+        "id": "K2",
+        "position": [
+          1.600180955942444,
+          -0.9238649056654825,
+          2.854101354948495
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            -0.008350677443251695,
+            -0.1648659795767553
+          ],
+          [
+            -0.14631686688292586,
+            -0.07216695581625722
+          ],
+          [
+            -0.21495936889092918,
+            0.10088078837350274
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      },
+      {
+        "id": "K3",
+        "position": [
+          0.0,
+          1.847729811330965,
+          2.854101354948495
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            -0.07892080458365812,
+            0.10268190537563375
+          ],
+          [
+            -0.06130135106899813,
+            -0.04573856174066003
+          ],
+          [
+            0.23812048668417807,
+            0.1396937213716401
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      },
+      {
+        "id": "K4",
+        "position": [
+          0.0,
+          1.847729811330965,
+          -2.854101354948495
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            0.1751630339513998,
+            -0.08536374237544947
+          ],
+          [
+            0.0032494716466616924,
+            0.03541549491492546
+          ],
+          [
+            -0.12466007031323798,
+            0.2819301134730457
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      },
+      {
+        "id": "K5",
+        "position": [
+          -1.600180955942444,
+          -0.9238649056654825,
+          -2.854101354948495
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            0.1556655069831577,
+            -0.07630254517610192
+          ],
+          [
+            -0.18924275521059208,
+            0.05744718643611654
+          ],
+          [
+            0.1083722309122641,
+            0.10267192395652593
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      },
+      {
+        "id": "K6",
+        "position": [
+          1.600180955942444,
+          -0.9238649056654825,
+          -2.854101354948495
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega": [
+          [
+            -0.0441967728738783,
+            0.007009621731684004
+          ],
+          [
+            0.08020380930176284,
+            0.10562066288447629
+          ],
+          [
+            0.09137696247854056,
+            -0.09317237146062722
+          ]
+        ],
+        "parameters": {},
+        "dt": 0.05,
+        "policies": {}
+      }
+    ],
+    "links": [
+      {
+        "id": "L0",
+        "source": "K0",
+        "target": "K1",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "top.g0",
+        "target_port": "bottom.g0"
+      },
+      {
+        "id": "L1",
+        "source": "K1",
+        "target": "K0",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "bottom.g0",
+        "target_port": "top.g0"
+      },
+      {
+        "id": "L2",
+        "source": "K0",
+        "target": "K2",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "top.g1",
+        "target_port": "bottom.g1"
+      },
+      {
+        "id": "L3",
+        "source": "K2",
+        "target": "K0",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "bottom.g1",
+        "target_port": "top.g1"
+      },
+      {
+        "id": "L4",
+        "source": "K0",
+        "target": "K3",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "top.g2",
+        "target_port": "bottom.g2"
+      },
+      {
+        "id": "L5",
+        "source": "K3",
+        "target": "K0",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "bottom.g2",
+        "target_port": "top.g2"
+      },
+      {
+        "id": "L6",
+        "source": "K0",
+        "target": "K4",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "bottom.g0",
+        "target_port": "top.g0"
+      },
+      {
+        "id": "L7",
+        "source": "K4",
+        "target": "K0",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "top.g0",
+        "target_port": "bottom.g0"
+      },
+      {
+        "id": "L8",
+        "source": "K0",
+        "target": "K5",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "bottom.g1",
+        "target_port": "top.g1"
+      },
+      {
+        "id": "L9",
+        "source": "K5",
+        "target": "K0",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "top.g1",
+        "target_port": "bottom.g1"
+      },
+      {
+        "id": "L10",
+        "source": "K0",
+        "target": "K6",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "bottom.g2",
+        "target_port": "top.g2"
+      },
+      {
+        "id": "L11",
+        "source": "K6",
+        "target": "K0",
+        "kind": "Gap",
+        "source_endpoint": "Omega",
+        "target_endpoint": "Omega",
+        "codec": "continuous",
+        "weight": 1.0,
+        "enabled": true,
+        "source_port": "top.g2",
+        "target_port": "bottom.g2"
+      }
+    ],
+    "inputs": [],
+    "settings": {
+      "coupling": 0.15,
+      "message_norm_limit": 2.0,
+      "max_records": 512,
+      "record_budget_bytes": 67108864
+    },
+    "notes": "Port/channel assignments and communication are explicit host policies. Positions do not enter the native recurrence. No physical transport law is claimed."
+  },
+  "groups": [],
+  "exclusive_ports": false,
+  "recording": {
+    "mode": "summary",
+    "stride": 8,
+    "chunk_records": 32
+  },
+  "hybrid": {
+    "version": 1,
+    "epochs": 16,
+    "programs": {
+      "positive": {
+        "schema": "trioctagon-network",
+        "version": 4,
+        "nodes": [
+          {
+            "id": "node-0",
+            "type": "trioctagon.qubit",
+            "position": [
+              2.5,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "initial_state": null,
+            "parameters": {}
+          },
+          {
+            "id": "node-1",
+            "type": "trioctagon.qubit",
+            "position": [
+              -2.5,
+              3.061616997868383e-16,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "initial_state": null,
+            "parameters": {}
+          }
+        ],
+        "topology": {
+          "quantum": [
+            {
+              "id": "connection-0",
+              "kind": "Gap",
+              "source": "node-0",
+              "target": "node-1",
+              "source_port": "top.g0",
+              "target_port": "bottom.g1",
+              "enabled": true,
+              "rule": "declared-gates",
+              "config": {}
+            }
+          ],
+          "classical": []
+        },
+        "schedule": [
+          {
+            "kind": "Ry",
+            "targets": [
+              "node-0"
+            ],
+            "angle": 0.0,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-0"
+          },
+          {
+            "kind": "CX",
+            "targets": [
+              "node-0",
+              "node-1"
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-1"
+          },
+          {
+            "kind": "Measure",
+            "targets": [
+              "node-0"
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-2"
+          }
+        ],
+        "groups": [],
+        "execution": {
+          "name": "H5 Multi-kernel feedback",
+          "initial": "00",
+          "seed": 42,
+          "auxiliary": "Matched uniform",
+          "input_theta": 0.37,
+          "input_phi": 0.23,
+          "forced_outcomes": {},
+          "disconnected_control": false,
+          "noise": "Off",
+          "notes": "",
+          "execution_backend": "Pure-state logical"
+        },
+        "layout": {
+          "arrangement": "Linear",
+          "camera": {
+            "yaw": 25.0,
+            "pitch": 25.0,
+            "zoom": 55.0,
+            "target": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "next_node_id": 2,
+        "gap_policies": {},
+        "next_connection_id": 1,
+        "program": {
+          "inputs": {},
+          "parameters_bindings": {
+            "drive": {
+              "default": 0.0,
+              "min": -1.0,
+              "max": 1.0,
+              "unit": "pi",
+              "targets": [
+                {
+                  "kind": "angle",
+                  "operation": "op-0"
+                }
+              ]
+            }
+          },
+          "outputs": {
+            "outcome": {
+              "kind": "measurement",
+              "nodes": [
+                "node-0"
+              ],
+              "key": "m"
+            },
+            "z": {
+              "kind": "bloch",
+              "nodes": [
+                "node-1"
+              ],
+              "axis": "Z"
+            }
+          },
+          "instances": {},
+          "recording_profile": "Full",
+          "selected_modules": [
+            0,
+            1
+          ],
+          "selected_pairs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "max_operations": 160,
+          "max_invocations": 32,
+          "next_operation_id": 3
+        }
+      },
+      "negative": {
+        "schema": "trioctagon-network",
+        "version": 4,
+        "nodes": [
+          {
+            "id": "node-0",
+            "type": "trioctagon.qubit",
+            "position": [
+              2.5,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "initial_state": null,
+            "parameters": {}
+          },
+          {
+            "id": "node-1",
+            "type": "trioctagon.qubit",
+            "position": [
+              -2.5,
+              3.061616997868383e-16,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "initial_state": null,
+            "parameters": {}
+          }
+        ],
+        "topology": {
+          "quantum": [
+            {
+              "id": "connection-0",
+              "kind": "Gap",
+              "source": "node-0",
+              "target": "node-1",
+              "source_port": "top.g0",
+              "target_port": "bottom.g1",
+              "enabled": true,
+              "rule": "declared-gates",
+              "config": {}
+            }
+          ],
+          "classical": []
+        },
+        "schedule": [
+          {
+            "kind": "Rx",
+            "targets": [
+              "node-0"
+            ],
+            "angle": 0.0,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-0"
+          },
+          {
+            "kind": "CX",
+            "targets": [
+              "node-0",
+              "node-1"
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-1"
+          },
+          {
+            "kind": "Measure",
+            "targets": [
+              "node-0"
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-2"
+          }
+        ],
+        "groups": [],
+        "execution": {
+          "name": "H5 Multi-kernel feedback",
+          "initial": "00",
+          "seed": 42,
+          "auxiliary": "Matched uniform",
+          "input_theta": 0.37,
+          "input_phi": 0.23,
+          "forced_outcomes": {},
+          "disconnected_control": false,
+          "noise": "Off",
+          "notes": "",
+          "execution_backend": "Pure-state logical"
+        },
+        "layout": {
+          "arrangement": "Linear",
+          "camera": {
+            "yaw": 25.0,
+            "pitch": 25.0,
+            "zoom": 55.0,
+            "target": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "next_node_id": 2,
+        "gap_policies": {},
+        "next_connection_id": 1,
+        "program": {
+          "inputs": {},
+          "parameters_bindings": {
+            "drive": {
+              "default": 0.0,
+              "min": -1.0,
+              "max": 1.0,
+              "unit": "pi",
+              "targets": [
+                {
+                  "kind": "angle",
+                  "operation": "op-0"
+                }
+              ]
+            }
+          },
+          "outputs": {
+            "outcome": {
+              "kind": "measurement",
+              "nodes": [
+                "node-0"
+              ],
+              "key": "m"
+            },
+            "z": {
+              "kind": "bloch",
+              "nodes": [
+                "node-1"
+              ],
+              "axis": "Z"
+            }
+          },
+          "instances": {},
+          "recording_profile": "Full",
+          "selected_modules": [
+            0,
+            1
+          ],
+          "selected_pairs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "max_operations": 160,
+          "max_invocations": 32,
+          "next_operation_id": 3
+        }
+      },
+      "zero": {
+        "schema": "trioctagon-network",
+        "version": 4,
+        "nodes": [
+          {
+            "id": "node-0",
+            "type": "trioctagon.qubit",
+            "position": [
+              2.5,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "initial_state": null,
+            "parameters": {}
+          },
+          {
+            "id": "node-1",
+            "type": "trioctagon.qubit",
+            "position": [
+              -2.5,
+              3.061616997868383e-16,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "initial_state": null,
+            "parameters": {}
+          }
+        ],
+        "topology": {
+          "quantum": [
+            {
+              "id": "connection-0",
+              "kind": "Gap",
+              "source": "node-0",
+              "target": "node-1",
+              "source_port": "top.g0",
+              "target_port": "bottom.g1",
+              "enabled": true,
+              "rule": "declared-gates",
+              "config": {}
+            }
+          ],
+          "classical": []
+        },
+        "schedule": [
+          {
+            "kind": "Rz",
+            "targets": [
+              "node-0"
+            ],
+            "angle": 0.0,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-0"
+          },
+          {
+            "kind": "CX",
+            "targets": [
+              "node-0",
+              "node-1"
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-1"
+          },
+          {
+            "kind": "Measure",
+            "targets": [
+              "node-0"
+            ],
+            "angle": 0.5,
+            "duration": 1.0,
+            "key": "m",
+            "condition_key": "",
+            "condition_value": 1,
+            "route": "",
+            "operation_id": "op-2"
+          }
+        ],
+        "groups": [],
+        "execution": {
+          "name": "H5 Multi-kernel feedback",
+          "initial": "00",
+          "seed": 42,
+          "auxiliary": "Matched uniform",
+          "input_theta": 0.37,
+          "input_phi": 0.23,
+          "forced_outcomes": {},
+          "disconnected_control": false,
+          "noise": "Off",
+          "notes": "",
+          "execution_backend": "Pure-state logical"
+        },
+        "layout": {
+          "arrangement": "Linear",
+          "camera": {
+            "yaw": 25.0,
+            "pitch": 25.0,
+            "zoom": 55.0,
+            "target": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "next_node_id": 2,
+        "gap_policies": {},
+        "next_connection_id": 1,
+        "program": {
+          "inputs": {},
+          "parameters_bindings": {
+            "drive": {
+              "default": 0.0,
+              "min": -1.0,
+              "max": 1.0,
+              "unit": "pi",
+              "targets": [
+                {
+                  "kind": "angle",
+                  "operation": "op-0"
+                }
+              ]
+            }
+          },
+          "outputs": {
+            "outcome": {
+              "kind": "measurement",
+              "nodes": [
+                "node-0"
+              ],
+              "key": "m"
+            },
+            "z": {
+              "kind": "bloch",
+              "nodes": [
+                "node-1"
+              ],
+              "axis": "Z"
+            }
+          },
+          "instances": {},
+          "recording_profile": "Full",
+          "selected_modules": [
+            0,
+            1
+          ],
+          "selected_pairs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "max_operations": 160,
+          "max_invocations": 32,
+          "next_operation_id": 3
+        }
+      }
+    },
+    "bridges": [
+      {
+        "kind": "native_operation",
+        "node": "K0",
+        "output": "chirality.z",
+        "choices": {
+          "positive": "positive",
+          "negative": "negative",
+          "zero": "zero"
+        },
+        "zero_tolerance": 1e-12,
+        "manual": null
+      },
+      {
+        "kind": "native_parameter",
+        "node": "K0",
+        "output": "A",
+        "part": "real",
+        "parameter": "drive",
+        "gain": 0.75
+      },
+      {
+        "kind": "measurement_native",
+        "output": "outcome",
+        "target": "K0",
+        "endpoint": "B",
+        "delay": 1,
+        "gain": 0.4,
+        "offset": -0.2,
+        "strength": 0.4
+      },
+      {
+        "kind": "native_classical",
+        "node": "K0",
+        "output": "chirality.z",
+        "recipient": "operator"
+      }
+    ]
+  }
+}

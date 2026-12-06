@@ -42,3 +42,12 @@ The workspace retains its established layout. Horizontal/vertical outer scrollba
 Save experiments outside the application directory so the release manifest remains verifiable. The preserved Qutrit Lab enforces this explicitly. User saves do not require administrator rights or any network service.
 
 If startup fails: run the last command from Command Prompt to see the error; check that NumPy imports and `python -m tkinter` opens a test window. A missing `.venv` produces setup instructions instead of silently falling back to a different system interpreter. Never change scientific source files to resolve an integrity error; re-extract a verified release.
+
+## Experimental v0.2-beta.1 additions
+
+The stable instructions above remain valid. CPU Native Lab adds SymPy, Pillow,
+psutil and plotting dependencies through `requirements-native.txt`. The optional
+GPU scanner uses `requirements-native-gpu.txt`. Follow the separate
+[three-environment quick start](docs/beta/START_HERE.md); the beta does not replace
+the stable launchers. Current platform checks are in
+[beta verification](docs/beta/VERIFICATION.md).

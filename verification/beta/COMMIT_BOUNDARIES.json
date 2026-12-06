@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checks": [
+    "unindexed immutable chunk preserved after replay",
+    "crash after CURRENT commit restores the new complete checkpoint"
+  ]
+}
