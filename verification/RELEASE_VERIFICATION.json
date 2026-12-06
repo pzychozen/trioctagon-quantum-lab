@@ -1,0 +1,700 @@
+{
+  "schema": "trioctagon-extended-release-verification/1",
+  "version": "v0.1 extended release candidate / QK26-B",
+  "date": "2026-12-06",
+  "passed": true,
+  "environment": {
+    "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "sympy": "1.14.0",
+      "mpmath": "1.3.0"
+    }
+  },
+  "environment_scope": "Fresh ZIP extraction; existing isolated venv with separately installed packages. Command Prompt activates torment before invoking this separate interpreter. No environment package changes. Native Windows proof only.",
+  "automated_tests": {
+    "tests": 105,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "seconds": 14.596798399987165,
+    "network": "socket creation denied"
+  },
+  "inherited_interface_checks": {
+    "network/WORKFLOWS_SCENE.json": {
+      "checks": 35,
+      "passed": true
+    },
+    "observation/WORKFLOWS_OBSERVATION.json": {
+      "checks": 22,
+      "passed": true
+    },
+    "qk22/WORKFLOWS22.json": {
+      "checks": 29,
+      "passed": true
+    },
+    "qk24/WORKFLOWS_CONNECTIONS.json": {
+      "checks": 36,
+      "passed": true
+    },
+    "qk25/WORKFLOWS_PROGRAM.json": {
+      "checks": 26,
+      "passed": true
+    },
+    "WORKFLOWS.json": {
+      "checks": 29,
+      "passed": true
+    }
+  },
+  "release_ui": {
+    "passed": true,
+    "checks": {
+      "active_experiment_named": true,
+      "example_selector_not_misleading": true,
+      "program_first_visible": true,
+      "rounded_named_output_table": true,
+      "remaining_capacity_visible": true,
+      "placeholder_rejected": true,
+      "small_window_scrollbars": true,
+      "scroll_to_hidden_controls": true,
+      "offline_documentation": true,
+      "active_name_updates": true,
+      "all_outputs_readable": true,
+      "run_at_endpoint_not_stuck": true,
+      "step_at_endpoint_not_stuck": true,
+      "no_run_during_export": true,
+      "export_worker_responsive": true
+    }
+  },
+  "research_ui": {
+    "passed": true,
+    "checks": {
+      "advanced_optional_program_default": true,
+      "research_discoverable": true,
+      "load_existing_program_architecture": true,
+      "sequence_execution": true,
+      "chronological_results_visible": true,
+      "progress_does_not_block_tk": true,
+      "training_and_controls": true,
+      "held_out_visible": true,
+      "readout_reload_evaluation": true,
+      "json_csv_export": true,
+      "external_trace_followed": true,
+      "external_trace_updates": true,
+      "architecture_ranking": true,
+      "two_future_comparison": true,
+      "cancel_job": true,
+      "reuse_timeline": true,
+      "parent_application_still_operates": true
+    },
+    "heartbeats": 294,
+    "maximum_heartbeat_gap_seconds": 0.03200000000651926,
+    "native_dialog_scope": "Separate Windows manual-tool proof; callbacks here exercise the real worker and recorder."
+  },
+  "network_demonstrations": {
+    "cases": 30,
+    "passed": true
+  },
+  "research_cli": {
+    "passed": true,
+    "checks": {
+      "sequence": true,
+      "train": true,
+      "evaluate": true,
+      "quantized_reload": true,
+      "compare": true,
+      "branch": true,
+      "branch_replay": true,
+      "reject_schema": true
+    }
+  },
+  "research_demonstrations": {
+    "order": {
+      "forward": {
+        "q0_X": -0.3309884907873166,
+        "q0_Y": 0.7110045531844731,
+        "q0_Z": 0.6204185235123802
+      },
+      "reverse": {
+        "q0_X": 0.6077778762113483,
+        "q0_Y": 0.4956681438934124,
+        "q0_Z": 0.6204185235123802
+      },
+      "control_forward": {
+        "response": 0.09549150281252775,
+        "z": 0.8090169943749599
+      },
+      "control_reverse": {
+        "response": 0.09549150281252823,
+        "z": 0.8090169943749603
+      }
+    },
+    "learning": {
+      "Delayed recall": {
+        "metrics": {
+          "network_readout": {
+            "training": {
+              "mse": 0.014995585136268863,
+              "mae": 0.09950453655719532,
+              "rows": 42
+            },
+            "held_out": {
+              "mse": 0.06475118405570957,
+              "mae": 0.19766157853053112,
+              "rows": 21
+            }
+          },
+          "current_input_only": {
+            "training": {
+              "mse": 0.06193181818214026,
+              "mae": 0.2477273268385385,
+              "rows": 42
+            },
+            "held_out": {
+              "mse": 0.06702344220585296,
+              "mae": 0.2579002447993663,
+              "rows": 21
+            }
+          },
+          "classical_one_lag_interactions": {
+            "training": {
+              "mse": 3.583842643990634e-11,
+              "mae": 5.952237595060235e-06,
+              "rows": 42
+            },
+            "held_out": {
+              "mse": 3.9118353759360096e-11,
+              "mae": 6.224290367837358e-06,
+              "rows": 21
+            }
+          },
+          "reset_between_inputs": {
+            "training": {
+              "mse": 0.06193181818182712,
+              "mae": 0.24772728174599598,
+              "rows": 42
+            },
+            "held_out": {
+              "mse": 0.06702354333190778,
+              "mae": 0.2579004015496331,
+              "rows": 21
+            }
+          }
+        },
+        "reload_error": 0.0
+      },
+      "Temporal pattern": {
+        "metrics": {
+          "network_readout": {
+            "training": {
+              "mse": 0.08797675397679723,
+              "mae": 0.23364636423081803,
+              "rows": 42,
+              "binary_accuracy_at_half": 0.9047619047619048
+            },
+            "held_out": {
+              "mse": 0.6054648914214708,
+              "mae": 0.5738273101619142,
+              "rows": 21,
+              "binary_accuracy_at_half": 0.6666666666666666
+            }
+          },
+          "current_input_only": {
+            "training": {
+              "mse": 0.12987012991219787,
+              "mae": 0.2597437935372066,
+              "rows": 42,
+              "binary_accuracy_at_half": 0.7619047619047619
+            },
+            "held_out": {
+              "mse": 0.1286880467241008,
+              "mae": 0.24675563206618584,
+              "rows": 21,
+              "binary_accuracy_at_half": 0.6666666666666666
+            }
+          },
+          "classical_one_lag_interactions": {
+            "training": {
+              "mse": 9.706996272052327e-11,
+              "mae": 8.894633628237872e-06,
+              "rows": 42,
+              "binary_accuracy_at_half": 1.0
+            },
+            "held_out": {
+              "mse": 6.940107152386014e-11,
+              "mae": 7.670880870405022e-06,
+              "rows": 21,
+              "binary_accuracy_at_half": 1.0
+            }
+          },
+          "reset_between_inputs": {
+            "training": {
+              "mse": 0.12987012987129848,
+              "mae": 0.2597408487181033,
+              "rows": 42,
+              "binary_accuracy_at_half": 0.7619047619047619
+            },
+            "held_out": {
+              "mse": 0.12868925138155368,
+              "mae": 0.2467536443132912,
+              "rows": 21,
+              "binary_accuracy_at_half": 0.6666666666666666
+            }
+          }
+        },
+        "reload_error": 0.0
+      },
+      "Delayed XOR": {
+        "metrics": {
+          "network_readout": {
+            "training": {
+              "mse": 0.11110985401263437,
+              "mae": 0.28870227081984606,
+              "rows": 42,
+              "binary_accuracy_at_half": 0.8809523809523809
+            },
+            "held_out": {
+              "mse": 0.6959034298448975,
+              "mae": 0.60902521618228,
+              "rows": 21,
+              "binary_accuracy_at_half": 0.6190476190476191
+            }
+          },
+          "current_input_only": {
+            "training": {
+              "mse": 0.24772727272727563,
+              "mae": 0.49545454569994807,
+              "rows": 42,
+              "binary_accuracy_at_half": 0.5476190476190477
+            },
+            "held_out": {
+              "mse": 0.26809425521,
+              "mae": 0.5158008675186837,
+              "rows": 21,
+              "binary_accuracy_at_half": 0.3333333333333333
+            }
+          },
+          "classical_one_lag_interactions": {
+            "training": {
+              "mse": 1.4076510147710556e-10,
+              "mae": 1.1796500667933463e-05,
+              "rows": 42,
+              "binary_accuracy_at_half": 1.0
+            },
+            "held_out": {
+              "mse": 1.536481778906137e-10,
+              "mae": 1.2335682886013172e-05,
+              "rows": 21,
+              "binary_accuracy_at_half": 1.0
+            }
+          },
+          "reset_between_inputs": {
+            "training": {
+              "mse": 0.2477272727272728,
+              "mae": 0.49545454549544676,
+              "rows": 42,
+              "binary_accuracy_at_half": 0.5476190476190477
+            },
+            "held_out": {
+              "mse": 0.26809425439385104,
+              "mae": 0.5158008660871745,
+              "rows": 21,
+              "binary_accuracy_at_half": 0.3333333333333333
+            }
+          }
+        },
+        "reload_error": 0.0
+      }
+    },
+    "quantization": {
+      "none": {
+        "outputs": {
+          "q0_X": -0.3309884907873166,
+          "q0_Y": 0.7110045531844731,
+          "q0_Z": 0.6204185235123802
+        },
+        "raw_outputs": {
+          "q0_X": -0.3309884907873166,
+          "q0_Y": 0.7110045531844731,
+          "q0_Z": 0.6204185235123802
+        },
+        "model_time": 3.6
+      },
+      "information": {
+        "outputs": {
+          "q0_X": -0.5,
+          "q0_Y": 0.3,
+          "q0_Z": 0.9
+        },
+        "raw_outputs": {
+          "q0_X": -0.4571067811865475,
+          "q0_Y": 0.25,
+          "q0_Z": 0.8535533905932736
+        },
+        "model_time": 3.6
+      },
+      "timing": {
+        "outputs": {
+          "q0_X": -0.3309884907873166,
+          "q0_Y": 0.7110045531844731,
+          "q0_Z": 0.6204185235123802
+        },
+        "raw_outputs": {
+          "q0_X": -0.3309884907873166,
+          "q0_Y": 0.7110045531844731,
+          "q0_Z": 0.6204185235123802
+        },
+        "model_time": 3.0
+      },
+      "combined": {
+        "outputs": {
+          "q0_X": -0.5,
+          "q0_Y": 0.3,
+          "q0_Z": 0.9
+        },
+        "raw_outputs": {
+          "q0_X": -0.4571067811865475,
+          "q0_Y": 0.25,
+          "q0_Z": 0.8535533905932736
+        },
+        "model_time": 3.0
+      }
+    },
+    "branches": [
+      {
+        "passed": true,
+        "boundary": 5,
+        "completed_operations": 10,
+        "first_divergence": 6
+      },
+      {
+        "passed": true,
+        "boundary": 5,
+        "completed_operations": 10,
+        "first_divergence": 6
+      }
+    ],
+    "ranking": [
+      {
+        "name": "candidate-1",
+        "mse": 0.356025646558671,
+        "operations": 12
+      },
+      {
+        "name": "candidate-3",
+        "mse": 0.3722643255393339,
+        "operations": 12
+      },
+      {
+        "name": "candidate-5",
+        "mse": 0.4107910407774873,
+        "operations": 12
+      },
+      {
+        "name": "candidate-4",
+        "mse": 0.4258461184333613,
+        "operations": 6
+      },
+      {
+        "name": "candidate-2",
+        "mse": 0.4758106290858474,
+        "operations": 6
+      },
+      {
+        "name": "candidate-0",
+        "mse": 0.5331481435020735,
+        "operations": 6
+      }
+    ],
+    "geometric_logical_maximum_error": 5.551115123125783e-16,
+    "passed": true,
+    "replayed_program_recordings": 259,
+    "scope": "Engineering demonstrations, predefined small datasets and conventional controls. No mathematical or hardware superiority requirement."
+  },
+  "external_research": {
+    "passed": true,
+    "selection": "minimum training MSE only",
+    "trials": [
+      {
+        "turn": 0.1,
+        "metrics": {
+          "network_readout": {
+            "training": {
+              "mse": 0.07130714266677976,
+              "mae": 0.20851333912997666,
+              "rows": 28,
+              "binary_accuracy_at_half": 0.9642857142857143
+            },
+            "held_out": {
+              "mse": 0.5545108319717948,
+              "mae": 0.6224143674619266,
+              "rows": 14,
+              "binary_accuracy_at_half": 0.6428571428571429
+            }
+          },
+          "current_input_only": {
+            "training": {
+              "mse": 0.2160714286130749,
+              "mae": 0.43214518942107755,
+              "rows": 28,
+              "binary_accuracy_at_half": 0.6785714285714286
+            },
+            "held_out": {
+              "mse": 0.23249915460328538,
+              "mae": 0.44285918360058574,
+              "rows": 14,
+              "binary_accuracy_at_half": 0.6428571428571429
+            }
+          },
+          "classical_one_lag_interactions": {
+            "training": {
+              "mse": 4.895592723462329e-10,
+              "mae": 1.7765055792038592e-05,
+              "rows": 28,
+              "binary_accuracy_at_half": 1.0
+            },
+            "held_out": {
+              "mse": 7.752885870118945e-10,
+              "mae": 2.2027114725998403e-05,
+              "rows": 14,
+              "binary_accuracy_at_half": 1.0
+            }
+          }
+        }
+      },
+      {
+        "turn": 0.23,
+        "metrics": {
+          "network_readout": {
+            "training": {
+              "mse": 0.06261170132190716,
+              "mae": 0.19741040771685575,
+              "rows": 28,
+              "binary_accuracy_at_half": 0.9642857142857143
+            },
+            "held_out": {
+              "mse": 0.2587011819092412,
+              "mae": 0.3885852178444523,
+              "rows": 14,
+              "binary_accuracy_at_half": 0.7142857142857143
+            }
+          },
+          "current_input_only": {
+            "training": {
+              "mse": 0.2160714286130749,
+              "mae": 0.43214518942107755,
+              "rows": 28,
+              "binary_accuracy_at_half": 0.6785714285714286
+            },
+            "held_out": {
+              "mse": 0.23249915460328538,
+              "mae": 0.44285918360058574,
+              "rows": 14,
+              "binary_accuracy_at_half": 0.6428571428571429
+            }
+          },
+          "classical_one_lag_interactions": {
+            "training": {
+              "mse": 4.895592723462329e-10,
+              "mae": 1.7765055792038592e-05,
+              "rows": 28,
+              "binary_accuracy_at_half": 1.0
+            },
+            "held_out": {
+              "mse": 7.752885870118945e-10,
+              "mae": 2.2027114725998403e-05,
+              "rows": 14,
+              "binary_accuracy_at_half": 1.0
+            }
+          }
+        }
+      },
+      {
+        "turn": 0.4,
+        "metrics": {
+          "network_readout": {
+            "training": {
+              "mse": 0.016012582752953905,
+              "mae": 0.09178056134557565,
+              "rows": 28,
+              "binary_accuracy_at_half": 1.0
+            },
+            "held_out": {
+              "mse": 0.6766910840140198,
+              "mae": 0.628979307990406,
+              "rows": 14,
+              "binary_accuracy_at_half": 0.6428571428571429
+            }
+          },
+          "current_input_only": {
+            "training": {
+              "mse": 0.2160714286130749,
+              "mae": 0.43214518942107755,
+              "rows": 28,
+              "binary_accuracy_at_half": 0.6785714285714286
+            },
+            "held_out": {
+              "mse": 0.23249915460328538,
+              "mae": 0.44285918360058574,
+              "rows": 14,
+              "binary_accuracy_at_half": 0.6428571428571429
+            }
+          },
+          "classical_one_lag_interactions": {
+            "training": {
+              "mse": 4.895592723462329e-10,
+              "mae": 1.7765055792038592e-05,
+              "rows": 28,
+              "binary_accuracy_at_half": 1.0
+            },
+            "held_out": {
+              "mse": 7.752885870118945e-10,
+              "mae": 2.2027114725998403e-05,
+              "rows": 14,
+              "binary_accuracy_at_half": 1.0
+            }
+          }
+        }
+      }
+    ],
+    "chosen_parameters": {
+      "turn": 0.4
+    },
+    "maximum_reload_error": 0.0
+  },
+  "endurance": {
+    "passed": true,
+    "endurance": [
+      {
+        "profile": "Full",
+        "operations": 160,
+        "calls": 40,
+        "snapshots": 161,
+        "state_bytes": 64,
+        "traced_peak_bytes": 11257391,
+        "traced_current_bytes": 11238811,
+        "wall_with_tracing_seconds": 0.7946197999990545,
+        "execution_seconds": 0.027344499991158955,
+        "observation_seconds": 0.5225530001043808,
+        "export_seconds": 1.4411552000092342,
+        "json_bytes": 10245144,
+        "csv_bytes": 178699,
+        "budget_rejection": "Recorded operation budget exceeded before enqueue; no history discarded.",
+        "replay": {
+          "passed": true,
+          "completed_operations": 160,
+          "snapshots": 161,
+          "rejected_route_reproduced": false,
+          "stopped": false,
+          "planned_operations": 160,
+          "scope": "Complete deterministic state, operation/invocation, routing and causal metadata; performance and rounded display excluded."
+        }
+      },
+      {
+        "profile": "Selected",
+        "operations": 512,
+        "calls": 64,
+        "snapshots": 513,
+        "state_bytes": 64,
+        "traced_peak_bytes": 53946438,
+        "traced_current_bytes": 53927244,
+        "wall_with_tracing_seconds": 3.5140842999971937,
+        "execution_seconds": 0.08773849987483118,
+        "observation_seconds": 2.372013800064451,
+        "export_seconds": 6.792311999990488,
+        "json_bytes": 48322500,
+        "csv_bytes": 599503,
+        "budget_rejection": "Invocation budget reached; export and reset explicitly.",
+        "replay": {
+          "passed": true,
+          "completed_operations": 512,
+          "snapshots": 513,
+          "rejected_route_reproduced": false,
+          "stopped": false,
+          "planned_operations": 512,
+          "scope": "Complete deterministic state, operation/invocation, routing and causal metadata; performance and rounded display excluded."
+        }
+      }
+    ],
+    "replay_cases": {
+      "completed": {
+        "passed": true,
+        "completed_operations": 10,
+        "snapshots": 11,
+        "rejected_route_reproduced": false,
+        "stopped": false,
+        "planned_operations": 10,
+        "scope": "Complete deterministic state, operation/invocation, routing and causal metadata; performance and rounded display excluded."
+      },
+      "partial": {
+        "passed": true,
+        "completed_operations": 3,
+        "snapshots": 4,
+        "rejected_route_reproduced": false,
+        "stopped": false,
+        "planned_operations": 10,
+        "scope": "Complete deterministic state, operation/invocation, routing and causal metadata; performance and rounded display excluded."
+      },
+      "stopped": {
+        "passed": true,
+        "completed_operations": 3,
+        "snapshots": 4,
+        "rejected_route_reproduced": false,
+        "stopped": true,
+        "planned_operations": 10,
+        "scope": "Complete deterministic state, operation/invocation, routing and causal metadata; performance and rounded display excluded."
+      },
+      "rejected": {
+        "passed": true,
+        "completed_operations": 1,
+        "snapshots": 2,
+        "rejected_route_reproduced": true,
+        "stopped": false,
+        "planned_operations": 10,
+        "scope": "Complete deterministic state, operation/invocation, routing and causal metadata; performance and rounded display excluded."
+      },
+      "rng_tamper_rejected": true
+    },
+    "ghz20": {
+      "qubits": 20,
+      "state_bytes": 16777216,
+      "fidelity": 1.0000000000000027,
+      "norm": 1.0000000000000027,
+      "maximum_phase_aligned_amplitude_error": 9.992007221626409e-16,
+      "execution_seconds": 1.4392057999939425,
+      "observation_seconds": 0.7183855999464868
+    },
+    "memory_scope": "tracemalloc Python/NumPy allocations, excluding full OS working set; tracing changes timing"
+  },
+  "native_windows": {
+    "passed": true,
+    "training_rows": 48,
+    "held_out_rows": 24,
+    "replayed_sessions": 81,
+    "readout_reload_maximum_error": 0.0,
+    "csv_warmup_mapping_retained": true,
+    "historical_qk26_windows_recording": {
+      "passed": true,
+      "completed_operations": 10,
+      "snapshots": 11,
+      "rejected_route_reproduced": false,
+      "stopped": false,
+      "planned_operations": 10,
+      "scope": "Complete deterministic state, operation/invocation, routing and causal metadata; performance and rounded display excluded."
+    },
+    "hashes": {
+      "native_training.json": "17afe5a4609b8cd446c64f2aa0fc9c5d1224b2b5842913797a39c1173fae855a",
+      "native_training.csv": "9b4b71e8cbdbd8587ab14687d6fb59ea899c8c2e7b88dd86957e13041820f251",
+      "native_readout.json": "072ae2c6da78e4a9330766d37deae2b7ae8a8810bf670ce77715c55b30d33041"
+    },
+    "scope": "Actual Windows dialog exports read back and executed independently. Native dialogs plus automated full UI workflows; no Linux native window claim."
+  },
+  "source_preservation": {
+    "public_exact_files": 27,
+    "all_bytes_verified": true,
+    "accepted_qk26_archive_sha256": "0112bf1093505de772306f500ac7a657b3d49cc3e668535c8aefb903180ba27e",
+    "qk26_archive_files": 151
+  },
+  "verification_scope": "Full scoped accepted application campaign plus Research workflows from fresh extraction. Finalization adds only release metadata, licensing inventory, manifest and actual screenshots; executable source/fixture/doc hashes from the tested extraction are checked unchanged. No unrelated mathematical/timing campaign or Linux desktop test claimed."
+}

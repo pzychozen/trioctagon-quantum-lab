@@ -1,0 +1,292 @@
+{
+  "schema": "trioctagon-network",
+  "version": 4,
+  "nodes": [
+    {
+      "id": "node-0",
+      "type": "trioctagon.qubit",
+      "position": [
+        2.5,
+        0.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-1",
+      "type": "trioctagon.qubit",
+      "position": [
+        0.5,
+        -1.5308084989341916e-16,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": {
+        "theta_pi": 0.0,
+        "phi_pi": 0.0
+      },
+      "parameters": {}
+    },
+    {
+      "id": "node-2",
+      "type": "trioctagon.qubit",
+      "position": [
+        -4.5,
+        1.5308084989341916e-16,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": {
+        "theta_pi": 0.0,
+        "phi_pi": 0.0
+      },
+      "parameters": {}
+    },
+    {
+      "id": "node-3",
+      "type": "trioctagon.qubit",
+      "position": [
+        4.5,
+        -1.5308084989341916e-16,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": {
+        "theta_pi": 0.0,
+        "phi_pi": 0.0
+      },
+      "parameters": {}
+    },
+    {
+      "id": "node-4",
+      "type": "trioctagon.qubit",
+      "position": [
+        -0.5,
+        1.5308084989341916e-16,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": {
+        "theta_pi": 0.0,
+        "phi_pi": 0.0
+      },
+      "parameters": {}
+    }
+  ],
+  "topology": {
+    "quantum": [
+      {
+        "id": "connection-0",
+        "kind": "Gap",
+        "source": "node-1",
+        "target": "node-2",
+        "source_port": "top.g0",
+        "target_port": "top.g1",
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-1",
+        "kind": "Gap",
+        "source": "node-3",
+        "target": "node-4",
+        "source_port": "top.g0",
+        "target_port": "top.g1",
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      }
+    ],
+    "classical": []
+  },
+  "schedule": [
+    {
+      "kind": "H",
+      "targets": [
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "left/op-0"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-1",
+        "node-2"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "left/op-1"
+    },
+    {
+      "kind": "H",
+      "targets": [
+        "node-3"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "right/op-0"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-3",
+        "node-4"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "right/op-1"
+    }
+  ],
+  "groups": [
+    {
+      "id": "component-left",
+      "name": "left",
+      "parent": null,
+      "members": [
+        "node-1",
+        "node-2"
+      ]
+    },
+    {
+      "id": "component-right",
+      "name": "right",
+      "parent": null,
+      "members": [
+        "node-3",
+        "node-4"
+      ]
+    }
+  ],
+  "execution": {
+    "name": "Reusable Bell pairs",
+    "initial": "00000",
+    "seed": 42,
+    "auxiliary": "Matched uniform",
+    "input_theta": 0.37,
+    "input_phi": 0.23,
+    "forced_outcomes": {},
+    "disconnected_control": false,
+    "noise": "Off",
+    "notes": "Two reusable Bell components plus an idle module. They remain part of one joint state; groups do not factorize it.",
+    "execution_backend": "Pure-state logical"
+  },
+  "layout": {
+    "arrangement": "Linear",
+    "camera": {
+      "yaw": 25.0,
+      "pitch": 25.0,
+      "zoom": 55.0,
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "next_node_id": 5,
+  "gap_policies": {},
+  "next_connection_id": 2,
+  "program": {
+    "inputs": {},
+    "parameters_bindings": {},
+    "outputs": {
+      "left_xx": {
+        "kind": "correlation",
+        "nodes": [
+          "node-1",
+          "node-2"
+        ],
+        "axis": "XX"
+      },
+      "right_xx": {
+        "kind": "correlation",
+        "nodes": [
+          "node-3",
+          "node-4"
+        ],
+        "axis": "XX"
+      }
+    },
+    "instances": {
+      "left": {
+        "nodes": [
+          "node-1",
+          "node-2"
+        ],
+        "operations": [
+          "left/op-0",
+          "left/op-1"
+        ],
+        "inputs": [],
+        "parameters": [],
+        "outputs": [
+          "left_xx"
+        ]
+      },
+      "right": {
+        "nodes": [
+          "node-3",
+          "node-4"
+        ],
+        "operations": [
+          "right/op-0",
+          "right/op-1"
+        ],
+        "inputs": [],
+        "parameters": [],
+        "outputs": [
+          "right_xx"
+        ]
+      }
+    },
+    "recording_profile": "Full",
+    "selected_modules": [
+      0
+    ],
+    "selected_pairs": [],
+    "max_operations": 160,
+    "max_invocations": 32,
+    "next_operation_id": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "qk26d-audit-summary/1",
+  "ruff_programming_errors": 0,
+  "ruff_quality_findings": 775,
+  "ruff_quality_rules": {
+    "I001": 161,
+    "F401": 129,
+    "C408": 384,
+    "RUF007": 4,
+    "BLE001": 35,
+    "RET501": 1,
+    "PLR1711": 1,
+    "PERF102": 1,
+    "UP024": 1,
+    "F841": 8,
+    "TRY004": 14,
+    "B023": 8,
+    "FURB157": 2,
+    "SIM102": 2,
+    "PIE810": 1,
+    "UP031": 2,
+    "SIM117": 3,
+    "PLW1510": 11,
+    "RUF059": 3,
+    "F811": 1,
+    "C401": 3
+  },
+  "bandit_findings": 121,
+  "bandit_severity": {
+    "LOW": 120,
+    "MEDIUM": 1
+  },
+  "individual_dispositions": 896,
+  "dispositions_sha256": "18e813716e80898196483afd3ea2f213f7155eb62af5552b14098d437e2cbaeb",
+  "fixed_dependency": "Isolated optional/GPU environments upgraded setuptools from 79.0.1 to 84.1.0 after two distinct known advisories (one duplicate service record). Accepted torment environment unchanged.",
+  "final_optional_audit": "No known vulnerabilities found",
+  "final_gpu_audit": "No known vulnerabilities found",
+  "limits": [
+    "Known-vulnerability scan is time/service dependent.",
+    "Code-quality exceptions remain; not a claim of clean Ruff output.",
+    "Native scientific sources were not automatically rewritten."
+  ]
+}

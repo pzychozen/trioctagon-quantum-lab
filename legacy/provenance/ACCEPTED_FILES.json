@@ -1,0 +1,92 @@
+{
+  "schema": "quantum-kernel.authority-map/1",
+  "accepted_archive": {
+    "path": "archives/QK4_CODEX_DELIVERY_2026-12-04.zip",
+    "sha256": "41281a2eb4fa5a0b1ad101ba75e733b76cda994b37003948d5152a7468d2b9af",
+    "files": 517
+  },
+  "native_repository": "pzychozen/trioctagon-physics",
+  "native_commit": "83a7c0f5e21e1314a7fcf542dafebd2556433ff7",
+  "old_main": "6310de7ba1ef4f41ed6e7cd683cf9186585cdd11",
+  "runtime_modules": {
+    "QK0": "runtime/qk0.py",
+    "QK1": "runtime/qk1.py",
+    "QK2": "runtime/qk2.py",
+    "QK3": "runtime/qk3.py"
+  },
+  "files": [
+    {
+      "archive_member": "QK4/authority/QK3/authority/QK2/authority/QK1/authority/QK0/qk0.py",
+      "sha256": "ef9cceff3075d1570b1dba52e179da153f2721600c62f2fd7c94ea1122acc697",
+      "bytes": 5402,
+      "stage": "QK0",
+      "storage": "exact-file",
+      "path": "runtime/qk0.py"
+    },
+    {
+      "archive_member": "QK4/authority/QK3/authority/QK2/authority/QK1/authority/QK0/reference/source/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "stage": "QK0",
+      "storage": "exact-file",
+      "path": "authorities/native/LICENSE"
+    },
+    {
+      "archive_member": "QK4/authority/QK3/authority/QK2/authority/QK1/authority/QK0/reference/source/LICENSE_SCOPE.md",
+      "sha256": "5da42df1c921eef7a244e15b4b06060d8be70ff13832b3714f48196d084c4449",
+      "bytes": 1948,
+      "stage": "QK0",
+      "storage": "exact-file",
+      "path": "authorities/native/LICENSE_SCOPE.md"
+    },
+    {
+      "archive_member": "QK4/authority/QK3/authority/QK2/authority/QK1/authority/QK0/reference/source/kernel_physics/geometry.py",
+      "sha256": "18398bd15b12c2dc1711c3ea2769f50215f2bcad5335ced9ee23e4e6baf1ddbf",
+      "bytes": 6762,
+      "stage": "QK0",
+      "storage": "exact-file",
+      "path": "authorities/native/kernel_physics/geometry.py"
+    },
+    {
+      "archive_member": "QK4/authority/QK3/authority/QK2/authority/QK1/data/shell_graph.json",
+      "sha256": "a1ff7be15cb736c1a3ea2367ad2e6837aabad5cc08cd82d05c9f6733d6783682",
+      "bytes": 3679,
+      "stage": "QK1",
+      "storage": "exact-file",
+      "path": "runtime/data/shell_graph.json"
+    },
+    {
+      "archive_member": "QK4/authority/QK3/authority/QK2/authority/QK1/qk1.py",
+      "sha256": "5b472288df34426b8f91c97c4d2d3fef977fcf0c9d2eb72b57b9c9853a4f37b7",
+      "bytes": 5123,
+      "stage": "QK1",
+      "storage": "exact-file",
+      "path": "runtime/qk1.py"
+    },
+    {
+      "archive_member": "QK4/authority/QK3/authority/QK2/qk2.py",
+      "sha256": "9a80f3fc5a5ecb97c3a247fd0923bff032da9b8dcf372af1880f824f7c6df00e",
+      "bytes": 7580,
+      "stage": "QK2",
+      "storage": "exact-file",
+      "path": "runtime/qk2.py"
+    },
+    {
+      "archive_member": "QK4/authority/QK3/evidence/run_03/ENTANGLEMENT.json",
+      "sha256": "42c60f50b870687b634431a14e0f1f7bab333e44dbec6d9dee6bbc5b73d771b0",
+      "bytes": 190081,
+      "stage": "QK3",
+      "storage": "exact-file",
+      "path": "research/QK3/evidence/run_03/ENTANGLEMENT.json"
+    },
+    {
+      "archive_member": "QK4/authority/QK3/qk3.py",
+      "sha256": "1c393dbb0942d3d96acf766fb82eedd0bbe48afb985a5c6958db65b7dc04a163",
+      "bytes": 12609,
+      "stage": "QK3",
+      "storage": "exact-file",
+      "path": "runtime/qk3.py"
+    }
+  ],
+  "distribution_scope": "Exact accessible subset only; full archive retained privately, not a runtime dependency."
+}

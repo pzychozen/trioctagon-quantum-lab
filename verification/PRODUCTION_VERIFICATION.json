@@ -1,0 +1,103 @@
+{
+  "schema": "qk26d-verification-summary/1",
+  "date": "2026-12-06",
+  "authority": {
+    "sha256": "a8a6165be0cf147a6305d22db11dbb22b669e4341a152d53f8eeda042012df65",
+    "files": 220,
+    "manifest_entries": 219,
+    "scientific_sources": 27,
+    "passed": true
+  },
+  "accepted_application_tests": {
+    "tests": 105,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "seconds": 15.373523600006592,
+    "network": "socket creation denied"
+  },
+  "accepted_application_and_research_campaign": true,
+  "adapter_cases": 42,
+  "adapter_max_error": 1.5671457702085673e-15,
+  "checks": {
+    "final_jobs": 33,
+    "final_cli": 17,
+    "final_boundaries": 5,
+    "final_reliability": 22,
+    "final02_production_ui": 6,
+    "final02_workflows_computing": 13,
+    "final_training": 8,
+    "stress03": 18
+  },
+  "interop": {
+    "cases": 65,
+    "maximum_state_error": 7.424007904759032e-14,
+    "maximum_mps_reduction_error": 2.732842236604071e-11,
+    "measurement_counts": {
+      "0": 1037,
+      "1": 1011
+    },
+    "entangled_exact_error": 1.3566175960377791e-11,
+    "entangled_truncated_error": 0.15827272431430436
+  },
+  "gradient_check": {
+    "max_error": 3.335580145424899e-10,
+    "occurrences": 24,
+    "evaluations": 49
+  },
+  "stress": {
+    "rows": 10000,
+    "operations": 50000,
+    "wall_seconds": 39.315608399992925,
+    "resources": {
+      "bytes_read": 0,
+      "bytes_written": 0,
+      "checkpoint_seconds": 1.294598499967833,
+      "checkpoint_writes": 41,
+      "device": "CPU",
+      "device_state_bytes": 0,
+      "diagnostic_observation_seconds": 2.026869398643612,
+      "execution_seconds": 4.256820598879131,
+      "explicit_host_buffer_bound_bytes": 8388608,
+      "gate_seconds": 2.593111501279054,
+      "host_device_transfer_bytes": 0,
+      "host_state_and_tensor_working_bound_bytes": 256,
+      "maximum_causal_items": 0,
+      "observation_seconds": 0.2803169996914221,
+      "peak_rss_bytes": 47960064,
+      "rss_bytes": 46706688,
+      "state_bytes": 64
+    },
+    "recording": {
+      "buffer_peak_bytes": 262144,
+      "chunk_write_seconds": 7.053924599895254,
+      "chunks": 313,
+      "committed_tail_sha256": "9420e817019e6073140deb73c7815befaa40d72d37f99916485ef2744b628694",
+      "events": 80002,
+      "recorded_disk_bytes": 72298529
+    },
+    "estimated_ram_bytes": 96506112,
+    "estimated_permanent_disk_bytes": 144408704
+  },
+  "native_ui": {
+    "passed": true,
+    "rows": 48,
+    "operations": 96,
+    "device": "GPU",
+    "actions": [
+      "Actual native dialog observed with a safe one-byte warning threshold; configured resource budgets unchanged.",
+      "Native No declined with no experiment directory created.",
+      "Native Yes retried only the declared 48-row workload and completed on RTX 4090.",
+      "Full estimates retained in records; concise dialog has visible Yes/No choices."
+    ],
+    "scope": "Development native UI verification; owner acceptance remains pending."
+  },
+  "source_scope": "All computational Python bytes match fresh01; final UI dialog matches fresh02. All final Python bytes match fresh02. Final packaging is independently checked in the external receipt.",
+  "limits": [
+    "QK26-D live Linux/container deployment not executed; resource fixtures only.",
+    "One physical RTX 4090, not multi-device or distributed-state validation.",
+    "Optional MPS is a restricted logical adapter, not a full native recorder replacement.",
+    "No installed PyTorch/PennyLane integration tested.",
+    "Owner testing, GPT review and licensing remain pending."
+  ]
+}

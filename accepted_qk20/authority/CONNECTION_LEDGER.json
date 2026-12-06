@@ -1,0 +1,626 @@
+{
+  "rows": [
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "category": "original_principal_section_segment_also_face_chord",
+      "graph_distance": 3,
+      "squared_length": "1",
+      "generators": {
+        "Y": "-sqrt(3)/3",
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        0,
+        10
+      ],
+      "category": "original_principal_section_segment_also_face_chord",
+      "graph_distance": 3,
+      "squared_length": "1",
+      "generators": {
+        "Y": "sqrt(3)/3",
+        "Z": "-sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "category": "original_octagon_mesh_edge",
+      "graph_distance": 1,
+      "squared_length": "3 - 2*sqrt(2)",
+      "generators": {
+        "Y": "-sqrt(3)/3"
+      },
+      "owner_side": true,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        1,
+        8
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        1,
+        9
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 4,
+      "squared_length": "1/2",
+      "generators": {
+        "Y": "sqrt(3)/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        1,
+        14
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "-sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        1,
+        15
+      ],
+      "category": "original_reference_gap_connector",
+      "graph_distance": 2,
+      "squared_length": "3/2 - sqrt(2)",
+      "generators": {
+        "X": "1"
+      },
+      "owner_side": false,
+      "owner_gap": true
+    },
+    {
+      "pair": [
+        2,
+        8
+      ],
+      "category": "original_reference_gap_connector",
+      "graph_distance": 2,
+      "squared_length": "3/2 - sqrt(2)",
+      "generators": {
+        "Y": "sqrt(3)/3"
+      },
+      "owner_side": false,
+      "owner_gap": true
+    },
+    {
+      "pair": [
+        2,
+        9
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        2,
+        14
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 4,
+      "squared_length": "1/2",
+      "generators": {
+        "X": "1"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        2,
+        15
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "-sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        3,
+        10
+      ],
+      "category": "original_principal_section_segment_also_face_chord",
+      "graph_distance": 3,
+      "squared_length": "1",
+      "generators": {
+        "X": "1",
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        4,
+        7
+      ],
+      "category": "original_principal_section_segment_also_face_chord",
+      "graph_distance": 3,
+      "squared_length": "1",
+      "generators": {
+        "Y": "-sqrt(3)/3",
+        "Z": "-sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        4,
+        11
+      ],
+      "category": "original_principal_section_segment_also_face_chord",
+      "graph_distance": 3,
+      "squared_length": "1",
+      "generators": {
+        "X": "1",
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        5,
+        6
+      ],
+      "category": "original_octagon_mesh_edge",
+      "graph_distance": 1,
+      "squared_length": "3 - 2*sqrt(2)",
+      "generators": {
+        "Y": "-sqrt(3)/3"
+      },
+      "owner_side": true,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        5,
+        12
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        5,
+        13
+      ],
+      "category": "original_reference_gap_connector",
+      "graph_distance": 2,
+      "squared_length": "3/2 - sqrt(2)",
+      "generators": {
+        "Y": "sqrt(3)/3"
+      },
+      "owner_side": false,
+      "owner_gap": true
+    },
+    {
+      "pair": [
+        5,
+        16
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "-sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        5,
+        17
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 4,
+      "squared_length": "1/2",
+      "generators": {
+        "X": "1"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        6,
+        12
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 4,
+      "squared_length": "1/2",
+      "generators": {
+        "Y": "sqrt(3)/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        6,
+        13
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        6,
+        16
+      ],
+      "category": "original_reference_gap_connector",
+      "graph_distance": 2,
+      "squared_length": "3/2 - sqrt(2)",
+      "generators": {
+        "X": "1"
+      },
+      "owner_side": false,
+      "owner_gap": true
+    },
+    {
+      "pair": [
+        6,
+        17
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "-sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        7,
+        11
+      ],
+      "category": "original_principal_section_segment_also_face_chord",
+      "graph_distance": 3,
+      "squared_length": "1",
+      "generators": {
+        "Y": "sqrt(3)/3",
+        "Z": "-sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        8,
+        9
+      ],
+      "category": "original_octagon_mesh_edge",
+      "graph_distance": 1,
+      "squared_length": "3 - 2*sqrt(2)",
+      "generators": {
+        "X": "1"
+      },
+      "owner_side": true,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        8,
+        14
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        8,
+        15
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 4,
+      "squared_length": "1/2",
+      "generators": {
+        "Y": "-sqrt(3)/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        9,
+        14
+      ],
+      "category": "original_reference_gap_connector",
+      "graph_distance": 2,
+      "squared_length": "3/2 - sqrt(2)",
+      "generators": {
+        "Y": "-sqrt(3)/3"
+      },
+      "owner_side": false,
+      "owner_gap": true
+    },
+    {
+      "pair": [
+        9,
+        15
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        12,
+        13
+      ],
+      "category": "original_octagon_mesh_edge",
+      "graph_distance": 1,
+      "squared_length": "3 - 2*sqrt(2)",
+      "generators": {
+        "X": "1"
+      },
+      "owner_side": true,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        12,
+        16
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        12,
+        17
+      ],
+      "category": "original_reference_gap_connector",
+      "graph_distance": 2,
+      "squared_length": "3/2 - sqrt(2)",
+      "generators": {
+        "Y": "-sqrt(3)/3"
+      },
+      "owner_side": false,
+      "owner_gap": true
+    },
+    {
+      "pair": [
+        13,
+        16
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 4,
+      "squared_length": "1/2",
+      "generators": {
+        "Y": "-sqrt(3)/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        13,
+        17
+      ],
+      "category": "derived_chord_between_existing_vertices",
+      "graph_distance": 3,
+      "squared_length": "5/2 - 3*sqrt(2)/2",
+      "generators": {
+        "Z": "sqrt(3)*I/3"
+      },
+      "owner_side": false,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        14,
+        15
+      ],
+      "category": "original_octagon_mesh_edge",
+      "graph_distance": 1,
+      "squared_length": "3 - 2*sqrt(2)",
+      "generators": {
+        "Y": "sqrt(3)/3"
+      },
+      "owner_side": true,
+      "owner_gap": false
+    },
+    {
+      "pair": [
+        16,
+        17
+      ],
+      "category": "original_octagon_mesh_edge",
+      "graph_distance": 1,
+      "squared_length": "3 - 2*sqrt(2)",
+      "generators": {
+        "Y": "sqrt(3)/3"
+      },
+      "owner_side": true,
+      "owner_gap": false
+    }
+  ],
+  "summary": {
+    "X": {
+      "derived_chord_between_existing_vertices": 2,
+      "original_octagon_mesh_edge": 2,
+      "original_principal_section_segment_also_face_chord": 2,
+      "original_reference_gap_connector": 2,
+      "total": 8
+    },
+    "Y": {
+      "derived_chord_between_existing_vertices": 4,
+      "original_octagon_mesh_edge": 4,
+      "original_principal_section_segment_also_face_chord": 4,
+      "original_reference_gap_connector": 4,
+      "total": 16
+    },
+    "Z": {
+      "derived_chord_between_existing_vertices": 12,
+      "original_principal_section_segment_also_face_chord": 6,
+      "total": 18
+    },
+    "X+Z": {
+      "derived_chord_between_existing_vertices": 14,
+      "original_octagon_mesh_edge": 2,
+      "original_principal_section_segment_also_face_chord": 6,
+      "original_reference_gap_connector": 2,
+      "total": 24
+    },
+    "X+Y+Z": {
+      "derived_chord_between_existing_vertices": 18,
+      "original_octagon_mesh_edge": 6,
+      "original_principal_section_segment_also_face_chord": 6,
+      "original_reference_gap_connector": 6,
+      "total": 36
+    }
+  },
+  "rotation_triangles": [
+    [
+      0,
+      3,
+      10
+    ],
+    [
+      1,
+      8,
+      14
+    ],
+    [
+      2,
+      9,
+      15
+    ],
+    [
+      4,
+      11,
+      7
+    ],
+    [
+      5,
+      12,
+      16
+    ],
+    [
+      6,
+      13,
+      17
+    ]
+  ],
+  "vertical_reflection": [
+    0,
+    15,
+    14,
+    10,
+    11,
+    17,
+    16,
+    7,
+    9,
+    8,
+    3,
+    4,
+    13,
+    12,
+    2,
+    1,
+    6,
+    5
+  ],
+  "horizontal_reflection": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    17,
+    16,
+    15,
+    14
+  ],
+  "fixed_reflection_sites": [
+    0,
+    7
+  ],
+  "matrix_convention": "entries H[a,b] displayed; basis |i> -> |image[i]>; unordered support pairs only, not physical wires"
+}

@@ -1,0 +1,203 @@
+{
+  "schema": "trioctagon-v0.1-final-release-verification/1",
+  "date": "2026-12-06",
+  "passed": true,
+  "accepted_input": {
+    "sha256": "822f752c36134272f27e883561a76d7f4530f3b30a64a41d404799533738589c",
+    "crc": "passed",
+    "files": 252,
+    "manifest_entries": 251,
+    "exact_membership": true
+  },
+  "preservation": {
+    "scientific_files_unchanged": 27,
+    "executable_files_unchanged": 130,
+    "historical_evidence_files_unchanged": 23
+  },
+  "fresh_installation": {
+    "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "sympy": "1.14.0",
+      "mpmath": "1.3.0",
+      "pip": "26.3",
+      "setuptools": "84.1.0"
+    },
+    "fresh_isolated_environment": true
+  },
+  "offline_unit_suite": {
+    "tests": 105,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "seconds": 14.999271299995598,
+    "network": "socket creation denied"
+  },
+  "checks": {
+    "adapters": 28,
+    "jobs": 30,
+    "reliability": 22,
+    "computing_ui": 13,
+    "resource_ui": 6,
+    "cli": 17
+  },
+  "inherited_complete_wrapper_passed": true,
+  "deployment": {
+    "required_notice_files": [
+      "LICENSE",
+      "LICENSES/CC-BY-4.0.txt",
+      "LICENSE_SCOPE.md",
+      "LICENSING_AND_ATTRIBUTION.md",
+      "LICENSING_FILE_INVENTORY.json",
+      "NOTICE",
+      "RELEASE_STATUS.md",
+      "THIRD_PARTY_NOTICES.md",
+      "legacy/authorities/native/LICENSE",
+      "legacy/authorities/native/LICENSE_SCOPE.md"
+    ],
+    "all_notice_bytes_verified": true,
+    "detached_inference_without_training_records": true
+  },
+  "screenshots": {
+    "count": 6,
+    "source": "unchanged actual application captures in accepted QK26-D",
+    "visual_privacy_review": "passed"
+  },
+  "privacy_screen": {
+    "accepted_payload_selected_pattern_matches": 0,
+    "scope": "Absolute owner/workspace paths, private TORMENT reference patterns, private-key/token and credential-assignment shapes; bounded screen, not a universal secrecy guarantee."
+  },
+  "runs": [
+    {
+      "name": "inherited_release",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 111.491886600008,
+      "command": [
+        "python",
+        "-B",
+        "tools/verify_research.py",
+        "--output",
+        "OUTPUT/inherited"
+      ]
+    },
+    {
+      "name": "cpu_adapters",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 1.2828354999946896,
+      "command": [
+        "python",
+        "-B",
+        "tests/computing_adapters.py",
+        "--output",
+        "OUTPUT/adapters"
+      ]
+    },
+    {
+      "name": "cpu_jobs",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 107.40208050000365,
+      "command": [
+        "python",
+        "-B",
+        "tests/computing_jobs.py",
+        "--output",
+        "OUTPUT/jobs"
+      ]
+    },
+    {
+      "name": "reliability",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 1.6032943000027444,
+      "command": [
+        "python",
+        "-B",
+        "tests/production_reliability.py",
+        "--output",
+        "OUTPUT/reliability"
+      ]
+    },
+    {
+      "name": "computing_ui",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 5.430233600010979,
+      "command": [
+        "python",
+        "-B",
+        "tests/workflows_computing.py",
+        "--output",
+        "OUTPUT/computing_ui"
+      ]
+    },
+    {
+      "name": "resource_ui",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 1.2506738000083715,
+      "command": [
+        "python",
+        "-B",
+        "tests/production_ui.py",
+        "--output",
+        "OUTPUT/resource_ui"
+      ]
+    },
+    {
+      "name": "computing_cli",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 71.74296370000229,
+      "command": [
+        "python",
+        "-B",
+        "tests/computing_cli_workflows.py",
+        "--output",
+        "OUTPUT/computing_cli"
+      ]
+    },
+    {
+      "name": "pip_check",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 0.48335509999014903,
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "pip",
+        "check"
+      ]
+    }
+  ],
+  "not_repeated": [
+    "GPU/MPS/OpenQASM external simulator campaign",
+    "kernel optimizer campaign",
+    "original performance timings",
+    "dependency vulnerability campaign",
+    "native pointer/button/dialog manual tests",
+    "Linux/container or multi-GPU execution"
+  ],
+  "private_logs": {
+    "computing_cli.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "computing_cli.stdout.txt": "ae8365c55be7fd9a560e7ca557c70ce1c15c8473d859e026a59c7aa2c3de3fd1",
+    "computing_ui.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "computing_ui.stdout.txt": "81fa24e8afaeac0aa381464dedb3ee9782eea48f448b7c95989cf10905bff953",
+    "cpu_adapters.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cpu_adapters.stdout.txt": "7664ed3a1aee7eca5bddf222b8f683216a97923348fc18185c20c0ded6f9ed91",
+    "cpu_jobs.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cpu_jobs.stdout.txt": "7cb82ce5972cee109e7d355bc18ee32ed7cdf49755d46ccadc339176259ded73",
+    "inherited_release.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "inherited_release.stdout.txt": "015d6388b8ccc36bd0528289f5891d8817fe37f3e30c3e063fdc3414137dfcc5",
+    "pip_check.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pip_check.stdout.txt": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+    "reliability.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reliability.stdout.txt": "d78bfbf9a00e24b0fcd28b18d1fd907b1294da8427262efab2fffeba602eaead",
+    "resource_ui.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resource_ui.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

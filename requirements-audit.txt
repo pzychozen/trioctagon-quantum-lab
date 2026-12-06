@@ -1,0 +1,5 @@
+# Optional isolated verification/audit environment, not CPU runtime requirements.
+ruff==0.17.6
+bandit==1.9.4
+pip-audit==2.10.1
+setuptools==84.1.0

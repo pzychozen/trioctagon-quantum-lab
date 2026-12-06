@@ -1,0 +1,17 @@
+TriOctagon Quantum Lab v0.1
+Copyright 2026 Hilmir Frímann Halldórsson / pzychozen, for owner-controlled material.
+
+Application software is licensed under Apache-2.0. The specifically listed
+research-derived support data is licensed under CC BY 4.0. See LICENSE_SCOPE.md
+and LICENSING_FILE_INVENTORY.json for exact file assignments and exceptions.
+Existing native software attribution and its original license scope are retained.
+
+Hilmir Frímann Halldórsson / pzychozen: original geometry, conceptual development,
+research direction, architecture and product design.
+Codex: implementation, engineering, mathematical investigation, experiments,
+verification and release preparation.
+GPT: mathematical collaboration, scientific direction, architecture, research
+planning and independent review.
+
+These contribution credits are not a grant of third-party rights, a statement
+that AI systems own copyrights, or an endorsement by their providers.

@@ -1,0 +1,124 @@
+{
+  "schema": "trioctagon-lab-circuit-v1",
+  "qubits": 2,
+  "gates": [
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Wait",
+      "targets": [],
+      "angle": 0.5,
+      "duration": 0.5,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    }
+  ],
+  "name": "Storage experiment",
+  "initial": "++",
+  "auxiliary": "Matched uniform",
+  "seed": 42,
+  "noise": "Broken symmetry",
+  "strength": 0.7,
+  "noise_schedule": "First gate only",
+  "input_theta": 0.37,
+  "input_phi": 0.23,
+  "branch": "Sample"
+}

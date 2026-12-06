@@ -1,0 +1,18 @@
+{
+  "schema": "qk26c-baseline-preservation/1",
+  "authority_sha256": "8c1158daf798051ec3d071e74da1bf6b704c93f0d43f08a86839d3fdd6d5acd0",
+  "accepted_files": 186,
+  "accepted_scientific_sources": 27,
+  "exact_scientific_bytes": true,
+  "modified_in_candidate": [
+    "CAPABILITIES.md",
+    "INSTALL.md",
+    "LICENSING_AND_ATTRIBUTION.md",
+    "LICENSING_FILE_INVENTORY.json",
+    "MANIFEST.sha256",
+    "quantum_lab.py",
+    "README.md",
+    "VERIFY.md"
+  ],
+  "scope": "Original archive and baseline extraction unchanged. Only the main Python entry point changes among inherited executable files; all feature code is added separately. Modified documents/metadata are candidate editions."
+}

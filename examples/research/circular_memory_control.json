@@ -1,0 +1,304 @@
+{
+  "schema": "trioctagon-network",
+  "version": 4,
+  "nodes": [
+    {
+      "id": "node-0",
+      "type": "trioctagon.qubit",
+      "position": [
+        2.5,
+        0.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-1",
+      "type": "trioctagon.qubit",
+      "position": [
+        -1.2499999999999996,
+        2.165063509461097,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-2",
+      "type": "trioctagon.qubit",
+      "position": [
+        -1.250000000000001,
+        -2.1650635094610964,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    }
+  ],
+  "topology": {
+    "quantum": [
+      {
+        "id": "connection-0",
+        "kind": "Basic",
+        "source": "node-0",
+        "target": "node-1",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-1",
+        "kind": "Basic",
+        "source": "node-1",
+        "target": "node-2",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-2",
+        "kind": "Basic",
+        "source": "node-2",
+        "target": "node-0",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      }
+    ],
+    "classical": []
+  },
+  "schedule": [
+    {
+      "kind": "Ry",
+      "targets": [
+        "node-0"
+      ],
+      "angle": 0.0,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-0"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-1"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-1",
+        "node-0"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-2"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-3"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-1",
+        "node-2"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-4"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-2",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-5"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-1",
+        "node-2"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-6"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-2",
+        "node-0"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-7"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-2"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-8"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-2",
+        "node-0"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-9"
+    }
+  ],
+  "groups": [],
+  "execution": {
+    "name": "Circular memory",
+    "initial": "000",
+    "seed": 42,
+    "auxiliary": "Matched uniform",
+    "input_theta": 0.37,
+    "input_phi": 0.23,
+    "forced_outcomes": {},
+    "disconnected_control": false,
+    "noise": "Off",
+    "notes": "",
+    "execution_backend": "Pure-state logical"
+  },
+  "layout": {
+    "arrangement": "Linear",
+    "camera": {
+      "yaw": 25.0,
+      "pitch": 25.0,
+      "zoom": 55.0,
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "next_node_id": 3,
+  "gap_policies": {},
+  "next_connection_id": 3,
+  "program": {
+    "inputs": {
+      "signal": {
+        "default": 0.1,
+        "min": -1,
+        "max": 1,
+        "unit": "pi",
+        "targets": [
+          {
+            "kind": "angle",
+            "operation": "op-0"
+          }
+        ]
+      }
+    },
+    "parameters_bindings": {},
+    "outputs": {
+      "response": {
+        "kind": "p1",
+        "nodes": [
+          "node-0"
+        ]
+      },
+      "z": {
+        "kind": "bloch",
+        "nodes": [
+          "node-0"
+        ],
+        "axis": "Z"
+      }
+    },
+    "instances": {},
+    "recording_profile": "Full",
+    "selected_modules": [
+      0
+    ],
+    "selected_pairs": [],
+    "max_operations": 160,
+    "max_invocations": 32,
+    "next_operation_id": 10
+  }
+}

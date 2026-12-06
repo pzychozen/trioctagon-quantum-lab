@@ -1,0 +1,163 @@
+{
+  "schema": "trioctagon-network",
+  "version": 3,
+  "nodes": [
+    {
+      "id": "node-0",
+      "type": "trioctagon.qubit",
+      "position": [
+        -1.8,
+        0,
+        0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-1",
+      "type": "trioctagon.qubit",
+      "position": [
+        1.8,
+        0,
+        0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    }
+  ],
+  "topology": {
+    "quantum": [
+      {
+        "id": "connection-0",
+        "kind": "Basic",
+        "source": "node-0",
+        "target": "node-1",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-1",
+        "kind": "Core",
+        "source": "node-0",
+        "target": "node-1",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-2",
+        "kind": "Gap",
+        "source": "node-0",
+        "target": "node-1",
+        "source_port": "top.g0",
+        "target_port": "bottom.g2",
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      }
+    ],
+    "classical": []
+  },
+  "schedule": [
+    {
+      "kind": "H",
+      "targets": [
+        "node-0"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "connection-0",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "connection-1",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "connection-2",
+      "operation_id": ""
+    }
+  ],
+  "groups": [],
+  "execution": {
+    "name": "Three connection types",
+    "initial": "00",
+    "seed": 42,
+    "auxiliary": "Matched uniform",
+    "input_theta": 0.37,
+    "input_phi": 0.23,
+    "forced_outcomes": {},
+    "disconnected_control": false,
+    "noise": "Off",
+    "notes": "",
+    "execution_backend": "Logical network"
+  },
+  "layout": {
+    "arrangement": "Linear",
+    "camera": {
+      "yaw": 15.0,
+      "pitch": 35.0,
+      "zoom": 100.0,
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "next_node_id": 2,
+  "gap_policies": {},
+  "next_connection_id": 3
+}

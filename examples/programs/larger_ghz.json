@@ -1,0 +1,569 @@
+{
+  "schema": "trioctagon-network",
+  "version": 4,
+  "nodes": [
+    {
+      "id": "node-0",
+      "type": "trioctagon.qubit",
+      "position": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-1",
+      "type": "trioctagon.qubit",
+      "position": [
+        5.196152422706632,
+        2.9999999999999996,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-2",
+      "type": "trioctagon.qubit",
+      "position": [
+        3.000000000000001,
+        5.196152422706632,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-3",
+      "type": "trioctagon.qubit",
+      "position": [
+        3.6739403974420594e-16,
+        6.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-4",
+      "type": "trioctagon.qubit",
+      "position": [
+        -2.9999999999999987,
+        5.196152422706632,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-5",
+      "type": "trioctagon.qubit",
+      "position": [
+        -5.196152422706632,
+        2.9999999999999996,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-6",
+      "type": "trioctagon.qubit",
+      "position": [
+        -6.0,
+        7.347880794884119e-16,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-7",
+      "type": "trioctagon.qubit",
+      "position": [
+        -5.196152422706633,
+        -2.9999999999999982,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-8",
+      "type": "trioctagon.qubit",
+      "position": [
+        -3.0000000000000027,
+        -5.196152422706631,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-9",
+      "type": "trioctagon.qubit",
+      "position": [
+        -1.102182119232618e-15,
+        -6.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-10",
+      "type": "trioctagon.qubit",
+      "position": [
+        3.000000000000001,
+        -5.196152422706632,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-11",
+      "type": "trioctagon.qubit",
+      "position": [
+        5.19615242270663,
+        -3.0000000000000027,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    }
+  ],
+  "topology": {
+    "quantum": [
+      {
+        "id": "connection-0",
+        "kind": "Core",
+        "source": "node-0",
+        "target": "node-1",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-1",
+        "kind": "Core",
+        "source": "node-1",
+        "target": "node-2",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-2",
+        "kind": "Core",
+        "source": "node-2",
+        "target": "node-3",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-3",
+        "kind": "Core",
+        "source": "node-3",
+        "target": "node-4",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-4",
+        "kind": "Core",
+        "source": "node-4",
+        "target": "node-5",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-5",
+        "kind": "Core",
+        "source": "node-5",
+        "target": "node-6",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-6",
+        "kind": "Core",
+        "source": "node-6",
+        "target": "node-7",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-7",
+        "kind": "Core",
+        "source": "node-7",
+        "target": "node-8",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-8",
+        "kind": "Core",
+        "source": "node-8",
+        "target": "node-9",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-9",
+        "kind": "Core",
+        "source": "node-9",
+        "target": "node-10",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      },
+      {
+        "id": "connection-10",
+        "kind": "Core",
+        "source": "node-10",
+        "target": "node-11",
+        "source_port": null,
+        "target_port": null,
+        "enabled": true,
+        "rule": "declared-gates",
+        "config": {}
+      }
+    ],
+    "classical": []
+  },
+  "schedule": [
+    {
+      "kind": "H",
+      "targets": [
+        "node-0"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-0"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-1"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-1",
+        "node-2"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-2"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-2",
+        "node-3"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-3"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-3",
+        "node-4"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-4"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-4",
+        "node-5"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-5"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-5",
+        "node-6"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-6"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-6",
+        "node-7"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-7"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-7",
+        "node-8"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-8"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-8",
+        "node-9"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-9"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-9",
+        "node-10"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-10"
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-10",
+        "node-11"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-11"
+    }
+  ],
+  "groups": [],
+  "execution": {
+    "name": "Larger GHZ",
+    "initial": "000000000000",
+    "seed": 42,
+    "auxiliary": "Matched uniform",
+    "input_theta": 0.37,
+    "input_phi": 0.23,
+    "forced_outcomes": {},
+    "disconnected_control": false,
+    "noise": "Off",
+    "notes": "",
+    "execution_backend": "Pure-state logical"
+  },
+  "layout": {
+    "arrangement": "Linear",
+    "camera": {
+      "yaw": 25.0,
+      "pitch": 25.0,
+      "zoom": 55.0,
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "next_node_id": 12,
+  "gap_policies": {},
+  "next_connection_id": 11,
+  "program": {
+    "inputs": {},
+    "parameters_bindings": {},
+    "outputs": {
+      "first": {
+        "kind": "p1",
+        "nodes": [
+          "node-0"
+        ]
+      },
+      "last": {
+        "kind": "p1",
+        "nodes": [
+          "node-11"
+        ]
+      },
+      "zz": {
+        "kind": "correlation",
+        "nodes": [
+          "node-0",
+          "node-11"
+        ],
+        "axis": "ZZ"
+      }
+    },
+    "instances": {},
+    "recording_profile": "Selected",
+    "selected_modules": [
+      0,
+      5,
+      11
+    ],
+    "selected_pairs": [
+      [
+        0,
+        11
+      ],
+      [
+        5,
+        11
+      ]
+    ],
+    "max_operations": 512,
+    "max_invocations": 32,
+    "next_operation_id": 12
+  }
+}

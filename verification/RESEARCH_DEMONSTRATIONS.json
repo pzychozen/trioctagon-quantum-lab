@@ -1,0 +1,303 @@
+{
+  "order": {
+    "forward": {
+      "q0_X": -0.3309884907873166,
+      "q0_Y": 0.7110045531844731,
+      "q0_Z": 0.6204185235123802
+    },
+    "reverse": {
+      "q0_X": 0.6077778762113483,
+      "q0_Y": 0.4956681438934124,
+      "q0_Z": 0.6204185235123802
+    },
+    "control_forward": {
+      "response": 0.09549150281252775,
+      "z": 0.8090169943749599
+    },
+    "control_reverse": {
+      "response": 0.09549150281252823,
+      "z": 0.8090169943749603
+    }
+  },
+  "learning": {
+    "Delayed recall": {
+      "metrics": {
+        "network_readout": {
+          "training": {
+            "mse": 0.014995585136268863,
+            "mae": 0.09950453655719532,
+            "rows": 42
+          },
+          "held_out": {
+            "mse": 0.06475118405570957,
+            "mae": 0.19766157853053112,
+            "rows": 21
+          }
+        },
+        "current_input_only": {
+          "training": {
+            "mse": 0.06193181818214026,
+            "mae": 0.2477273268385385,
+            "rows": 42
+          },
+          "held_out": {
+            "mse": 0.06702344220585296,
+            "mae": 0.2579002447993663,
+            "rows": 21
+          }
+        },
+        "classical_one_lag_interactions": {
+          "training": {
+            "mse": 3.583842643990634e-11,
+            "mae": 5.952237595060235e-06,
+            "rows": 42
+          },
+          "held_out": {
+            "mse": 3.9118353759360096e-11,
+            "mae": 6.224290367837358e-06,
+            "rows": 21
+          }
+        },
+        "reset_between_inputs": {
+          "training": {
+            "mse": 0.06193181818182712,
+            "mae": 0.24772728174599598,
+            "rows": 42
+          },
+          "held_out": {
+            "mse": 0.06702354333190778,
+            "mae": 0.2579004015496331,
+            "rows": 21
+          }
+        }
+      },
+      "reload_error": 0.0
+    },
+    "Temporal pattern": {
+      "metrics": {
+        "network_readout": {
+          "training": {
+            "mse": 0.08797675397679723,
+            "mae": 0.23364636423081803,
+            "rows": 42,
+            "binary_accuracy_at_half": 0.9047619047619048
+          },
+          "held_out": {
+            "mse": 0.6054648914214708,
+            "mae": 0.5738273101619142,
+            "rows": 21,
+            "binary_accuracy_at_half": 0.6666666666666666
+          }
+        },
+        "current_input_only": {
+          "training": {
+            "mse": 0.12987012991219787,
+            "mae": 0.2597437935372066,
+            "rows": 42,
+            "binary_accuracy_at_half": 0.7619047619047619
+          },
+          "held_out": {
+            "mse": 0.1286880467241008,
+            "mae": 0.24675563206618584,
+            "rows": 21,
+            "binary_accuracy_at_half": 0.6666666666666666
+          }
+        },
+        "classical_one_lag_interactions": {
+          "training": {
+            "mse": 9.706996272052327e-11,
+            "mae": 8.894633628237872e-06,
+            "rows": 42,
+            "binary_accuracy_at_half": 1.0
+          },
+          "held_out": {
+            "mse": 6.940107152386014e-11,
+            "mae": 7.670880870405022e-06,
+            "rows": 21,
+            "binary_accuracy_at_half": 1.0
+          }
+        },
+        "reset_between_inputs": {
+          "training": {
+            "mse": 0.12987012987129848,
+            "mae": 0.2597408487181033,
+            "rows": 42,
+            "binary_accuracy_at_half": 0.7619047619047619
+          },
+          "held_out": {
+            "mse": 0.12868925138155368,
+            "mae": 0.2467536443132912,
+            "rows": 21,
+            "binary_accuracy_at_half": 0.6666666666666666
+          }
+        }
+      },
+      "reload_error": 0.0
+    },
+    "Delayed XOR": {
+      "metrics": {
+        "network_readout": {
+          "training": {
+            "mse": 0.11110985401263437,
+            "mae": 0.28870227081984606,
+            "rows": 42,
+            "binary_accuracy_at_half": 0.8809523809523809
+          },
+          "held_out": {
+            "mse": 0.6959034298448975,
+            "mae": 0.60902521618228,
+            "rows": 21,
+            "binary_accuracy_at_half": 0.6190476190476191
+          }
+        },
+        "current_input_only": {
+          "training": {
+            "mse": 0.24772727272727563,
+            "mae": 0.49545454569994807,
+            "rows": 42,
+            "binary_accuracy_at_half": 0.5476190476190477
+          },
+          "held_out": {
+            "mse": 0.26809425521,
+            "mae": 0.5158008675186837,
+            "rows": 21,
+            "binary_accuracy_at_half": 0.3333333333333333
+          }
+        },
+        "classical_one_lag_interactions": {
+          "training": {
+            "mse": 1.4076510147710556e-10,
+            "mae": 1.1796500667933463e-05,
+            "rows": 42,
+            "binary_accuracy_at_half": 1.0
+          },
+          "held_out": {
+            "mse": 1.536481778906137e-10,
+            "mae": 1.2335682886013172e-05,
+            "rows": 21,
+            "binary_accuracy_at_half": 1.0
+          }
+        },
+        "reset_between_inputs": {
+          "training": {
+            "mse": 0.2477272727272728,
+            "mae": 0.49545454549544676,
+            "rows": 42,
+            "binary_accuracy_at_half": 0.5476190476190477
+          },
+          "held_out": {
+            "mse": 0.26809425439385104,
+            "mae": 0.5158008660871745,
+            "rows": 21,
+            "binary_accuracy_at_half": 0.3333333333333333
+          }
+        }
+      },
+      "reload_error": 0.0
+    }
+  },
+  "quantization": {
+    "none": {
+      "outputs": {
+        "q0_X": -0.3309884907873166,
+        "q0_Y": 0.7110045531844731,
+        "q0_Z": 0.6204185235123802
+      },
+      "raw_outputs": {
+        "q0_X": -0.3309884907873166,
+        "q0_Y": 0.7110045531844731,
+        "q0_Z": 0.6204185235123802
+      },
+      "model_time": 3.6
+    },
+    "information": {
+      "outputs": {
+        "q0_X": -0.5,
+        "q0_Y": 0.3,
+        "q0_Z": 0.9
+      },
+      "raw_outputs": {
+        "q0_X": -0.4571067811865475,
+        "q0_Y": 0.25,
+        "q0_Z": 0.8535533905932736
+      },
+      "model_time": 3.6
+    },
+    "timing": {
+      "outputs": {
+        "q0_X": -0.3309884907873166,
+        "q0_Y": 0.7110045531844731,
+        "q0_Z": 0.6204185235123802
+      },
+      "raw_outputs": {
+        "q0_X": -0.3309884907873166,
+        "q0_Y": 0.7110045531844731,
+        "q0_Z": 0.6204185235123802
+      },
+      "model_time": 3.0
+    },
+    "combined": {
+      "outputs": {
+        "q0_X": -0.5,
+        "q0_Y": 0.3,
+        "q0_Z": 0.9
+      },
+      "raw_outputs": {
+        "q0_X": -0.4571067811865475,
+        "q0_Y": 0.25,
+        "q0_Z": 0.8535533905932736
+      },
+      "model_time": 3.0
+    }
+  },
+  "branches": [
+    {
+      "passed": true,
+      "boundary": 5,
+      "completed_operations": 10,
+      "first_divergence": 6
+    },
+    {
+      "passed": true,
+      "boundary": 5,
+      "completed_operations": 10,
+      "first_divergence": 6
+    }
+  ],
+  "ranking": [
+    {
+      "name": "candidate-1",
+      "mse": 0.356025646558671,
+      "operations": 12
+    },
+    {
+      "name": "candidate-3",
+      "mse": 0.3722643255393339,
+      "operations": 12
+    },
+    {
+      "name": "candidate-5",
+      "mse": 0.4107910407774873,
+      "operations": 12
+    },
+    {
+      "name": "candidate-4",
+      "mse": 0.4258461184333613,
+      "operations": 6
+    },
+    {
+      "name": "candidate-2",
+      "mse": 0.4758106290858474,
+      "operations": 6
+    },
+    {
+      "name": "candidate-0",
+      "mse": 0.5331481435020735,
+      "operations": 6
+    }
+  ],
+  "geometric_logical_maximum_error": 5.551115123125783e-16,
+  "passed": true,
+  "replayed_program_recordings": 259,
+  "scope": "Engineering demonstrations, predefined small datasets and conventional controls. No mathematical or hardware superiority requirement."
+}

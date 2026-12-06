@@ -1,0 +1,84 @@
+{
+  "schema": "trioctagon-lab-circuit-v1",
+  "qubits": 3,
+  "gates": [
+    {
+      "kind": "H",
+      "targets": [
+        1
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        1,
+        2
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        0,
+        1
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "H",
+      "targets": [
+        0
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Measure",
+      "targets": [
+        0
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "source",
+      "condition_key": "",
+      "condition_value": 1
+    },
+    {
+      "kind": "Measure",
+      "targets": [
+        1
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "relay",
+      "condition_key": "",
+      "condition_value": 1
+    }
+  ],
+  "name": "Teleport uncorrected",
+  "initial": "teleport",
+  "auxiliary": "Matched uniform",
+  "seed": 42,
+  "noise": "Off",
+  "strength": 0.2,
+  "noise_schedule": "Sustained",
+  "input_theta": 0.37,
+  "input_phi": 0.23,
+  "branch": "Sample"
+}

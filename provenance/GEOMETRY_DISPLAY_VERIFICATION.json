@@ -1,0 +1,28 @@
+{
+  "original_labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "vertices": 18,
+  "maximum_coordinate_error": 0.0,
+  "source_sha256": "18398bd15b12c2dc1711c3ea2769f50215f2bcad5335ced9ee23e4e6baf1ddbf",
+  "numeric_coordinate_sha256": "7a3a899442736f32d909ac2cab4a9e08d7a0c1045ff0be1d30d3e9214af3485b",
+  "owner_gap_pairs_exact": true,
+  "projection_note": "Top and bottom project paired front/rear vertices to the same position; both retain original labels."
+}

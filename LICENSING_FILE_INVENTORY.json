@@ -1,0 +1,2384 @@
+{
+  "schema": "trioctagon-file-license-inventory/2",
+  "version": "v0.1",
+  "licensing_authorized": "2026-12-06",
+  "blanket_license_applied": false,
+  "file_scoped_licenses_applied": true,
+  "scope_document": "LICENSE_SCOPE.md",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 41,
+      "sha256": "ab01b57ed6d05e2e6ebe40a5f0e1c0673a1f02aa576b0011599ce67d3c69e0ab"
+    },
+    {
+      "path": "CAPABILITIES.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4225,
+      "sha256": "6d672546932dafbf5192560f12f09e1252d344f4ab686fe3fb75997b4043a60c"
+    },
+    {
+      "path": "COMPUTING_FORMAT.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 4072,
+      "sha256": "477817da2e7e9a1153e93aee71d548602ffd389eb5ce464e1c9eb5775d3c7279"
+    },
+    {
+      "path": "COMPUTING_GUIDE.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 9424,
+      "sha256": "1d0e33fa86d3e06068ee5f9afb1ff813876b82737697962d89be187354166438"
+    },
+    {
+      "path": "FUTURE_RESEARCH.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 1106,
+      "sha256": "a863967f5175cad3fa7b37752d1fdb5311d9fc2dce150a229bae0cf8748403af"
+    },
+    {
+      "path": "GPU_SERVER_GUIDE.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 3729,
+      "sha256": "8b770755a904b9ac0160ddc4b5b8b05f5a614002b609b489f6810ea657b7d9e2"
+    },
+    {
+      "path": "INSTALL.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4165,
+      "sha256": "9bf5ef7da513c81e0bebe5c4cec4df220485276338dc185ec514d8e11495e8fd"
+    },
+    {
+      "path": "INTEROPERABILITY.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 4533,
+      "sha256": "05e973247b91a22c8c2639853785c5f8bd2e7b28dbc171e9a1f5afeb46f1b257"
+    },
+    {
+      "path": "LICENSE",
+      "category": "Preserved legal text / scope notice",
+      "license": null,
+      "status": "Retained legal text; not relicensed by the application grant",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "category": "Preserved legal text / scope notice",
+      "license": null,
+      "status": "Retained legal text; not relicensed by the application grant",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 3281,
+      "sha256": "da36af29320e87b4a0b4049fe54d7a6766ff104c27a45e12514c1a1c165717a3"
+    },
+    {
+      "path": "LICENSING_AND_ATTRIBUTION.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1701,
+      "sha256": "632962cdf52ed8604c8bd2c3a715955f0d25056f89c53bffb4bd5d3efc1e533c"
+    },
+    {
+      "path": "LICENSING_FILE_INVENTORY.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": null,
+      "sha256": null,
+      "hash_note": "Manifest covers inventory; external archive hash covers manifest. Self-referential hashes omitted."
+    },
+    {
+      "path": "Launch Quantum Lab.cmd",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 530,
+      "sha256": "6745b1d70ba99ae5700d92a1ea5c781e3036c03d4ec35c10ce43a0854cfde556"
+    },
+    {
+      "path": "Launch Scalable Lab.cmd",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 529,
+      "sha256": "b5b7e37f1308138746348d726a4ce37551bf5384a41adb92529e5cf00d5e1fb9"
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": null,
+      "sha256": null,
+      "hash_note": "Manifest covers inventory; external archive hash covers manifest. Self-referential hashes omitted."
+    },
+    {
+      "path": "NOTICE",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 945,
+      "sha256": "6ebfeb640f8427eeef7107adf08e3a028875174049e9442bbd7a1ce438bf5577"
+    },
+    {
+      "path": "PRODUCTION_CAPABILITIES.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 2934,
+      "sha256": "4a21c234ad51b0e3e038ddb3ab9f3cab599a376c26f40ba81b1a5898ab21b662"
+    },
+    {
+      "path": "PRODUCTION_RELIABILITY.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 5565,
+      "sha256": "e1bce037271065ecce960ab66c74c399c91f5aaa7edafe8da53f7c049257ac6c"
+    },
+    {
+      "path": "PYTHON_TUTORIAL.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 10447,
+      "sha256": "d81396f2718631dbe45929cc2acf508e50a5623aa990913adb81e38b1dea5074"
+    },
+    {
+      "path": "QK25_FORMAT.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4402,
+      "sha256": "0e971d741c8eff341d1f950a241d52e1dd709b69658c12ef424b4d39183991d7"
+    },
+    {
+      "path": "QK26C_PUBLICATION_CHECKLIST.md",
+      "category": "Preserved engineering report / checklist",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 1700,
+      "sha256": "1fe8a7e86e705ffdbead9d0022a9bc152fd0ed957096cb8f7927bb52e2f77859"
+    },
+    {
+      "path": "QK26C_SCALABILITY_REPORT.md",
+      "category": "Preserved engineering report / checklist",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 12169,
+      "sha256": "8673126b0d5240b523e3a55553d0e1b882307792c61aad137acc9ae831cc1884"
+    },
+    {
+      "path": "QK26D_CODE_AUDIT_REPORT.md",
+      "category": "Preserved engineering report / checklist",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 4719,
+      "sha256": "ef6ace22b05e5d32076109bf5d60f4b8be7c645518aee3d4981960cceef3a4e3"
+    },
+    {
+      "path": "QK26D_PRODUCTION_READINESS_REPORT.md",
+      "category": "Preserved engineering report / checklist",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 9360,
+      "sha256": "e50f94eed998084a4b9c2827a1df952608adbd498173951937673a12ea65f7d5"
+    },
+    {
+      "path": "QK26D_PUBLICATION_CHECKLIST.md",
+      "category": "Preserved engineering report / checklist",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 1559,
+      "sha256": "343c38eabcd5f6be5b4e8c04ae0c75b479b1a038c9ce9233ca7e59be0ef7188a"
+    },
+    {
+      "path": "README.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6970,
+      "sha256": "35537044bcbf397b1899f05630f280554b69fa8d43678902fb95f1311c048b93"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 1919,
+      "sha256": "49cfb747d56e5a2c458746204c9fb253b36519c78fd3f8cf1b981a1dd2a56b29"
+    },
+    {
+      "path": "RELEASE_STATUS.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 1587,
+      "sha256": "c9eb6b45ce629ee6ffca2c47940a1ea37770c3a1b8fae3783b2e403bdf9d58d5"
+    },
+    {
+      "path": "RELEASE_VERIFICATION.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 4107,
+      "sha256": "4e4647a2564119f9319d49b4e4ccc2c57b1bc988a32ebe394f4aaf199af9aaab"
+    },
+    {
+      "path": "RESEARCH_FORMAT.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 6191,
+      "sha256": "5abc40c7d72a5238af7ab81635197a7d0ed4c2b2adb66d46569ddb90dbe74c61"
+    },
+    {
+      "path": "RESEARCH_MANUAL.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 10220,
+      "sha256": "7e195deabf64c9586dd8e5eec6dac3517b7074960bd93c9f30723eed52e360c3"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 1630,
+      "sha256": "036c1d7da96d6a144ddb6df13d9be0244bcb1c48e56bb98411d16d446d20d22d"
+    },
+    {
+      "path": "TRAINING_TUTORIAL.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 7372,
+      "sha256": "a7899c8b6dff38727e48b5e842d3931534229de3e35e207c4684c5cae08f95d8"
+    },
+    {
+      "path": "USER_MANUAL.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 7454,
+      "sha256": "332f3ec9b4f074523f2e5f8e8184a66d53323b08efca9254cd08a662a2a8d563"
+    },
+    {
+      "path": "VERIFY.md",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 8477,
+      "sha256": "d5499ccbdf56e1cbcb385050118c7537b011773f2cec7b138c445bf3687bae19"
+    },
+    {
+      "path": "accepted_qk20/authority/CONNECTION_LEDGER.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Research-derived support data",
+      "bytes": 13224,
+      "sha256": "101e3d8bdc58182328e7ce29baad2efae2f5f2a282405f43535a6084e8a0077d"
+    },
+    {
+      "path": "accepted_qk20/qk20/__init__.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 264,
+      "sha256": "ec6d5a0c8845d80a55d74f048ab8ed43aa0436e905079cf15f96a08a5d377e3d"
+    },
+    {
+      "path": "accepted_qk20/qk20/__main__.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1527,
+      "sha256": "e36faa124eb9f5cae5381126ea991e2c18fe2e8ac442f79e536688c4dad999f4"
+    },
+    {
+      "path": "accepted_qk20/qk20/circuits.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 866,
+      "sha256": "e6fed9664d05cc8a9c27970b0b1f80aa07f05ad8adf9377e9e18ce765eab6871"
+    },
+    {
+      "path": "accepted_qk20/qk20/data/geometry.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Research-derived support data",
+      "bytes": 4290,
+      "sha256": "25b66b686a334ac8662f64a8a3ced8d0ef2a2634eddd73a0faa13e5e3d5f1cc2"
+    },
+    {
+      "path": "accepted_qk20/qk20/runtime.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 12108,
+      "sha256": "e18d5133d74ecbdd24ccb69942afb4d0d9dfdd3795147296f8a520fa49dde3aa"
+    },
+    {
+      "path": "computing_cli.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 8759,
+      "sha256": "ffe4e34e5900db5c6abc8be583305d9a1bd02c5d6dbeed6b3115c3174e62d3f2"
+    },
+    {
+      "path": "examples/bell.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 459,
+      "sha256": "db7d3ca99c4f6a7adfea5153343b89ad7863a551a395e2af7fc8d4e7c75b8d63"
+    },
+    {
+      "path": "examples/connections/bottom_cyclic_direction.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4408,
+      "sha256": "402eb0d50d14d1b6914f53c9089dc9d6eac8a4f5ddc3aa909fd4a0bfbd6d4cfa"
+    },
+    {
+      "path": "examples/connections/disabled_route_control.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3039,
+      "sha256": "b4077f989d972b9d45b69c31409a75b9f9e9bf4f36ccb6ff737f9120148cc221"
+    },
+    {
+      "path": "examples/connections/disconnected_control.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2717,
+      "sha256": "346a03ebbd714277e8d8c0ed7b18d721159a0988bd0e13a443a1c179e71a1d78"
+    },
+    {
+      "path": "examples/connections/equivalent_basic.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2938,
+      "sha256": "81e93ba7d85e216d28c51108769b2034d1f56240aa82de8aca7fb0f153d79c47"
+    },
+    {
+      "path": "examples/connections/equivalent_core.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2936,
+      "sha256": "d01cbbc4985fffa10353db2012c85d065574030121c33ffc0dcb29718c73646f"
+    },
+    {
+      "path": "examples/connections/equivalent_gap.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2945,
+      "sha256": "d5661f4637facc0f908cd6157dbecc1933b37d3cdfc0a194bc5ab50d954a652b"
+    },
+    {
+      "path": "examples/connections/independent_gaps.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4656,
+      "sha256": "2f0ae8e52eb74741515d81cad8574501305846768d16a559ccf9685c844241ed"
+    },
+    {
+      "path": "examples/connections/manual_alternate_gap.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4660,
+      "sha256": "54a617e3e50765aec4ff0da4fe6a52013eade87711840b4442c77c571b0e2fe8"
+    },
+    {
+      "path": "examples/connections/opposite_cyclic_directions.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4381,
+      "sha256": "31f1f16ad40e04ec6b75ade7e5a35b620840a74368ccfb16b20535854fb0678d"
+    },
+    {
+      "path": "examples/connections/qk23_six-module_transfer.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 10037,
+      "sha256": "a14630f1da0a41ad6c430351f2d7f2f16cc27fe54581b954de2c1eae457a4307"
+    },
+    {
+      "path": "examples/connections/three_connection_types.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3287,
+      "sha256": "5cdad596c15f5c72034b2c0b541a03252d0c02f510e739a345de208e58f6c81d"
+    },
+    {
+      "path": "examples/entanglement_reversal.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 729,
+      "sha256": "c289bddffcf5daa7e0f4332a25fdf1bd2c01dd1b42df4a5c3a56240b60a64451"
+    },
+    {
+      "path": "examples/external_program.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1437,
+      "sha256": "b06016ce251986b432170255c23a46c6b9575fad116411c0543d3e977786e5b6"
+    },
+    {
+      "path": "examples/external_research.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 1949,
+      "sha256": "944115aaa06ccc493c2bdbf32b6ebc31fe01fb8e589efbd5dcca4c96e52c1ef7"
+    },
+    {
+      "path": "examples/external_training.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1981,
+      "sha256": "6c73f140c39888b38793caf30874559f7d7af9a65d473edcbfcae52e753d1737"
+    },
+    {
+      "path": "examples/ghz.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 592,
+      "sha256": "5d51ac48fd37ca61b60a8da8b47ccb3a6a78f1229aa4be1d0985b48dd4303c67"
+    },
+    {
+      "path": "examples/grover_00.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2157,
+      "sha256": "5624b13170d20121d807695cad6beafd44acb17ab7f7679d74df9be7eb4a02aa"
+    },
+    {
+      "path": "examples/grover_01.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1917,
+      "sha256": "d7af7abbe8542d5a031e653ccb7532309e838d842fc4aa3d14861fa814b9734d"
+    },
+    {
+      "path": "examples/grover_10.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1917,
+      "sha256": "0dde27b49f59d65e7d3f48ec2b5172b2ae84330f840077873873a5a15f434e28"
+    },
+    {
+      "path": "examples/grover_11.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1677,
+      "sha256": "5327ee9a194b50090a1db652b9f7f78e91836c54b68f319ab0f8ade0273db062"
+    },
+    {
+      "path": "examples/kernel_training_jobs.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 2108,
+      "sha256": "c4de142a44456f8d6115487d02de95e36b8326ffdaaa45119d0006933d3c8c39"
+    },
+    {
+      "path": "examples/network/entanglement_swapping_corrected_connected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6548,
+      "sha256": "5e3daf2be464f782e760c2a3c827a1e2ea8540fec209af353b1ea07ec1b12d1a"
+    },
+    {
+      "path": "examples/network/entanglement_swapping_disconnected_classical.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5655,
+      "sha256": "9ddb083fbca3d9bf11ce17174202a979486e9bb2ff5225e5f277583f805eecd2"
+    },
+    {
+      "path": "examples/network/entanglement_swapping_disconnected_quantum.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6435,
+      "sha256": "cff14ceb328fd1bf2de01af260b2ae58f7f9f11b0bdbdab7dbd521bd29001254"
+    },
+    {
+      "path": "examples/network/entanglement_swapping_uncorrected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6544,
+      "sha256": "e3658e74d4b5bcfb2849c74e4c1583148f21f06ba6f50d954ff5c7fbd9fe66aa"
+    },
+    {
+      "path": "examples/network/localized_phase_disturbance_corrected_connected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4942,
+      "sha256": "90dfda174cd07ceee61ff7712bdf7e9840c3fb6f70dc565d4088ae8b42163349"
+    },
+    {
+      "path": "examples/network/localized_phase_disturbance_disconnected_quantum.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4829,
+      "sha256": "0f4f377d8418339864cb86cea0aadab824fc0aa47fb47e48f40bacde50c4e29a"
+    },
+    {
+      "path": "examples/network/localized_phase_disturbance_no_disturbance.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4934,
+      "sha256": "7292c29a157f46c22d365c7ce82c62653dc9e987734f18a6d51d2fdcc131294b"
+    },
+    {
+      "path": "examples/network/sequential_teleportation_corrected_connected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 9568,
+      "sha256": "eadb288aac6de8c081e74e38f46c55a8e90113b74300cd7beeea085556e4aabb"
+    },
+    {
+      "path": "examples/network/sequential_teleportation_disconnected_classical.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 8379,
+      "sha256": "9a00f01f0598d83437ca491c689611db0f1d68a95fdbedb562bf3fbe15df8edf"
+    },
+    {
+      "path": "examples/network/sequential_teleportation_disconnected_quantum.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 9455,
+      "sha256": "d45fca09a17bccd643e32cdd00fb31cee186b83ae8f903cbc182d4f3faa71fb2"
+    },
+    {
+      "path": "examples/network/sequential_teleportation_uncorrected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 9570,
+      "sha256": "c68e5b45cda454afaab88de1a7e937f1406e32f589a0bd846c61647e7fb39c48"
+    },
+    {
+      "path": "examples/network/six-module_ghz_corrected_connected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6119,
+      "sha256": "353324f6c42f3d3d5fbe91318982bb643cb093bc277442c6a02e08fe90548e6a"
+    },
+    {
+      "path": "examples/network/six-module_ghz_disconnected_quantum.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6006,
+      "sha256": "a26144447964b60965319fa7542fb97434e660ff84d095f5909190f8754f73a6"
+    },
+    {
+      "path": "examples/network/teleportation_corrected_connected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5307,
+      "sha256": "6bd8396c37aae4d82527dfc465a30530dc734d39148f443c195b2db15c3bd708"
+    },
+    {
+      "path": "examples/network/teleportation_disconnected_classical.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4710,
+      "sha256": "925ed833242862c51dc0b32abc1740f87ad366e1ffa634f9ff9e384ff0287d31"
+    },
+    {
+      "path": "examples/network/teleportation_disconnected_quantum.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5194,
+      "sha256": "d7238d9717a383ae6ee04e39ce2d0993c9637a346a3b53ef071e96ccbfedebf1"
+    },
+    {
+      "path": "examples/network/teleportation_uncorrected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5303,
+      "sha256": "3786e1fc7ebd89f203d52f72a4498e83f271d69ca1e21d1dc3d27cf0efe840fb"
+    },
+    {
+      "path": "examples/network/three_level_transfer.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 9163,
+      "sha256": "f0b3946323a1c9fe366566392ab469232e393df41d994341c2fc211781819363"
+    },
+    {
+      "path": "examples/network/transfer_through_intermediates_corrected_connected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 8585,
+      "sha256": "df0b9348734e425e81b9e6ce97a650cf3a74d8c802508e6841a9eac3145f827b"
+    },
+    {
+      "path": "examples/network/transfer_through_intermediates_disconnected_quantum.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 8472,
+      "sha256": "8f0f19bd119788c4e0603035e066ca0cbab2167bcef30d4c0e92ead2f8f49cfb"
+    },
+    {
+      "path": "examples/network/twelve_module_layout_only.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6588,
+      "sha256": "c78776380c31766987f11a46e16ca4f41b99fc774679b382b3bf619e8c936d7b"
+    },
+    {
+      "path": "examples/programs/circular_memory.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6028,
+      "sha256": "8b9c2968178069b6830ff6881291a15cc5cd9c9400cebe08345081c64289fa5e"
+    },
+    {
+      "path": "examples/programs/larger_ghz.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 11544,
+      "sha256": "9ac0ae218c079e8c4aa3e644a2058dca59a5769360b7d4d2df529c21de913347"
+    },
+    {
+      "path": "examples/programs/repeated_measurement_feedback.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3408,
+      "sha256": "e685c2233096c71444261beaa7688f3686de600ba727e538bae523e545fef204"
+    },
+    {
+      "path": "examples/programs/reusable_bell_pairs.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5786,
+      "sha256": "3d71cfb78e0f933310142007d598578eac5917926f473d9a83eca63144806ef6"
+    },
+    {
+      "path": "examples/programs/trainable_rotation.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2507,
+      "sha256": "a21ece1be1409cac165ea2eb343fb691feefcb9d03bb6c4dc139bfb69e01c1ba"
+    },
+    {
+      "path": "examples/qk22_storage_single.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2505,
+      "sha256": "f5d36ae205653c86e66f534de5a368850e2b716016b98aa7fb3ba5bafaa7c4dd"
+    },
+    {
+      "path": "examples/qk22_storage_sustained.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 8979,
+      "sha256": "250c855c029b942b3d2cd7f4af16448adf49458682e08e65703dd2c58a9e93bf"
+    },
+    {
+      "path": "examples/research/circular_memory_control.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 6028,
+      "sha256": "8b9c2968178069b6830ff6881291a15cc5cd9c9400cebe08345081c64289fa5e"
+    },
+    {
+      "path": "examples/research/comparison_job.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 4243,
+      "sha256": "f2a559e54e5555780994266d0cf428492bc49428bc9276644aac20d1bb1dcbe0"
+    },
+    {
+      "path": "examples/research/delayed_recall_held.csv",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 536,
+      "sha256": "de196ce331130df97e5b9afcc1abf28ae811f9f85256c3a98250079fba993a27"
+    },
+    {
+      "path": "examples/research/delayed_recall_job.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 21107,
+      "sha256": "1df1e780ea70698565e31c3a82d5e26fac8f2910f5908d0d7ec4920d19ec9ed0"
+    },
+    {
+      "path": "examples/research/delayed_recall_train.csv",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 1091,
+      "sha256": "22b7fc25ea311a14bb45b18da5220fc3daa2feebe407586ecb810fbd276a5511"
+    },
+    {
+      "path": "examples/research/delayed_xor_held.csv",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 498,
+      "sha256": "d5791ecf18e2d889239b83543310ee2ef4faf1830e62dd1bf8a60e0534149472"
+    },
+    {
+      "path": "examples/research/delayed_xor_job.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 20988,
+      "sha256": "0e88c71cce7c5a662cdfe80aa14e56549ff71c2eab97626a32fc903bcea0c626"
+    },
+    {
+      "path": "examples/research/delayed_xor_train.csv",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 1016,
+      "sha256": "c7a298f2e8926b932a7dd99e91cf4d21ee12b364a736c6f575d432a8852d3a63"
+    },
+    {
+      "path": "examples/research/interacting_reservoir.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 5891,
+      "sha256": "45bb5a6481cc8e0bad8875b1add8cd505d784d25cbfdfde971dc4bb3d074ff7e"
+    },
+    {
+      "path": "examples/research/order-sensitive_memory.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 2757,
+      "sha256": "b5d5bcb0b48d6abf43ea49c4540eb54d8cb334014e9b237e5a266dca91e97299"
+    },
+    {
+      "path": "examples/research/sequence_job.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 3981,
+      "sha256": "6c3e0eaddfec34ec5a7d261ffb2d9527a8509fbb53b10cedee07a86037d5f47a"
+    },
+    {
+      "path": "examples/research/temporal_pattern_held.csv",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 498,
+      "sha256": "d6effcd6387f771e30489e348612cc361aab17044925c8caf52ce3c78f5148ae"
+    },
+    {
+      "path": "examples/research/temporal_pattern_job.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 20998,
+      "sha256": "6f8c4660f41d633735df1d1e48358c364ac19997719fb07211b1a769cbd12fd4"
+    },
+    {
+      "path": "examples/research/temporal_pattern_train.csv",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 1016,
+      "sha256": "70208b5f0c3a478504063332b42fb4fdbc27118f5210f23ba26eaf5ee29d0f0d"
+    },
+    {
+      "path": "examples/scalable_jobs.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 2290,
+      "sha256": "35e735549d99b54d9c008b89adf642824dcd9d73b46dff39a12db15f7fe09f57"
+    },
+    {
+      "path": "examples/teleport_corrected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1959,
+      "sha256": "c66ea651e955cd58d5573c65ffaab7b234dd3d8500d934d8a85445bcd6739e89"
+    },
+    {
+      "path": "examples/teleport_uncorrected.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1558,
+      "sha256": "eb2bacd753fe81b3613e901bd9e20dd632eaddd5102a5558f0f40a2bebaf1ddf"
+    },
+    {
+      "path": "interop_cli.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 3776,
+      "sha256": "968023182b05ba7d7ecaae3b78ad9d9b5cc4dfd84641ec38e6a28930f8fc2a67"
+    },
+    {
+      "path": "kernel_training.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 2682,
+      "sha256": "709d3897ad01a56885cecd4e0a1e885a1eed3fa19d7dee7335b821876f0263f8"
+    },
+    {
+      "path": "lab/__init__.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 81,
+      "sha256": "a04408897256016c21d6771010155e54ae8d8509274aaf893b25d58f1e377a31"
+    },
+    {
+      "path": "lab/components.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5427,
+      "sha256": "6c852db625f0c15ce459c30a03029207af7aba53079b89169a2abfb7e626c98d"
+    },
+    {
+      "path": "lab/computing/__init__.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 85,
+      "sha256": "cf602d1d32fec48aec181a01bafada2aef64fdb3b9946ae17e07653c0d4cdf05"
+    },
+    {
+      "path": "lab/computing/campaign.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 10638,
+      "sha256": "bf452e455db3743c48ecf9a0371a9b0dadd50c678056c53e66c948f07c9b3d7f"
+    },
+    {
+      "path": "lab/computing/data.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 5962,
+      "sha256": "1f3dd9585a698392150132a84937b645cbbfca469ffcd23c1f2565607ca75fa4"
+    },
+    {
+      "path": "lab/computing/distribution.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 3251,
+      "sha256": "ca9020d661783dfbeb76abf3a05f14f44a8bbb7baeed9e4410fc17b73c9fa39d"
+    },
+    {
+      "path": "lab/computing/encoding.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 814,
+      "sha256": "b36bd9d0e666fba27de9f3ad7be19a88bae34cb76ee6d16a0be040305dfff4cf"
+    },
+    {
+      "path": "lab/computing/exports.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 4228,
+      "sha256": "b860faf91108bf61e59ab2cc688ae18f34dd3ba2a80282a5df2b631f36d841c6"
+    },
+    {
+      "path": "lab/computing/host_resources.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 8496,
+      "sha256": "effad1aed02ae9d8e46d7e72498ef6e636803d78e7a8ebe0c1ba272267c9f73a"
+    },
+    {
+      "path": "lab/computing/interop.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 4622,
+      "sha256": "2ffda756aea90a531d7bd0df2d1d4cbf711d968b7759cc35e314254a8eb2e02c"
+    },
+    {
+      "path": "lab/computing/locking.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 1809,
+      "sha256": "ad71d1630d16cad0e424e264c2caca3ca8a4020439fc776488562d28ad6861ab"
+    },
+    {
+      "path": "lab/computing/mps.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 5647,
+      "sha256": "9d14a892e6950e4543d3a4c6e5bb4d430c321c139c050ee0446a30f43cd984ac"
+    },
+    {
+      "path": "lab/computing/optimization.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 20454,
+      "sha256": "48b23ec84c60abda5fbff2d5eab49666accefde3d41623ad2b1d4193c2c8a8ed"
+    },
+    {
+      "path": "lab/computing/readout.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 3017,
+      "sha256": "70514d56148f445a7fe75ddd14a0be1de4533d9ddd85bc6ce64d67351e7b11fc"
+    },
+    {
+      "path": "lab/computing/resources.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 10214,
+      "sha256": "5f32c0d0fad5ae4f4181ccef04eeb3529fa0b6fe6c9259bf697ee232e2a3ec03"
+    },
+    {
+      "path": "lab/computing/runner.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 15993,
+      "sha256": "559cbc77d762add94235943181c1d15d4c6b1cd4d07ab480b21f112d19da67f0"
+    },
+    {
+      "path": "lab/computing/session.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 17923,
+      "sha256": "92533272435e0fb41d9ab18a09c34640dd1efe319c034ad7c666f1c82773c07f"
+    },
+    {
+      "path": "lab/computing/state.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 10665,
+      "sha256": "4201f93fd9f78ff63203b9403ff8f262e5c0ef609988dacbe2e639ac4d6b205f"
+    },
+    {
+      "path": "lab/computing/storage.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 13149,
+      "sha256": "2f00114fb9f09689d58a7e682b0d18e5f8583189289c29a2cfe18ab708c8788e"
+    },
+    {
+      "path": "lab/computing/training.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 13170,
+      "sha256": "60714d5a2ba75dab56f07bdb342a2003f5ef86cf29d2d1d50bcf43f748637414"
+    },
+    {
+      "path": "lab/connection_examples.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3183,
+      "sha256": "eb4cac2eff05ee6a586a19edb462601b420619f7095adeb928b70e2b833f2e3b"
+    },
+    {
+      "path": "lab/connections.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 12384,
+      "sha256": "848cd1a9fccd7bae2c4580219100ae36363871f824d2f7822646d1ce7d35fc08"
+    },
+    {
+      "path": "lab/coordinates.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Research-derived support data",
+      "bytes": 1628,
+      "sha256": "7a3a899442736f32d909ac2cab4a9e08d7a0c1045ff0be1d30d3e9214af3485b"
+    },
+    {
+      "path": "lab/engine.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 19495,
+      "sha256": "6a89486f40473f75b1fda6512e095817651192a2d238c5bf4181e9ca67084a7b"
+    },
+    {
+      "path": "lab/experiment.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 15136,
+      "sha256": "3196077c36e9a7301b27b18a15cdb31bfa8721b3fb2e7ff5a87b35ef268387ec"
+    },
+    {
+      "path": "lab/instruments.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3883,
+      "sha256": "e865daf619962d097c144740691d1b2b91aad9a8ea440a79d2fdd8adcc694de1"
+    },
+    {
+      "path": "lab/network.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 23821,
+      "sha256": "a357f0c6b0e620fe3111c2e960f6b93a73c92f06debeb7fd9cadea8e094e9722"
+    },
+    {
+      "path": "lab/network_interfaces.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1773,
+      "sha256": "a7ad4de8d424ae01467aa42228f31f9a5289800beded63778856efccc8aef693"
+    },
+    {
+      "path": "lab/observations.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3202,
+      "sha256": "fabdf91f345424063761d717023ec39f16c8516209b88cfdb634ea0491546003"
+    },
+    {
+      "path": "lab/program.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 10341,
+      "sha256": "84d000b467efc01f75a5431f45159a4ec2d85672b25e58b876f979528e2d2099"
+    },
+    {
+      "path": "lab/program_examples.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3323,
+      "sha256": "7836a43f71a468a6199f78bcb29822f43312e0a7bd166f1d820c5e02ba5c9005"
+    },
+    {
+      "path": "lab/replay.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 4852,
+      "sha256": "73ac6be936fc71764dca6e8d0fa4066d2c94e97177ba70fabaa75c9f72f9dcf7"
+    },
+    {
+      "path": "lab/research_branch.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 7305,
+      "sha256": "a94c735645691c29e2faa015ed82a5b8854b29b215196a6175e70ce809e075a4"
+    },
+    {
+      "path": "lab/research_comparison.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 5460,
+      "sha256": "166c40fb8b8d3026f553f52a3191990680ac80b83fe94e03ec5a047527ef391c"
+    },
+    {
+      "path": "lab/research_examples.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 1980,
+      "sha256": "563b879b382ca97544953b8438ce06a48d31f76e46e7256d0a24f9422ee72f54"
+    },
+    {
+      "path": "lab/research_learning.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 8680,
+      "sha256": "51bfbd1a39ec9b2d648f4307dcf110c6e415d91477c06dc4d73b9fcd23e0c8cf"
+    },
+    {
+      "path": "lab/research_quantization.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 4070,
+      "sha256": "18cce7fd0025fc80b3b38e5745014909b1ef2b9057ea2eefad92d63742d09b2b"
+    },
+    {
+      "path": "lab/research_sequences.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 12299,
+      "sha256": "d922ead6fd94f2a9b93bd0f2377ec158e9a5002cd748ba144c7842157305204e"
+    },
+    {
+      "path": "lab/research_trace.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 1969,
+      "sha256": "bc89cf95c200172eca41b2aa133e6cad92d32158b0258492e7708e58f6b386af"
+    },
+    {
+      "path": "lab/scalable.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5292,
+      "sha256": "0edddf2dc3226acab5c7a64173a315714282692f979d109fc97b8f62c0445443"
+    },
+    {
+      "path": "lab/scene.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 12881,
+      "sha256": "6feade40b5dac80c203ea40d7cae45dd316dee1470ebe30994ee8b74ddc6c5e6"
+    },
+    {
+      "path": "lab/ui.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 29043,
+      "sha256": "b372929453587146cdd0b6e5d6bab4fa77b492a1fbcab95a9b34c6d51fa02d67"
+    },
+    {
+      "path": "lab/ui22.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 24032,
+      "sha256": "69fb15e0ecf40ed6e5053c6c7b39e587916cc837f831339f2ee1a9514a35c77b"
+    },
+    {
+      "path": "lab/ui_computing.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 18973,
+      "sha256": "7e7e683dbdf5f3c56a7d2d63c66705d5e3fb8572ac67b3252505720a3499cf80"
+    },
+    {
+      "path": "lab/ui_connections.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 22648,
+      "sha256": "af569f0e422a3a61e633dccc45c65f2d82e3932547a602a81f99932a1e28c434"
+    },
+    {
+      "path": "lab/ui_network.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 40757,
+      "sha256": "5213d152793564289f2348e583418c19dfeaefdcf6b7db4fb86c934c19adcac4"
+    },
+    {
+      "path": "lab/ui_observe.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 11148,
+      "sha256": "231b9e5e76547abaeb396809c4a771f3a64707b7690bd11d6b9653796ab9152e"
+    },
+    {
+      "path": "lab/ui_program.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 23693,
+      "sha256": "657780c10fbfde330ea2d5dfa46ee64301915e4cffff152a9386bce2aee3e8f8"
+    },
+    {
+      "path": "lab/ui_research.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 23455,
+      "sha256": "84443681643299b045ed3b681c940e081dd4df156f8c518a7e8992fce5c00fb3"
+    },
+    {
+      "path": "lab/ui_scene.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 29992,
+      "sha256": "b3b8252c939f404398fb937427db2f7397729b482b7d9655997aaee22e5f04a6"
+    },
+    {
+      "path": "lab/view.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5886,
+      "sha256": "1cafc451946925058ce712aa02ee933c7c05633bf847a4d9de3a6ef2c8c556c0"
+    },
+    {
+      "path": "legacy/app/lab_cli.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2221,
+      "sha256": "ce20ec3bf167d0a32323cb541542311b5b35c41929f028df7992026b9b510bd3"
+    },
+    {
+      "path": "legacy/app/lab_core.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 11877,
+      "sha256": "b391db31a9c069b666775f076436239c21de5d8db0ed87e1147122135ed5a4c4"
+    },
+    {
+      "path": "legacy/app/lab_ui.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 20478,
+      "sha256": "f12f6166cb2494d7cedda8c53a4d946aaeb905a31e9416468848a5cc6812b497"
+    },
+    {
+      "path": "legacy/authorities/native/LICENSE",
+      "category": "Preserved legal text / scope notice",
+      "license": null,
+      "status": "Retained legal text; not relicensed by the application grant",
+      "accepted_category": "Existing license/scope notice",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "legacy/authorities/native/LICENSE_SCOPE.md",
+      "category": "Preserved legal text / scope notice",
+      "license": null,
+      "status": "Retained legal text; not relicensed by the application grant",
+      "accepted_category": "Existing license/scope notice",
+      "bytes": 1948,
+      "sha256": "5da42df1c921eef7a244e15b4b06060d8be70ff13832b3714f48196d084c4449"
+    },
+    {
+      "path": "legacy/authorities/native/kernel_physics/geometry.py",
+      "category": "Existing native software",
+      "license": "Apache-2.0",
+      "status": "Existing Apache-2.0 with unchanged original native scope",
+      "accepted_category": "Existing Apache-2.0 native software",
+      "bytes": 6762,
+      "sha256": "18398bd15b12c2dc1711c3ea2769f50215f2bcad5335ced9ee23e4e6baf1ddbf"
+    },
+    {
+      "path": "legacy/integration/authority.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4128,
+      "sha256": "888ab827bb8a32e080cbdf3a13ca5c3a4c77374450480010d36f0409db06de58"
+    },
+    {
+      "path": "legacy/integration/qk2_sources.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 539,
+      "sha256": "0f3c078743120d7c83c9ed631bb51c63a284cb43f69c5a2b5c9cb44436af7776"
+    },
+    {
+      "path": "legacy/integration/qk3_sources.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 253,
+      "sha256": "00a34f2c9fa664db10d1f8c1cec1c5296f917149c3baf1ba1be62d658d956286"
+    },
+    {
+      "path": "legacy/integration/qk4_sources.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 351,
+      "sha256": "60cfc1b51318c1dad5e727cd360d4f8dab5292b02f76638664cec98aaa132acb"
+    },
+    {
+      "path": "legacy/provenance/ACCEPTED_FILES.json",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 3542,
+      "sha256": "ec9fbd3a4a367edcec287c55f32f58994d45b382a8fa91c81de11397e5aafdec"
+    },
+    {
+      "path": "legacy/quantum_lab.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 435,
+      "sha256": "9ae10d506ca8704863cf527bde7eb43f41fac7bbadf2f917c9d19664135ecd49"
+    },
+    {
+      "path": "legacy/research/QK3/evidence/run_03/ENTANGLEMENT.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Research-derived support data",
+      "bytes": 190081,
+      "sha256": "42c60f50b870687b634431a14e0f1f7bab333e44dbec6d9dee6bbc5b73d771b0"
+    },
+    {
+      "path": "legacy/runtime/data/shell_graph.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Research-derived support data",
+      "bytes": 3679,
+      "sha256": "a1ff7be15cb736c1a3ea2367ad2e6837aabad5cc08cd82d05c9f6733d6783682"
+    },
+    {
+      "path": "legacy/runtime/qk0.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5402,
+      "sha256": "ef9cceff3075d1570b1dba52e179da153f2721600c62f2fd7c94ea1122acc697"
+    },
+    {
+      "path": "legacy/runtime/qk1.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5123,
+      "sha256": "5b472288df34426b8f91c97c4d2d3fef977fcf0c9d2eb72b57b9c9853a4f37b7"
+    },
+    {
+      "path": "legacy/runtime/qk2.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 7580,
+      "sha256": "9a80f3fc5a5ecb97c3a247fd0923bff032da9b8dcf372af1880f824f7c6df00e"
+    },
+    {
+      "path": "legacy/runtime/qk3.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 12609,
+      "sha256": "1c393dbb0942d3d96acf766fb82eedd0bbe48afb985a5c6958db65b7dc04a163"
+    },
+    {
+      "path": "legacy/tests/test_integration.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1404,
+      "sha256": "ceb3ec393bcf9ad8d1967f3094d4e1e626d5eb0f3fd1c761fbe5d76402235eea"
+    },
+    {
+      "path": "legacy/tests/test_lab.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5725,
+      "sha256": "6c77272ee9b1d96758f7ea1cb38d0da039d0a3c841948cfb218c52f33934d48b"
+    },
+    {
+      "path": "legacy/tools/check_offline_runtime.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2346,
+      "sha256": "f55aef3d1f2bf5c10173d4a9fd372b3716c3768842ae8703e6f8f8518a27bfb2"
+    },
+    {
+      "path": "legacy/tools/validate_lab.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 8385,
+      "sha256": "22a0cdada97a9b1b9b68169d0d321c1c067c4976851715869eba8c9ed9b4a2d2"
+    },
+    {
+      "path": "network_cli.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2001,
+      "sha256": "b06f4342e6737cfd2fd453b9a9002ee1ddb6be827c155627a6ab4898b178033c"
+    },
+    {
+      "path": "program_cli.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3093,
+      "sha256": "ca685e36ecf71204e9c9aece5886e60c1bf88b79f3ad207f6385e10e563b0558"
+    },
+    {
+      "path": "provenance/DEPLOYMENT_INVENTORY.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release metadata",
+      "bytes": 3709,
+      "sha256": "d6f548194ce7c5e13141e7328f9871dd073bfc9ed350f250bbe1ee1bd0df6e89"
+    },
+    {
+      "path": "provenance/FINAL_RELEASE_VERIFICATION.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 6101,
+      "sha256": "f85da5c60e193d9c53d5272937cf327a26d3416630f7e93785350dd4ea86c85e"
+    },
+    {
+      "path": "provenance/GEOMETRY_DISPLAY_VERIFICATION.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 589,
+      "sha256": "a8813eeaeb689d8a71af19fb218d4646f70abdf16e81eb18a0d5c49cacff75d2"
+    },
+    {
+      "path": "provenance/PRESERVED_INPUTS.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 4823,
+      "sha256": "3f5b24c1b6c1d2686eba352464d5b4de1f6c8a6ad1cbbc704ecf40eb3a6f8a36"
+    },
+    {
+      "path": "provenance/PRODUCTION_BASELINE.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release metadata",
+      "bytes": 976,
+      "sha256": "8c307d8799e75196d2aea30fe84fc6db3d88c897fb138aad5c06d64706361a2b"
+    },
+    {
+      "path": "provenance/RELEASE_PRESERVATION.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "bytes": 13617,
+      "sha256": "1a4470268f6749d3d418dd05d68df183a7fdf09502df35ce43104dbbe2f81656"
+    },
+    {
+      "path": "provenance/SCALABLE_BASELINE.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release evidence/metadata",
+      "bytes": 709,
+      "sha256": "6d45cf8b826f3eb28e57b4ea273515ef4afefcc0bd3ce884eb70216d824677fc"
+    },
+    {
+      "path": "quantum_lab.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 750,
+      "sha256": "a00cac0841ff1e38c895be1b18c65963e7231e5847475c2ff24edd00e074c189"
+    },
+    {
+      "path": "quantum_network.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 12137,
+      "sha256": "31c80828f1d4f3254d32bc7e80920814160ee1afbb61ed3fd602fb7d9eb76b01"
+    },
+    {
+      "path": "quantum_research.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 441,
+      "sha256": "2b3190c06c478970c833de036cecf553a864e5aa98edd181f414ccccf991904d"
+    },
+    {
+      "path": "requirements-audit.txt",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 146,
+      "sha256": "f607b45cbd3dc7d201cc975bf7bd8978e29ad7b865b11b3c61c9446d938231da"
+    },
+    {
+      "path": "requirements-gpu.txt",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 122,
+      "sha256": "4dc6aed89886ae9409ec8a02abb415917d7c25103bb130f0bdbeedd154c7af12"
+    },
+    {
+      "path": "requirements-interop.txt",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 144,
+      "sha256": "95b5b2debc8d913c1e4dff8f82211328769b05e59ba8707b5f78be55801f4790"
+    },
+    {
+      "path": "requirements-verification.txt",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 48,
+      "sha256": "ef1d83c152848afcb4a88360247e76b3d17019bb01a4e4846941ab64c4486234"
+    },
+    {
+      "path": "requirements.txt",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 13,
+      "sha256": "e5f223cf307a68a2b0f25aba3e415f62caa06e2fdd7cf008f901af18dd6e31aa"
+    },
+    {
+      "path": "research_cli.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 1929,
+      "sha256": "e46a94a2975be07516a6d79ebbfd564de7993ded81bae3a11de2d8f7714d1f5d"
+    },
+    {
+      "path": "tests/benchmark_program.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2429,
+      "sha256": "fdf7eefd73cb3e57b375509756260bbca764ed54820d2459ad6403c952257035"
+    },
+    {
+      "path": "tests/cli_program.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2156,
+      "sha256": "93cb221289e288bc667da9d56d185727d918b844431e583619d1c965ffb846e4"
+    },
+    {
+      "path": "tests/computing_adapters.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 4533,
+      "sha256": "d97613e175a901f79d80d7e29ef247cd850a3c638e49058e2b640d77bdf6f665"
+    },
+    {
+      "path": "tests/computing_boundaries.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 3627,
+      "sha256": "3fcc3f34940544e4fbbf4915c0d69ff1415f28cf2484f126032dcabbc9ad8b6c"
+    },
+    {
+      "path": "tests/computing_cli_workflows.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 3220,
+      "sha256": "55994d7316c87d6f51fd54083a630bc1dcf463ef3c079e2a5df62bbfbe94045b"
+    },
+    {
+      "path": "tests/computing_jobs.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 11384,
+      "sha256": "7a3a5284897d0ec476ca2b6964ba806da759f0435c67487ea4e1fc25916c90f3"
+    },
+    {
+      "path": "tests/interop_verification.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 8777,
+      "sha256": "92f8f329ffb44b48d4efd9daa02c295bce7e67120c0efc62c7f1ae0c0c9c3892"
+    },
+    {
+      "path": "tests/kernel_training_verification.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 8507,
+      "sha256": "7c5183efe674dc5f74fdf69a84a2a0efc69cc7a82db8b81e35a7a8b46ae3a599"
+    },
+    {
+      "path": "tests/measure_capacity.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2240,
+      "sha256": "01e605d011cbd966643c6df34ea1735687378ac88527443354b5a98840a2f786"
+    },
+    {
+      "path": "tests/network_examples.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2936,
+      "sha256": "8f3578958bd4ad4ec506571cdd1bd0ee739cd18b78f56bc11a0db96a47d95ec4"
+    },
+    {
+      "path": "tests/production_reliability.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 8382,
+      "sha256": "6f6c5ebe9d93bb38241648637f2644936d8dcff978363cf6c97749adef306d52"
+    },
+    {
+      "path": "tests/production_stress.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 11111,
+      "sha256": "839ce0473bcb13f094f0a6fe479afaa17b8a46ed391b85a68854df6d940c6789"
+    },
+    {
+      "path": "tests/production_ui.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application engineering, tests or software-use documentation",
+      "bytes": 4199,
+      "sha256": "95c8fa310453722f38ce26ba1265d86b830d00f3a16cdfd63aa064f82e6aa9a2"
+    },
+    {
+      "path": "tests/qk24_examples.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1488,
+      "sha256": "e96dfaaad1075413381614903710b6d87c07fbd2980f41fb0c33d8f87caaf71c"
+    },
+    {
+      "path": "tests/qk24_geometry.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3231,
+      "sha256": "d4499feeb8ca5b795e36ad57100b232e81180ae137a12d77dbfdb1f7dbe6daa5"
+    },
+    {
+      "path": "tests/release_endurance.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4067,
+      "sha256": "8e9fecccb1a0812c46a0215ebff8839e915dbbd47e9abafb01407d725ebf6ac7"
+    },
+    {
+      "path": "tests/replay_qk24.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 3448,
+      "sha256": "81b77e1e3fe7b2011e214319344c5f30c858fdd8b2213ea1dcee46b7f49967c8"
+    },
+    {
+      "path": "tests/replay_qk25.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 1720,
+      "sha256": "b2a1058fac72b7fdccb94afc1633c98561b9f47ae65a7f0fdfcd799a90733f51"
+    },
+    {
+      "path": "tests/research_cli_workflows.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 2650,
+      "sha256": "3d6d8dfb740b1d76325ed2453744676cd85d50e076889b6a4e0f3904bffd46b0"
+    },
+    {
+      "path": "tests/research_demos.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 4697,
+      "sha256": "88db94988b44b6620139f72e46f3b75d4cf803e732c4b1a91bba58fb6f962ec1"
+    },
+    {
+      "path": "tests/run_checks.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 968,
+      "sha256": "06a62d11a25006a371ddb3fc33cb7dc32f2f8de85877ea00d0164d270a1c4d53"
+    },
+    {
+      "path": "tests/test_connections.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 10991,
+      "sha256": "68074f8ea1c26344da87c318bd239b4ac690b5cfdd52b3462e94e0ab804b650f"
+    },
+    {
+      "path": "tests/test_engine.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5394,
+      "sha256": "ac0921a3bfaa98ac2ec2f759b3fd089559b28da47f7c46d76dd112cd2dc17357"
+    },
+    {
+      "path": "tests/test_network.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 7768,
+      "sha256": "985237fee3dd5882dd63ffb8e3ee632c2a91457209c36d59ca65ac22cb318b3c"
+    },
+    {
+      "path": "tests/test_observation.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 8467,
+      "sha256": "a3b5ff4cc918574b5b5acfb4e4e063a0467264fe394b0d3a240efcdfde4246c4"
+    },
+    {
+      "path": "tests/test_program.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 12617,
+      "sha256": "0aa9c8e11a6851302be01744e372b2e542fad877c68170c42f415a373659c029"
+    },
+    {
+      "path": "tests/test_qk22.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 7419,
+      "sha256": "1e3775c219721b26c2d23462187a3761b5b21eed962ad1e3f1195be05aed70cb"
+    },
+    {
+      "path": "tests/test_research.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 11995,
+      "sha256": "087a7c6d2248a057003455f932f1a21cca9734ef831d45b533e4e799692d5ccf"
+    },
+    {
+      "path": "tests/test_scene.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4782,
+      "sha256": "ab26d60feec0235716876a70a8bf6dac10f07be83892e14b224acf75fe522997"
+    },
+    {
+      "path": "tests/workflows.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5858,
+      "sha256": "7bafcd8143953d81de797cf9729cbe3aa4350b1149029e163942e0f4c5c21b64"
+    },
+    {
+      "path": "tests/workflows22.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4392,
+      "sha256": "900d34151142213dac4e6ab7318d4e9e604b65758d50a55c019baa12a9337308"
+    },
+    {
+      "path": "tests/workflows_computing.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 3685,
+      "sha256": "fcc3bb9cae7317d692afb588e0fd2b6811a49819539fea736af50d9ecb92ede3"
+    },
+    {
+      "path": "tests/workflows_connections.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 7913,
+      "sha256": "258e036a55a0a2690ffe0570d127420a43c60f2662791f4dc139d701ad8d8c27"
+    },
+    {
+      "path": "tests/workflows_observation.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 4870,
+      "sha256": "f273d3c8d2c2ddedaca147df6d626629b3f84877bd426f86041f497679020a65"
+    },
+    {
+      "path": "tests/workflows_program.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 5637,
+      "sha256": "51be5da3aea0a338bfe331e0099dd7b47941658c68a8d666b0eb6d48d7d95bee"
+    },
+    {
+      "path": "tests/workflows_release.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2732,
+      "sha256": "7f825c80ead924180f71f226d00e58481eca04445e11dfd77b951a2fd7fe6d94"
+    },
+    {
+      "path": "tests/workflows_research.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 3718,
+      "sha256": "23c7500eb237ae5e07ebd3d391c8432c70e2b35f4d572e74f5146c1dbcc33584"
+    },
+    {
+      "path": "tests/workflows_scene.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 6701,
+      "sha256": "a35c5255e06ecb425557a9ca2bceddc564586c5ec4a2cd3f4ba995a1e12253da"
+    },
+    {
+      "path": "tools/benchmark_computing.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application adapters, tests, software-use documentation or examples",
+      "bytes": 5188,
+      "sha256": "92aeb9413d98ad858c97851c66649268e5599c6dd1713f6ac98a029fa2c7b8b5"
+    },
+    {
+      "path": "tools/replay_experiment.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 523,
+      "sha256": "44285c8b927aee7fbe1d56b601b8b0447381417a9c1d4297f24567955658be38"
+    },
+    {
+      "path": "tools/verify_release.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 2125,
+      "sha256": "fab1b5b681a35366b37a39e7f4d67c2b01c43b4d0bb3d4a31e2d7fb1e15b7684"
+    },
+    {
+      "path": "tools/verify_research.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/verification software, synthetic examples or software-use documentation",
+      "bytes": 2229,
+      "sha256": "c2629f2c987998abea191a2884560a50fa8c84806abf92ed44a330b9df4f6024"
+    },
+    {
+      "path": "verification/COMPUTING_DEVICES.jpg",
+      "category": "Application screenshot / software-use documentation",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release evidence/metadata",
+      "bytes": 187050,
+      "sha256": "1ce78bbf421eeab77d6646dcc995f87e6e3d1e7fc27b4cd5da5dd49e5abdca18"
+    },
+    {
+      "path": "verification/COMPUTING_GPU_RUN.jpg",
+      "category": "Application screenshot / software-use documentation",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release evidence/metadata",
+      "bytes": 203200,
+      "sha256": "be8bb29623d1f6c126e39a6f50f69a67695f0b14aced86811f7c05238fe71f57"
+    },
+    {
+      "path": "verification/EXECUTION_SOURCE_HASHES.json",
+      "category": "Release provenance / metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release evidence/metadata",
+      "bytes": 11467,
+      "sha256": "07bd8f075049d386fdd4f8e727bff79d6d8123e5e0bc90ece1f96f111924b0fb"
+    },
+    {
+      "path": "verification/NATIVE_GEOMETRY_AUDIT.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 3465,
+      "sha256": "e017a30983fa8b6baac570a07c2b6cc54802e18fa6d23ceab1d94335b9b83525"
+    },
+    {
+      "path": "verification/NETWORK.jpg",
+      "category": "Application screenshot / software-use documentation",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 208150,
+      "sha256": "1c3a149507ebd7091e5fca18af1faed842f14baa34ee2a0504a192b495102567"
+    },
+    {
+      "path": "verification/PRODUCTION_AUDIT_SUMMARY.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release metadata",
+      "bytes": 1286,
+      "sha256": "ae8cb2879c9c7f3acc633b51286622af01a0619b2dc42605603aabe65f4e8662"
+    },
+    {
+      "path": "verification/PRODUCTION_BENCHMARK.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release metadata",
+      "bytes": 26415,
+      "sha256": "23981c6e73873674eb9864cfe1a2cd202a9bda12bc4e9f46570500e28e12ddfe"
+    },
+    {
+      "path": "verification/PRODUCTION_DEPENDENCIES_GPU.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release metadata",
+      "bytes": 3850,
+      "sha256": "1023e64bfb227a7a18396830b40cd82a0007e51769452169128cb2f439a9c9e1"
+    },
+    {
+      "path": "verification/PRODUCTION_DEPENDENCIES_OPTIONAL.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release metadata",
+      "bytes": 67290,
+      "sha256": "0fd8a26c4ea041ea4f22b6c98a28a8e5b421cf98370bfcad663a99cc2ba1267c"
+    },
+    {
+      "path": "verification/PRODUCTION_RESOURCE_WARNING.jpg",
+      "category": "Application screenshot / software-use documentation",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release metadata",
+      "bytes": 33620,
+      "sha256": "141e36a165dc60633a5ba83149f7dde29055a41215b96cc3417651738bd1459f"
+    },
+    {
+      "path": "verification/PRODUCTION_VERIFICATION.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release metadata",
+      "bytes": 3666,
+      "sha256": "c9c340471af5fc5f43a82f34cb2b110d15149d6e38300608e31b701609da858e"
+    },
+    {
+      "path": "verification/PROGRAM.jpg",
+      "category": "Application screenshot / software-use documentation",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 217567,
+      "sha256": "c71a39981e9262080b04252b2bc03ef801b0f94d8a0d9a4bd60a505c89cbecaa"
+    },
+    {
+      "path": "verification/RELEASE_VERIFICATION.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 22639,
+      "sha256": "bcfba63617230876430f418311361151768274a8c49cef53929e4e8e7f707654"
+    },
+    {
+      "path": "verification/RESEARCH.jpg",
+      "category": "Application screenshot / software-use documentation",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 218440,
+      "sha256": "0a35ea722aa1b7e31635589796460a26ecd395d412e51e99d290fd992d8154cd"
+    },
+    {
+      "path": "verification/RESEARCH_DEMONSTRATIONS.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release provenance, evidence or metadata",
+      "bytes": 8161,
+      "sha256": "925edad78c5bf1b96be1981765987706eb3f5a894b794cffb15358fa05627487"
+    },
+    {
+      "path": "verification/RESOURCE_BENCHMARKS.csv",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release evidence/metadata",
+      "bytes": 1664,
+      "sha256": "99372ca822e526c04f3ab008947789cc1451603e4f834223ccf5f59e04a4017c"
+    },
+    {
+      "path": "verification/RESOURCE_BENCHMARKS.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release evidence/metadata",
+      "bytes": 25984,
+      "sha256": "0fa5b1276747fb878c3591c886b4a29c4a6e890894bf44ffaea97c84244d759a"
+    },
+    {
+      "path": "verification/SCALABILITY_VERIFICATION.json",
+      "category": "Approved research-derived support or numerical verification data",
+      "license": "CC-BY-4.0",
+      "status": "Owner-authorized data grant; original scientific attribution retained",
+      "accepted_category": "Release evidence/metadata",
+      "bytes": 25853,
+      "sha256": "1243f633bbc1b70ad5a0d64d5876af47cbd0027941eb21473be7023766776ad2"
+    },
+    {
+      "path": "verify_manifest.py",
+      "category": "Owner-controlled software, examples, documentation or release metadata",
+      "license": "Apache-2.0",
+      "status": "Owner-authorized software/documentation grant",
+      "accepted_category": "Application/runtime, verification software, examples or software-use documentation",
+      "bytes": 914,
+      "sha256": "bd67d9c93cdf500bef63f135b39c3b8f0c03510ede23d96b70d1f15b8f1da608"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "schema": "trioctagon-network",
+  "version": 4,
+  "nodes": [
+    {
+      "id": "node-0",
+      "type": "trioctagon.qubit",
+      "position": [
+        2.5,
+        0.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    }
+  ],
+  "topology": {
+    "quantum": [],
+    "classical": []
+  },
+  "schedule": [
+    {
+      "kind": "Ry",
+      "targets": [
+        "node-0"
+      ],
+      "angle": 0,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-0"
+    },
+    {
+      "kind": "Rz",
+      "targets": [
+        "node-0"
+      ],
+      "angle": 0.23,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": "op-1"
+    }
+  ],
+  "groups": [],
+  "execution": {
+    "name": "Order-sensitive memory",
+    "initial": "0",
+    "seed": 42,
+    "auxiliary": "Matched uniform",
+    "input_theta": 0.37,
+    "input_phi": 0.23,
+    "forced_outcomes": {},
+    "disconnected_control": false,
+    "noise": "Off",
+    "notes": "",
+    "execution_backend": "Pure-state logical"
+  },
+  "layout": {
+    "arrangement": "Linear",
+    "camera": {
+      "yaw": 25.0,
+      "pitch": 25.0,
+      "zoom": 55.0,
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "next_node_id": 1,
+  "gap_policies": {},
+  "next_connection_id": 0,
+  "program": {
+    "inputs": {
+      "signal": {
+        "default": 0.1,
+        "min": -1,
+        "max": 1,
+        "unit": "pi",
+        "targets": [
+          {
+            "kind": "angle",
+            "operation": "op-0"
+          }
+        ]
+      }
+    },
+    "parameters_bindings": {
+      "turn": {
+        "default": 0.23,
+        "min": -1,
+        "max": 1,
+        "unit": "pi",
+        "targets": [
+          {
+            "kind": "angle",
+            "operation": "op-1"
+          }
+        ]
+      }
+    },
+    "outputs": {
+      "q0_X": {
+        "kind": "bloch",
+        "nodes": [
+          "node-0"
+        ],
+        "axis": "X"
+      },
+      "q0_Y": {
+        "kind": "bloch",
+        "nodes": [
+          "node-0"
+        ],
+        "axis": "Y"
+      },
+      "q0_Z": {
+        "kind": "bloch",
+        "nodes": [
+          "node-0"
+        ],
+        "axis": "Z"
+      }
+    },
+    "instances": {},
+    "recording_profile": "Full",
+    "selected_modules": [
+      0
+    ],
+    "selected_pairs": [],
+    "max_operations": 160,
+    "max_invocations": 32,
+    "next_operation_id": 2
+  }
+}

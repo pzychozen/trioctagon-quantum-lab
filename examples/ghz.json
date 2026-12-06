@@ -1,0 +1,38 @@
+{
+  "schema": "trioctagon-lab-circuit-v1",
+  "qubits": 3,
+  "gates": [
+    {
+      "kind": "H",
+      "targets": [
+        0
+      ],
+      "angle": 0.5,
+      "duration": 1.0
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        0,
+        1
+      ],
+      "angle": 0.5,
+      "duration": 1.0
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        1,
+        2
+      ],
+      "angle": 0.5,
+      "duration": 1.0
+    }
+  ],
+  "name": "GHZ",
+  "initial": "000",
+  "auxiliary": "Random pure",
+  "seed": 42,
+  "noise": "Off",
+  "strength": 0.2
+}

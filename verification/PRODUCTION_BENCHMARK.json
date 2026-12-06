@@ -1,0 +1,645 @@
+{
+  "hardware": {
+    "gpu": {
+      "available": true,
+      "cupy_version": "14.2.0",
+      "devices": [
+        {
+          "compute_capability": "8.9",
+          "free_bytes": 24159191040,
+          "id": 0,
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_bytes": 25756696576
+        }
+      ]
+    },
+    "memory": {
+      "available": 44050407424,
+      "effective_cpu_cores": 32,
+      "scope": "Host memory snapshot; external competing workloads may change capacity.",
+      "total": 68461379584
+    }
+  },
+  "limitations": "One Windows host and one RTX 4090. No Linux, multiple physical GPUs, distributed joint state or 40-qubit verification. GPU speed depends on workload; readout fits remain small CPU QR operations.",
+  "numpy_version": "2.4.4",
+  "passed": true,
+  "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+  "results": [
+    {
+      "cold_first_gate_seconds": 7.449999975506216e-05,
+      "device": "Accepted CPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.0005439000087790191,
+        0.00029939999512862414,
+        0.0002806999982567504,
+        0.00027439999394118786,
+        0.0002749999985098839
+      ],
+      "initial_process_memory": {
+        "peak_rss_bytes": 37961728,
+        "rss_bytes": 37961728
+      },
+      "initialization_seconds": 0.0002466000005370006,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 0,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 0.0,
+      "median_gate_batch_seconds": 0.0002806999982567504,
+      "median_pair_seconds": 1.4000004739500582e-05,
+      "precision": "complex128",
+      "qubits": 12,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "CPU",
+        "device_state_bytes": 0,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.0,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 262144,
+        "observation_seconds": 0.0,
+        "state_bytes": 65536
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        2.1900006686337292e-05,
+        1.4899997040629387e-05,
+        1.4000004739500582e-05,
+        1.3800003216601908e-05,
+        1.3500000932253897e-05
+      ],
+      "state_bytes": 65536,
+      "working_process_memory": {
+        "peak_rss_bytes": 38076416,
+        "rss_bytes": 38076416
+      }
+    },
+    {
+      "cold_first_gate_seconds": 7.490000280085951e-05,
+      "device": "CPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.0004248000041116029,
+        0.0003096000000368804,
+        0.00028789999487344176,
+        0.00028709998878184706,
+        0.00028110000130254775
+      ],
+      "initial_process_memory": {
+        "peak_rss_bytes": 38182912,
+        "rss_bytes": 38182912
+      },
+      "initialization_seconds": 0.0002460999967297539,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 0,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 0.0,
+      "median_gate_batch_seconds": 0.00028789999487344176,
+      "median_pair_seconds": 1.7400001524947584e-05,
+      "precision": "complex128",
+      "qubits": 12,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "CPU",
+        "device_state_bytes": 0,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.0016441000334452838,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 262144,
+        "observation_seconds": 8.879999222699553e-05,
+        "state_bytes": 65536
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        2.7699992642737925e-05,
+        1.9800005247816443e-05,
+        1.7400001524947584e-05,
+        1.720000000204891e-05,
+        1.68999977177009e-05
+      ],
+      "state_bytes": 65536,
+      "working_process_memory": {
+        "peak_rss_bytes": 38297600,
+        "rss_bytes": 38297600
+      }
+    },
+    {
+      "cold_first_gate_seconds": 0.015093699999852106,
+      "device": "GPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.0005445999995572492,
+        0.0005380000075092539,
+        0.00041700000292621553,
+        0.00041140000394079834,
+        0.00040180000360123813
+      ],
+      "hardware": {
+        "available": true,
+        "cupy_version": "14.2.0",
+        "devices": [
+          {
+            "compute_capability": "8.9",
+            "free_bytes": 24146608128,
+            "id": 0,
+            "name": "NVIDIA GeForce RTX 4090",
+            "total_bytes": 25756696576
+          }
+        ]
+      },
+      "initial_process_memory": {
+        "peak_rss_bytes": 341823488,
+        "rss_bytes": 338034688
+      },
+      "initialization_seconds": 0.2815463000006275,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 1280,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 1.8875832159447664e-16,
+      "median_gate_batch_seconds": 0.00041700000292621553,
+      "median_pair_seconds": 0.00013849999231752008,
+      "precision": "complex128",
+      "qubits": 12,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "GPU",
+        "device_state_bytes": 65536,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.017366399901220575,
+        "gpu_id": 0,
+        "gpu_pool_reserved_bytes": 197120,
+        "gpu_pool_used_bytes": 65536,
+        "host_device_transfer_bytes": 197888,
+        "host_state_and_tensor_working_bound_bytes": 0,
+        "observation_seconds": 0.049133699998492375,
+        "state_bytes": 65536
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        0.04856950000976212,
+        0.0001846000086516142,
+        0.00013649999164044857,
+        0.00013849999231752008,
+        0.00012820000119972974
+      ],
+      "state_bytes": 65536,
+      "working_process_memory": {
+        "peak_rss_bytes": 448204800,
+        "rss_bytes": 448204800
+      }
+    },
+    {
+      "cold_first_gate_seconds": 0.0010716999968281016,
+      "device": "Accepted CPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.02405930000531953,
+        0.023765699996147305,
+        0.023294499987969175,
+        0.02367239999875892,
+        0.024237000005086884
+      ],
+      "initial_process_memory": {
+        "peak_rss_bytes": 46125056,
+        "rss_bytes": 46125056
+      },
+      "initialization_seconds": 0.026362499993410893,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 0,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 0.0,
+      "median_gate_batch_seconds": 0.023765699996147305,
+      "median_pair_seconds": 0.0018247999978484586,
+      "precision": "complex128",
+      "qubits": 18,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "CPU",
+        "device_state_bytes": 0,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.0,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 16777216,
+        "observation_seconds": 0.0,
+        "state_bytes": 4194304
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        0.0017214999970747158,
+        0.002190700004575774,
+        0.0017679000011412427,
+        0.0018247999978484586,
+        0.0019375999982003123
+      ],
+      "state_bytes": 4194304,
+      "working_process_memory": {
+        "peak_rss_bytes": 54599680,
+        "rss_bytes": 46202880
+      }
+    },
+    {
+      "cold_first_gate_seconds": 0.0013700999988941476,
+      "device": "CPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.025493699999060482,
+        0.024039199997787364,
+        0.024532800001907162,
+        0.024600000004284084,
+        0.024622099997941405
+      ],
+      "initial_process_memory": {
+        "peak_rss_bytes": 46231552,
+        "rss_bytes": 46231552
+      },
+      "initialization_seconds": 0.022938099995371886,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 0,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 0.0,
+      "median_gate_batch_seconds": 0.024600000004284084,
+      "median_pair_seconds": 0.0018853000074159354,
+      "precision": "complex128",
+      "qubits": 18,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "CPU",
+        "device_state_bytes": 0,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.1245926999981748,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 16777216,
+        "observation_seconds": 0.009508600007393397,
+        "state_bytes": 4194304
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        0.0018548000080045313,
+        0.0019644999993033707,
+        0.001992899997276254,
+        0.0018502000020816922,
+        0.0018853000074159354
+      ],
+      "state_bytes": 4194304,
+      "working_process_memory": {
+        "peak_rss_bytes": 54706176,
+        "rss_bytes": 46309376
+      }
+    },
+    {
+      "cold_first_gate_seconds": 0.014404700006707571,
+      "device": "GPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.0011599999997997656,
+        0.0006316000071819872,
+        0.00045689998660236597,
+        0.0004461999924387783,
+        0.0004761000018334016
+      ],
+      "hardware": {
+        "available": true,
+        "cupy_version": "14.2.0",
+        "devices": [
+          {
+            "compute_capability": "8.9",
+            "free_bytes": 24134025216,
+            "id": 0,
+            "name": "NVIDIA GeForce RTX 4090",
+            "total_bytes": 25756696576
+          }
+        ]
+      },
+      "initial_process_memory": {
+        "peak_rss_bytes": 343527424,
+        "rss_bytes": 343527424
+      },
+      "initialization_seconds": 0.2914081999915652,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 1280,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 6.206335383118183e-17,
+      "median_gate_batch_seconds": 0.0004761000018334016,
+      "median_pair_seconds": 0.0003934999986086041,
+      "precision": "complex128",
+      "qubits": 18,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "GPU",
+        "device_state_bytes": 4194304,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.017394700000295416,
+        "gpu_id": 0,
+        "gpu_pool_reserved_bytes": 13631488,
+        "gpu_pool_used_bytes": 4194304,
+        "host_device_transfer_bytes": 12584192,
+        "host_state_and_tensor_working_bound_bytes": 0,
+        "observation_seconds": 0.05209149996517226,
+        "state_bytes": 4194304
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        0.050529400003142655,
+        0.00043169999844394624,
+        0.00038570001197513193,
+        0.0003934999986086041,
+        0.0003782999992836267
+      ],
+      "state_bytes": 4194304,
+      "working_process_memory": {
+        "peak_rss_bytes": 452206592,
+        "rss_bytes": 452206592
+      }
+    },
+    {
+      "cold_first_gate_seconds": 0.0163821000023745,
+      "device": "Accepted CPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.4384220999927493,
+        0.4299185999989277,
+        0.44436349999159575,
+        0.4405506999901263,
+        0.4405228999967221
+      ],
+      "initial_process_memory": {
+        "peak_rss_bytes": 172539904,
+        "rss_bytes": 172539904
+      },
+      "initialization_seconds": 0.6879127000138396,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 0,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 0.0,
+      "median_gate_batch_seconds": 0.4405228999967221,
+      "median_pair_seconds": 0.03536330000497401,
+      "precision": "complex128",
+      "qubits": 22,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "CPU",
+        "device_state_bytes": 0,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.0,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 268435456,
+        "observation_seconds": 0.0,
+        "state_bytes": 67108864
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        0.03536330000497401,
+        0.03573819999292027,
+        0.035111199991661124,
+        0.035357000000658445,
+        0.03652790001069661
+      ],
+      "state_bytes": 67108864,
+      "working_process_memory": {
+        "peak_rss_bytes": 306335744,
+        "rss_bytes": 172109824
+      }
+    },
+    {
+      "cold_first_gate_seconds": 0.016818999996758066,
+      "device": "CPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.4346158000116702,
+        0.45598379999864846,
+        0.445909500005655,
+        0.4473314000060782,
+        0.44869740000285674
+      ],
+      "initial_process_memory": {
+        "peak_rss_bytes": 172130304,
+        "rss_bytes": 172130304
+      },
+      "initialization_seconds": 0.6110942000086652,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 0,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 0.0,
+      "median_gate_batch_seconds": 0.4473314000060782,
+      "median_pair_seconds": 0.03533290000632405,
+      "precision": "complex128",
+      "qubits": 22,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "CPU",
+        "device_state_bytes": 0,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 2.24918460000481,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 268435456,
+        "observation_seconds": 0.17705600001499988,
+        "state_bytes": 67108864
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        0.036282800007029437,
+        0.03533290000632405,
+        0.03341350000118837,
+        0.037168800001381896,
+        0.034941299993079156
+      ],
+      "state_bytes": 67108864,
+      "working_process_memory": {
+        "peak_rss_bytes": 306434048,
+        "rss_bytes": 172208128
+      }
+    },
+    {
+      "cold_first_gate_seconds": 0.015446900011738762,
+      "device": "GPU",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.0015555999998468906,
+        0.0013807999930577353,
+        0.0023388999979943037,
+        0.0013011999981245026,
+        0.0014789999986533076
+      ],
+      "hardware": {
+        "available": true,
+        "cupy_version": "14.2.0",
+        "devices": [
+          {
+            "compute_capability": "8.9",
+            "free_bytes": 23945281536,
+            "id": 0,
+            "name": "NVIDIA GeForce RTX 4090",
+            "total_bytes": 25756696576
+          }
+        ]
+      },
+      "initial_process_memory": {
+        "peak_rss_bytes": 406573056,
+        "rss_bytes": 406573056
+      },
+      "initialization_seconds": 0.7036293999990448,
+      "logical_disk_io_bytes_per_second": null,
+      "loop_host_transfer_bytes": 1280,
+      "loop_logical_disk_read_write_bytes": [
+        0,
+        0
+      ],
+      "max_state_entry_error": 7.505561329662603e-17,
+      "median_gate_batch_seconds": 0.0014789999986533076,
+      "median_pair_seconds": 0.004948899993905798,
+      "precision": "complex128",
+      "qubits": 22,
+      "resources": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "GPU",
+        "device_state_bytes": 67108864,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.023456500042811967,
+        "gpu_id": 0,
+        "gpu_pool_reserved_bytes": 202375168,
+        "gpu_pool_used_bytes": 67108864,
+        "host_device_transfer_bytes": 201327872,
+        "host_state_and_tensor_working_bound_bytes": 0,
+        "observation_seconds": 0.0714952000125777,
+        "state_bytes": 67108864
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        0.05171210000116844,
+        0.004979200006346218,
+        0.004946999993990175,
+        0.004948899993905798,
+        0.004945200009387918
+      ],
+      "state_bytes": 67108864,
+      "working_process_memory": {
+        "peak_rss_bytes": 515473408,
+        "rss_bytes": 515473408
+      }
+    },
+    {
+      "cold_first_gate_seconds": 0.0017991999920923263,
+      "device": "Disk",
+      "gate_batch_editor_primitives": 12,
+      "gate_batch_samples_seconds": [
+        0.042193700006464496,
+        0.03714830000535585
+      ],
+      "initial_process_memory": {
+        "peak_rss_bytes": 39936000,
+        "rss_bytes": 38928384
+      },
+      "initialization_seconds": 0.010690099996281788,
+      "logical_disk_io_bytes_per_second": 568503347.8798845,
+      "loop_host_transfer_bytes": 0,
+      "loop_logical_disk_read_write_bytes": [
+        92274688,
+        25165824
+      ],
+      "max_state_entry_error": 6.938893903907228e-17,
+      "median_gate_batch_seconds": 0.03967100000591017,
+      "median_pair_seconds": 0.06361819999438012,
+      "precision": "complex128",
+      "qubits": 16,
+      "resources": {
+        "bytes_read": 94371840,
+        "bytes_written": 28311552,
+        "device": "Disk",
+        "device_state_bytes": 0,
+        "explicit_host_buffer_bound_bytes": 32768,
+        "gate_seconds": 0.06191029999172315,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 0,
+        "observation_seconds": 0.12720670000999235,
+        "state_bytes": 1048576
+      },
+      "scope": "Warm synchronized sequential gates. Observation timed separately. CPU accepted path uses actual optimized tensor application. OS working set includes runtime/libraries. Disk I/O includes OS caching, not cold physical-drive throughput. Numerical reference validation occurs after the timing/working-memory interval.",
+      "selected_pair_samples_seconds": [
+        0.06519379999372177,
+        0.06204259999503847
+      ],
+      "state_bytes": 1048576,
+      "working_process_memory": {
+        "peak_rss_bytes": 39936000,
+        "rss_bytes": 39030784
+      }
+    }
+  ],
+  "source_identity": {
+    "accepted_qk20/qk20/runtime.py": "e18d5133d74ecbdd24ccb69942afb4d0d9dfdd3795147296f8a520fa49dde3aa",
+    "lab/__init__.py": "a04408897256016c21d6771010155e54ae8d8509274aaf893b25d58f1e377a31",
+    "lab/components.py": "6c852db625f0c15ce459c30a03029207af7aba53079b89169a2abfb7e626c98d",
+    "lab/computing/__init__.py": "cf602d1d32fec48aec181a01bafada2aef64fdb3b9946ae17e07653c0d4cdf05",
+    "lab/computing/campaign.py": "bf452e455db3743c48ecf9a0371a9b0dadd50c678056c53e66c948f07c9b3d7f",
+    "lab/computing/data.py": "1f3dd9585a698392150132a84937b645cbbfca469ffcd23c1f2565607ca75fa4",
+    "lab/computing/distribution.py": "ca9020d661783dfbeb76abf3a05f14f44a8bbb7baeed9e4410fc17b73c9fa39d",
+    "lab/computing/encoding.py": "b36bd9d0e666fba27de9f3ad7be19a88bae34cb76ee6d16a0be040305dfff4cf",
+    "lab/computing/exports.py": "b860faf91108bf61e59ab2cc688ae18f34dd3ba2a80282a5df2b631f36d841c6",
+    "lab/computing/host_resources.py": "effad1aed02ae9d8e46d7e72498ef6e636803d78e7a8ebe0c1ba272267c9f73a",
+    "lab/computing/interop.py": "2ffda756aea90a531d7bd0df2d1d4cbf711d968b7759cc35e314254a8eb2e02c",
+    "lab/computing/locking.py": "ad71d1630d16cad0e424e264c2caca3ca8a4020439fc776488562d28ad6861ab",
+    "lab/computing/mps.py": "9d14a892e6950e4543d3a4c6e5bb4d430c321c139c050ee0446a30f43cd984ac",
+    "lab/computing/optimization.py": "48b23ec84c60abda5fbff2d5eab49666accefde3d41623ad2b1d4193c2c8a8ed",
+    "lab/computing/readout.py": "70514d56148f445a7fe75ddd14a0be1de4533d9ddd85bc6ce64d67351e7b11fc",
+    "lab/computing/resources.py": "5f32c0d0fad5ae4f4181ccef04eeb3529fa0b6fe6c9259bf697ee232e2a3ec03",
+    "lab/computing/runner.py": "559cbc77d762add94235943181c1d15d4c6b1cd4d07ab480b21f112d19da67f0",
+    "lab/computing/session.py": "92533272435e0fb41d9ab18a09c34640dd1efe319c034ad7c666f1c82773c07f",
+    "lab/computing/state.py": "4201f93fd9f78ff63203b9403ff8f262e5c0ef609988dacbe2e639ac4d6b205f",
+    "lab/computing/storage.py": "2f00114fb9f09689d58a7e682b0d18e5f8583189289c29a2cfe18ab708c8788e",
+    "lab/computing/training.py": "60714d5a2ba75dab56f07bdb342a2003f5ef86cf29d2d1d50bcf43f748637414",
+    "lab/connection_examples.py": "eb4cac2eff05ee6a586a19edb462601b420619f7095adeb928b70e2b833f2e3b",
+    "lab/connections.py": "848cd1a9fccd7bae2c4580219100ae36363871f824d2f7822646d1ce7d35fc08",
+    "lab/engine.py": "6a89486f40473f75b1fda6512e095817651192a2d238c5bf4181e9ca67084a7b",
+    "lab/experiment.py": "3196077c36e9a7301b27b18a15cdb31bfa8721b3fb2e7ff5a87b35ef268387ec",
+    "lab/instruments.py": "e865daf619962d097c144740691d1b2b91aad9a8ea440a79d2fdd8adcc694de1",
+    "lab/network.py": "a357f0c6b0e620fe3111c2e960f6b93a73c92f06debeb7fd9cadea8e094e9722",
+    "lab/network_interfaces.py": "a7ad4de8d424ae01467aa42228f31f9a5289800beded63778856efccc8aef693",
+    "lab/observations.py": "fabdf91f345424063761d717023ec39f16c8516209b88cfdb634ea0491546003",
+    "lab/program.py": "84d000b467efc01f75a5431f45159a4ec2d85672b25e58b876f979528e2d2099",
+    "lab/program_examples.py": "7836a43f71a468a6199f78bcb29822f43312e0a7bd166f1d820c5e02ba5c9005",
+    "lab/replay.py": "73ac6be936fc71764dca6e8d0fa4066d2c94e97177ba70fabaa75c9f72f9dcf7",
+    "lab/research_branch.py": "a94c735645691c29e2faa015ed82a5b8854b29b215196a6175e70ce809e075a4",
+    "lab/research_comparison.py": "166c40fb8b8d3026f553f52a3191990680ac80b83fe94e03ec5a047527ef391c",
+    "lab/research_examples.py": "563b879b382ca97544953b8438ce06a48d31f76e46e7256d0a24f9422ee72f54",
+    "lab/research_learning.py": "51bfbd1a39ec9b2d648f4307dcf110c6e415d91477c06dc4d73b9fcd23e0c8cf",
+    "lab/research_quantization.py": "18cce7fd0025fc80b3b38e5745014909b1ef2b9057ea2eefad92d63742d09b2b",
+    "lab/research_sequences.py": "d922ead6fd94f2a9b93bd0f2377ec158e9a5002cd748ba144c7842157305204e",
+    "lab/research_trace.py": "bc89cf95c200172eca41b2aa133e6cad92d32158b0258492e7708e58f6b386af",
+    "lab/scalable.py": "0edddf2dc3226acab5c7a64173a315714282692f979d109fc97b8f62c0445443",
+    "lab/scene.py": "6feade40b5dac80c203ea40d7cae45dd316dee1470ebe30994ee8b74ddc6c5e6",
+    "lab/view.py": "1cafc451946925058ce712aa02ee933c7c05633bf847a4d9de3a6ef2c8c556c0"
+  }
+}

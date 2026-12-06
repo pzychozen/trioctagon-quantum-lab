@@ -1,0 +1,29 @@
+{
+  "schema": "trioctagon-lab-circuit-v1",
+  "qubits": 2,
+  "gates": [
+    {
+      "kind": "H",
+      "targets": [
+        0
+      ],
+      "angle": 0.5,
+      "duration": 1.0
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        0,
+        1
+      ],
+      "angle": 0.5,
+      "duration": 1.0
+    }
+  ],
+  "name": "Bell",
+  "initial": "00",
+  "auxiliary": "Random pure",
+  "seed": 42,
+  "noise": "Off",
+  "strength": 0.2
+}

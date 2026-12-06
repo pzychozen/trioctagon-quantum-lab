@@ -1,0 +1,1054 @@
+{
+  "schema": "trioctagon-research-job",
+  "version": 1,
+  "kind": "train",
+  "architecture": {
+    "schema": "trioctagon-network",
+    "version": 4,
+    "nodes": [
+      {
+        "id": "node-0",
+        "type": "trioctagon.qubit",
+        "position": [
+          2.5,
+          0.0,
+          0.0
+        ],
+        "rotation_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "initial_state": null,
+        "parameters": {}
+      },
+      {
+        "id": "node-1",
+        "type": "trioctagon.qubit",
+        "position": [
+          -2.5,
+          3.061616997868383e-16,
+          0.0
+        ],
+        "rotation_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "initial_state": null,
+        "parameters": {}
+      }
+    ],
+    "topology": {
+      "quantum": [
+        {
+          "id": "connection-0",
+          "kind": "Basic",
+          "source": "node-0",
+          "target": "node-1",
+          "source_port": null,
+          "target_port": null,
+          "enabled": true,
+          "rule": "declared-gates",
+          "config": {}
+        }
+      ],
+      "classical": []
+    },
+    "schedule": [
+      {
+        "kind": "Ry",
+        "targets": [
+          "node-0"
+        ],
+        "angle": 0,
+        "duration": 1.0,
+        "key": "m",
+        "condition_key": "",
+        "condition_value": 1,
+        "route": "",
+        "operation_id": "op-0"
+      },
+      {
+        "kind": "Rz",
+        "targets": [
+          "node-0"
+        ],
+        "angle": 0.23,
+        "duration": 1.0,
+        "key": "m",
+        "condition_key": "",
+        "condition_value": 1,
+        "route": "",
+        "operation_id": "op-1"
+      },
+      {
+        "kind": "Rx",
+        "targets": [
+          "node-1"
+        ],
+        "angle": 0.11,
+        "duration": 1.0,
+        "key": "m",
+        "condition_key": "",
+        "condition_value": 1,
+        "route": "",
+        "operation_id": "op-2"
+      },
+      {
+        "kind": "Phase",
+        "targets": [
+          "node-0",
+          "node-1"
+        ],
+        "angle": 0.17,
+        "duration": 1.0,
+        "key": "m",
+        "condition_key": "",
+        "condition_value": 1,
+        "route": "",
+        "operation_id": "op-3"
+      },
+      {
+        "kind": "CX",
+        "targets": [
+          "node-0",
+          "node-1"
+        ],
+        "angle": 0.5,
+        "duration": 1.0,
+        "key": "m",
+        "condition_key": "",
+        "condition_value": 1,
+        "route": "",
+        "operation_id": "op-4"
+      }
+    ],
+    "groups": [],
+    "execution": {
+      "name": "Interacting reservoir",
+      "initial": "00",
+      "seed": 42,
+      "auxiliary": "Matched uniform",
+      "input_theta": 0.37,
+      "input_phi": 0.23,
+      "forced_outcomes": {},
+      "disconnected_control": false,
+      "noise": "Off",
+      "notes": "",
+      "execution_backend": "Pure-state logical"
+    },
+    "layout": {
+      "arrangement": "Linear",
+      "camera": {
+        "yaw": 25.0,
+        "pitch": 25.0,
+        "zoom": 55.0,
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "next_node_id": 2,
+    "gap_policies": {},
+    "next_connection_id": 1,
+    "program": {
+      "inputs": {
+        "signal": {
+          "default": 0.1,
+          "min": -1,
+          "max": 1,
+          "unit": "pi",
+          "targets": [
+            {
+              "kind": "angle",
+              "operation": "op-0"
+            }
+          ]
+        }
+      },
+      "parameters_bindings": {
+        "turn": {
+          "default": 0.23,
+          "min": -1,
+          "max": 1,
+          "unit": "pi",
+          "targets": [
+            {
+              "kind": "angle",
+              "operation": "op-1"
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "q0_X": {
+          "kind": "bloch",
+          "nodes": [
+            "node-0"
+          ],
+          "axis": "X"
+        },
+        "q0_Y": {
+          "kind": "bloch",
+          "nodes": [
+            "node-0"
+          ],
+          "axis": "Y"
+        },
+        "q0_Z": {
+          "kind": "bloch",
+          "nodes": [
+            "node-0"
+          ],
+          "axis": "Z"
+        },
+        "q1_X": {
+          "kind": "bloch",
+          "nodes": [
+            "node-1"
+          ],
+          "axis": "X"
+        },
+        "q1_Y": {
+          "kind": "bloch",
+          "nodes": [
+            "node-1"
+          ],
+          "axis": "Y"
+        },
+        "q1_Z": {
+          "kind": "bloch",
+          "nodes": [
+            "node-1"
+          ],
+          "axis": "Z"
+        },
+        "XX": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "XX"
+        },
+        "XY": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "XY"
+        },
+        "XZ": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "XZ"
+        },
+        "YX": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "YX"
+        },
+        "YY": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "YY"
+        },
+        "YZ": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "YZ"
+        },
+        "ZX": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "ZX"
+        },
+        "ZY": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "ZY"
+        },
+        "ZZ": {
+          "kind": "correlation",
+          "nodes": [
+            "node-0",
+            "node-1"
+          ],
+          "axis": "ZZ"
+        }
+      },
+      "instances": {},
+      "recording_profile": "Full",
+      "selected_modules": [
+        0
+      ],
+      "selected_pairs": [],
+      "max_operations": 160,
+      "max_invocations": 32,
+      "next_operation_id": 5
+    }
+  },
+  "training": {
+    "schema": "trioctagon-sequence-data",
+    "version": 1,
+    "name": "Temporal pattern train",
+    "rows": [
+      {
+        "sequence": "train-0",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "train-0",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-0",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-0",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-0",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "train-1",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-1",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-1",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "train-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-2",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-2",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-3",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "train-3",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-3",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-3",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-3",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-3",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-3",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-3",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-4",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "train-4",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-4",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-4",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-4",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-4",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-4",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-4",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-5",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "train-5",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-5",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-5",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-5",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-5",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-5",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "train-5",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      }
+    ],
+    "mapping": {},
+    "sha256": "b53abfdb5c8b5c45f3360d97ff1a5344c77efe83fb6b10facd7e9e64a86d417a"
+  },
+  "evaluation": {
+    "schema": "trioctagon-sequence-data",
+    "version": 1,
+    "name": "Temporal pattern held",
+    "rows": [
+      {
+        "sequence": "held-0",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "held-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-0",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-0",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "held-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-1",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-1",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-1",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-1",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-2",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": false
+      },
+      {
+        "sequence": "held-2",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-2",
+        "inputs": {
+          "signal": 0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 1.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      },
+      {
+        "sequence": "held-2",
+        "inputs": {
+          "signal": -0.25
+        },
+        "targets": {
+          "target": 0.0
+        },
+        "score": true
+      }
+    ],
+    "mapping": {},
+    "sha256": "cf806362e5b6de247ee7dfb91cbf241bd6bf298d9c7c485cbceb46bf3ebda78a"
+  },
+  "configuration": {
+    "ridge": 0.001
+  }
+}

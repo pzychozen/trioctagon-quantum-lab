@@ -1,0 +1,246 @@
+{
+  "schema": "trioctagon-network",
+  "version": 2,
+  "nodes": [
+    {
+      "id": "node-0",
+      "type": "trioctagon.qubit",
+      "position": [
+        -2.8,
+        0.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-1",
+      "type": "trioctagon.qubit",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    },
+    {
+      "id": "node-2",
+      "type": "trioctagon.qubit",
+      "position": [
+        2.8,
+        0.0,
+        0.0
+      ],
+      "rotation_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_state": null,
+      "parameters": {}
+    }
+  ],
+  "topology": {
+    "quantum": [
+      {
+        "source": "node-0",
+        "target": "node-1",
+        "rule": "declared-gates"
+      }
+    ],
+    "classical": [
+      {
+        "source": "node-0",
+        "target": "node-1",
+        "delay": 2.0,
+        "rule": "fixed",
+        "speed": 1.0
+      },
+      {
+        "source": "node-1",
+        "target": "node-0",
+        "delay": 2.0,
+        "rule": "fixed",
+        "speed": 1.0
+      },
+      {
+        "source": "node-1",
+        "target": "node-2",
+        "delay": 2.0,
+        "rule": "fixed",
+        "speed": 1.0
+      },
+      {
+        "source": "node-2",
+        "target": "node-1",
+        "delay": 2.0,
+        "rule": "fixed",
+        "speed": 1.0
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "kind": "H",
+      "targets": [
+        "node-0"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-1",
+        "node-0"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-0",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "Disturb",
+      "targets": [
+        "node-1"
+      ],
+      "angle": 0.35,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-1",
+        "node-2"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-2",
+        "node-1"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "CX",
+      "targets": [
+        "node-1",
+        "node-2"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    },
+    {
+      "kind": "H",
+      "targets": [
+        "node-2"
+      ],
+      "angle": 0.5,
+      "duration": 1.0,
+      "key": "m",
+      "condition_key": "",
+      "condition_value": 1,
+      "route": "",
+      "operation_id": ""
+    }
+  ],
+  "groups": [],
+  "execution": {
+    "name": "Localized phase disturbance \u2014 Disconnected quantum",
+    "initial": "000",
+    "seed": 42,
+    "auxiliary": "Matched uniform",
+    "input_theta": 0.37,
+    "input_phi": 0.23,
+    "forced_outcomes": {},
+    "disconnected_control": true,
+    "noise": "Off",
+    "notes": "Single coherent logical Rz kick at Q1; subsequent SWAP gates and H read out interference. No physical-noise or repair model.",
+    "execution_backend": "Logical network"
+  },
+  "layout": {
+    "arrangement": "Linear",
+    "camera": {
+      "yaw": 25.0,
+      "pitch": 25.0,
+      "zoom": 55.0,
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "next_node_id": 3
+}

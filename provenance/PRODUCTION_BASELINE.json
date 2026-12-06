@@ -1,0 +1,29 @@
+{
+  "schema": "qk26d-baseline-preservation/1",
+  "authority_sha256": "a8a6165be0cf147a6305d22db11dbb22b669e4341a152d53f8eeda042012df65",
+  "accepted_files": 220,
+  "accepted_scientific_sources": 27,
+  "exact_scientific_bytes": true,
+  "modified_in_candidate": [
+    "CAPABILITIES.md",
+    "computing_cli.py",
+    "COMPUTING_FORMAT.md",
+    "COMPUTING_GUIDE.md",
+    "GPU_SERVER_GUIDE.md",
+    "INSTALL.md",
+    "LICENSING_FILE_INVENTORY.json",
+    "MANIFEST.sha256",
+    "README.md",
+    "VERIFY.md",
+    "lab/ui_computing.py",
+    "lab/computing/campaign.py",
+    "lab/computing/data.py",
+    "lab/computing/exports.py",
+    "lab/computing/resources.py",
+    "lab/computing/runner.py",
+    "lab/computing/storage.py",
+    "lab/computing/training.py",
+    "tests/computing_jobs.py"
+  ],
+  "scope": "Engineering adapters and candidate documentation edited in isolation; original archive, extraction and 27 accepted scientific sources preserved."
+}

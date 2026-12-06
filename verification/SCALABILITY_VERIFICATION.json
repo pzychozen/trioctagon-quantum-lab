@@ -1,0 +1,879 @@
+{
+  "schema": "qk26c-verification/1",
+  "date": "2026-12-06",
+  "passed": true,
+  "authority": {
+    "archive": "TRIOCTAGON_QUANTUM_LAB_v0.1_EXTENDED_RELEASE_CANDIDATE.zip",
+    "sha256": "8c1158daf798051ec3d071e74da1bf6b704c93f0d43f08a86839d3fdd6d5acd0",
+    "files": 186,
+    "manifest_entries": 185,
+    "accepted_sources": 27,
+    "passed": true
+  },
+  "inherited_application_tests": {
+    "tests": 105,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "seconds": 14.930811099999119,
+    "network": "socket creation denied"
+  },
+  "inherited_interface_checks": [
+    {
+      "suite": "research_ui.stdout.txt",
+      "checks": 17,
+      "passed": true
+    },
+    {
+      "suite": "release_ui.stdout.txt",
+      "checks": 15,
+      "passed": true
+    },
+    {
+      "suite": "workflows_program.stdout.txt",
+      "checks": 26,
+      "passed": true
+    },
+    {
+      "suite": "workflows.stdout.txt",
+      "checks": 29,
+      "passed": true
+    },
+    {
+      "suite": "workflows22.stdout.txt",
+      "checks": 29,
+      "passed": true
+    },
+    {
+      "suite": "workflows_connections.stdout.txt",
+      "checks": 36,
+      "passed": true
+    },
+    {
+      "suite": "workflows_observation.stdout.txt",
+      "checks": 22,
+      "passed": true
+    },
+    {
+      "suite": "workflows_scene.stdout.txt",
+      "checks": 35,
+      "passed": true
+    }
+  ],
+  "inherited_runs": [
+    {
+      "name": "accepted_release",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 76.44431140000233
+    },
+    {
+      "name": "research_ui",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.2179009999963455
+    },
+    {
+      "name": "research_demos",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 25.05272540000442
+    },
+    {
+      "name": "research_cli",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.5514349000004586
+    },
+    {
+      "name": "external_research",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7805443000106607
+    }
+  ],
+  "adapter_agreement": {
+    "passed": true,
+    "cases": [
+      {
+        "name": "Interacting reservoir",
+        "device": "CPU",
+        "operations": 10,
+        "error": 0.0
+      },
+      {
+        "name": "Interacting reservoir",
+        "device": "Disk",
+        "operations": 10,
+        "error": 2.3797978365217737e-16
+      },
+      {
+        "name": "Interacting reservoir",
+        "device": "GPU",
+        "operations": 10,
+        "error": 2.3797978365217737e-16
+      },
+      {
+        "name": "Repeated measurement feedback",
+        "device": "CPU",
+        "operations": 8,
+        "error": 0.0
+      },
+      {
+        "name": "Repeated measurement feedback",
+        "device": "Disk",
+        "operations": 8,
+        "error": 0.0
+      },
+      {
+        "name": "Repeated measurement feedback",
+        "device": "GPU",
+        "operations": 8,
+        "error": 0.0
+      },
+      {
+        "name": "Transfer through intermediates — Corrected / connected",
+        "device": "CPU",
+        "operations": 30,
+        "error": 0.0
+      },
+      {
+        "name": "Transfer through intermediates — Corrected / connected",
+        "device": "Disk",
+        "operations": 30,
+        "error": 1.5671457702085673e-15
+      },
+      {
+        "name": "Transfer through intermediates — Corrected / connected",
+        "device": "GPU",
+        "operations": 30,
+        "error": 1.5671457702085673e-15
+      },
+      {
+        "name": "Teleportation — Corrected / connected",
+        "device": "CPU",
+        "operations": 22,
+        "error": 0.0
+      },
+      {
+        "name": "Teleportation — Corrected / connected",
+        "device": "Disk",
+        "operations": 22,
+        "error": 3.7238012298709097e-16
+      },
+      {
+        "name": "Teleportation — Corrected / connected",
+        "device": "GPU",
+        "operations": 22,
+        "error": 4.47545209131181e-16
+      },
+      {
+        "name": "Entanglement swapping — Corrected / connected",
+        "device": "CPU",
+        "operations": 26,
+        "error": 1.1102230246251565e-16
+      },
+      {
+        "name": "Entanglement swapping — Corrected / connected",
+        "device": "Disk",
+        "operations": 26,
+        "error": 2.0547460089478099e-16
+      },
+      {
+        "name": "Entanglement swapping — Corrected / connected",
+        "device": "GPU",
+        "operations": 26,
+        "error": 2.0547460089478099e-16
+      },
+      {
+        "name": "Sequential teleportation — Corrected / connected",
+        "device": "CPU",
+        "operations": 44,
+        "error": 3.2368285245694683e-16
+      },
+      {
+        "name": "Sequential teleportation — Corrected / connected",
+        "device": "Disk",
+        "operations": 44,
+        "error": 5.661048867003677e-16
+      },
+      {
+        "name": "Sequential teleportation — Corrected / connected",
+        "device": "GPU",
+        "operations": 44,
+        "error": 6.106226635438361e-16
+      },
+      {
+        "name": "Localized phase disturbance — Corrected / connected",
+        "device": "CPU",
+        "operations": 18,
+        "error": 0.0
+      },
+      {
+        "name": "Localized phase disturbance — Corrected / connected",
+        "device": "Disk",
+        "operations": 18,
+        "error": 3.736409490631574e-16
+      },
+      {
+        "name": "Localized phase disturbance — Corrected / connected",
+        "device": "GPU",
+        "operations": 18,
+        "error": 3.736409490631574e-16
+      },
+      {
+        "name": "Six-module GHZ — Corrected / connected",
+        "device": "CPU",
+        "operations": 12,
+        "error": 0.0
+      },
+      {
+        "name": "Six-module GHZ — Corrected / connected",
+        "device": "Disk",
+        "operations": 12,
+        "error": 6.69553639513796e-16
+      },
+      {
+        "name": "Six-module GHZ — Corrected / connected",
+        "device": "GPU",
+        "operations": 12,
+        "error": 6.69553639513796e-16
+      },
+      {
+        "name": "Opposite cyclic directions",
+        "device": "CPU",
+        "operations": 14,
+        "error": 0.0
+      },
+      {
+        "name": "Opposite cyclic directions",
+        "device": "Disk",
+        "operations": 14,
+        "error": 2.5476231888929306e-16
+      },
+      {
+        "name": "Opposite cyclic directions",
+        "device": "GPU",
+        "operations": 14,
+        "error": 2.5476231888929306e-16
+      },
+      {
+        "name": "Bottom cyclic direction",
+        "device": "CPU",
+        "operations": 14,
+        "error": 0.0
+      },
+      {
+        "name": "Bottom cyclic direction",
+        "device": "Disk",
+        "operations": 14,
+        "error": 2.5476231888929306e-16
+      },
+      {
+        "name": "Bottom cyclic direction",
+        "device": "GPU",
+        "operations": 14,
+        "error": 2.5476231888929306e-16
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 00",
+        "device": "CPU",
+        "operations": 11,
+        "error": 1.1102230246251565e-16
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 00",
+        "device": "Disk",
+        "operations": 11,
+        "error": 2.042792590596499e-16
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 00",
+        "device": "GPU",
+        "operations": 11,
+        "error": 2.042792590596499e-16
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 01",
+        "device": "CPU",
+        "operations": 11,
+        "error": 0.0
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 01",
+        "device": "Disk",
+        "operations": 11,
+        "error": 2.0014830212433607e-16
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 01",
+        "device": "GPU",
+        "operations": 11,
+        "error": 2.0014830212433607e-16
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 10",
+        "device": "CPU",
+        "operations": 11,
+        "error": 0.0
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 10",
+        "device": "Disk",
+        "operations": 11,
+        "error": 6.961688801539572e-17
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 10",
+        "device": "GPU",
+        "operations": 11,
+        "error": 6.961688801539572e-17
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 11",
+        "device": "CPU",
+        "operations": 11,
+        "error": 0.0
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 11",
+        "device": "Disk",
+        "operations": 11,
+        "error": 2.2512253962382407e-16
+      },
+      {
+        "name": "Teleportation — Corrected / connected forced 11",
+        "device": "GPU",
+        "operations": 11,
+        "error": 2.2887833992611187e-16
+      }
+    ],
+    "maximum_state_entry_error": 1.5671457702085673e-15,
+    "checkpoint_pending_message": true,
+    "checkpoint_routing": true,
+    "forced_teleportation_branches": 4,
+    "gpu": {
+      "available": true,
+      "devices": [
+        {
+          "id": 0,
+          "name": "NVIDIA GeForce RTX 4090",
+          "free_bytes": 24146608128,
+          "total_bytes": 25756696576,
+          "compute_capability": "8.9"
+        }
+      ],
+      "cupy_version": "14.2.0"
+    }
+  },
+  "streaming_training_jobs": {
+    "checks": 33,
+    "details": [
+      {
+        "error": 7.73686670285656e-16,
+        "name": "Incremental QR agrees with accepted standardized batch fit",
+        "passed": true
+      },
+      {
+        "name": "600 rows execute without resetting a continuous state",
+        "passed": true,
+        "recording": {
+          "buffer_peak_bytes": 65498,
+          "chunks": 67,
+          "committed_tail_sha256": "0549724d419f7ae7adeef3c224636fd86f9e51c28ca0427ace91a1be136abea4",
+          "events": 4802,
+          "recorded_disk_bytes": 4248693
+        },
+        "resources": {
+          "bytes_read": 0,
+          "bytes_written": 0,
+          "device": "CPU",
+          "device_state_bytes": 0,
+          "diagnostic_observation_seconds": 0.12360429995169397,
+          "execution_seconds": 0.2692217998119304,
+          "explicit_host_buffer_bound_bytes": 8388608,
+          "gate_seconds": 0.16446540037577506,
+          "host_device_transfer_bytes": 0,
+          "host_state_and_tensor_working_bound_bytes": 256,
+          "maximum_causal_items": 0,
+          "observation_seconds": 0.018393000296782702,
+          "peak_rss_bytes": 47656960,
+          "rss_bytes": 46592000,
+          "state_bytes": 64
+        }
+      },
+      {
+        "name": "Only one explicit continuous boundary",
+        "passed": true
+      },
+      {
+        "name": "Chunk size remains bounded",
+        "passed": true
+      },
+      {
+        "name": "Causal maps do not grow with row count",
+        "passed": true
+      },
+      {
+        "events": 4801,
+        "name": "Long training profile replays retained evidence",
+        "passed": true
+      },
+      {
+        "name": "Streaming features agree with actual accepted batch executor",
+        "passed": true
+      },
+      {
+        "name": "Detailed streaming includes density and correlation snapshots",
+        "passed": true
+      },
+      {
+        "name": "Streaming retained observations replay",
+        "passed": true
+      },
+      {
+        "name": "Cancellation checkpoints at a completed boundary",
+        "passed": true
+      },
+      {
+        "name": "Resume preserves continuous position",
+        "passed": true
+      },
+      {
+        "name": "Resume lineage replays against uninterrupted execution",
+        "passed": true
+      },
+      {
+        "name": "Completed chunks recover a new derived index",
+        "passed": true
+      },
+      {
+        "name": "Damaged chunk rejected",
+        "passed": true
+      },
+      {
+        "name": "Overflowing JSON rejected",
+        "passed": true
+      },
+      {
+        "name": "Altered raw state rejected",
+        "passed": true
+      },
+      {
+        "name": "Impossible working memory rejected before allocation",
+        "passed": true
+      },
+      {
+        "name": "Unavailable GPU explicitly rejects without fallback",
+        "passed": true
+      },
+      {
+        "name": "Warning requires authorization",
+        "passed": true
+      },
+      {
+        "name": "Explicit warning authorization works",
+        "passed": true
+      },
+      {
+        "name": "Disk quota exhaustion retains committed chunks",
+        "passed": true
+      },
+      {
+        "name": "Overlapping evaluation sequence identities rejected",
+        "passed": true
+      },
+      {
+        "name": "Training cancellation retains QR sufficient state",
+        "passed": true
+      },
+      {
+        "metrics": {
+          "held_out": {
+            "classical_one_lag_interactions": {
+              "binary_accuracy_at_half": 1.0,
+              "mae": 8.348132285600582e-07,
+              "mse": 6.982706924535032e-13,
+              "scalar_targets": 179
+            },
+            "current_input_only": {
+              "binary_accuracy_at_half": 0.48044692737430167,
+              "mae": 0.5003767257077901,
+              "mse": 0.2508337233219919,
+              "scalar_targets": 179
+            },
+            "network_readout": {
+              "binary_accuracy_at_half": 0.5195530726256983,
+              "mae": 0.4947065379920972,
+              "mse": 0.24850067611704976,
+              "scalar_targets": 179
+            }
+          },
+          "reset_held_out": {
+            "classical_one_lag_interactions": {
+              "binary_accuracy_at_half": 1.0,
+              "mae": 8.348132285600582e-07,
+              "mse": 6.982706924535032e-13,
+              "scalar_targets": 179
+            },
+            "current_input_only": {
+              "binary_accuracy_at_half": 0.48044692737430167,
+              "mae": 0.5003767257077901,
+              "mse": 0.2508337233219919,
+              "scalar_targets": 179
+            },
+            "network_readout": {
+              "binary_accuracy_at_half": 0.48044692737430167,
+              "mae": 0.5003767250965694,
+              "mse": 0.25083372279218813,
+              "scalar_targets": 179
+            }
+          },
+          "reset_training": {
+            "classical_one_lag_interactions": {
+              "binary_accuracy_at_half": 1.0,
+              "mae": 8.332691269451129e-07,
+              "mse": 6.957646713984059e-13,
+              "scalar_targets": 599
+            },
+            "current_input_only": {
+              "binary_accuracy_at_half": 0.5208681135225376,
+              "mae": 0.49905493201225765,
+              "mse": 0.24952746594426617,
+              "scalar_targets": 599
+            },
+            "network_readout": {
+              "binary_accuracy_at_half": 0.5208681135225376,
+              "mae": 0.4990549319091532,
+              "mse": 0.2495274659442675,
+              "scalar_targets": 599
+            }
+          },
+          "training": {
+            "classical_one_lag_interactions": {
+              "binary_accuracy_at_half": 1.0,
+              "mae": 8.332691269451129e-07,
+              "mse": 6.957646713984059e-13,
+              "scalar_targets": 599
+            },
+            "current_input_only": {
+              "binary_accuracy_at_half": 0.5208681135225376,
+              "mae": 0.49905493201225765,
+              "mse": 0.24952746594426617,
+              "scalar_targets": 599
+            },
+            "network_readout": {
+              "binary_accuracy_at_half": 0.5826377295492488,
+              "mae": 0.49081349782732814,
+              "mse": 0.24540674213905023,
+              "scalar_targets": 599
+            }
+          },
+          "validation": {
+            "classical_one_lag_interactions": {
+              "binary_accuracy_at_half": 1.0,
+              "mae": 8.420724734021692e-07,
+              "mse": 7.1047774894455e-13,
+              "scalar_targets": 179
+            },
+            "current_input_only": {
+              "binary_accuracy_at_half": 0.3854748603351955,
+              "mae": 0.5044900538980154,
+              "mse": 0.25495559720034067,
+              "scalar_targets": 179
+            },
+            "network_readout": {
+              "binary_accuracy_at_half": 0.4748603351955307,
+              "mae": 0.5041615743600361,
+              "mse": 0.2585943000809873,
+              "scalar_targets": 179
+            }
+          }
+        },
+        "name": "Training campaign resumes and evaluates disjoint partitions",
+        "passed": true
+      },
+      {
+        "error": 5.329070518200751e-15,
+        "name": "Resumed model agrees with batch training features",
+        "passed": true
+      },
+      {
+        "name": "Compact deployment has no training history",
+        "passed": true,
+        "receipt": {
+          "bytes": 264671,
+          "file": "deployment.zip",
+          "files": 86,
+          "sha256": "d187d1b536345eb0d473f6227596ad155467c541f3b6b03e459b60769720fa0f"
+        }
+      },
+      {
+        "name": "Detached deployment infers without original training records",
+        "passed": true
+      },
+      {
+        "name": "20 candidates with two independent CPU workers",
+        "passed": true,
+        "ranking": [
+          {
+            "directory": "job-000003",
+            "id": 3,
+            "mse": 0.3514931460160569,
+            "name": "candidate-000003"
+          },
+          {
+            "directory": "job-000004",
+            "id": 4,
+            "mse": 0.35582163560333,
+            "name": "candidate-000004"
+          },
+          {
+            "directory": "job-000002",
+            "id": 2,
+            "mse": 0.3703157992384963,
+            "name": "candidate-000002"
+          },
+          {
+            "directory": "job-000011",
+            "id": 11,
+            "mse": 0.3762059620328605,
+            "name": "candidate-000011"
+          },
+          {
+            "directory": "job-000009",
+            "id": 9,
+            "mse": 0.37814353752960306,
+            "name": "candidate-000009"
+          },
+          {
+            "directory": "job-000010",
+            "id": 10,
+            "mse": 0.40519103132686174,
+            "name": "candidate-000010"
+          },
+          {
+            "directory": "job-000016",
+            "id": 16,
+            "mse": 0.45079638057974586,
+            "name": "candidate-000016"
+          },
+          {
+            "directory": "job-000017",
+            "id": 17,
+            "mse": 0.4596387751806948,
+            "name": "candidate-000017"
+          },
+          {
+            "directory": "job-000012",
+            "id": 12,
+            "mse": 0.4933224349565362,
+            "name": "candidate-000012"
+          },
+          {
+            "directory": "job-000018",
+            "id": 18,
+            "mse": 0.5004257174927846,
+            "name": "candidate-000018"
+          }
+        ]
+      },
+      {
+        "name": "Completed campaign resume skips completed candidates",
+        "passed": true
+      },
+      {
+        "name": "GPU streaming long-lived state and records",
+        "passed": true
+      },
+      {
+        "name": "GPU records independently replay on CPU",
+        "passed": true
+      },
+      {
+        "name": "Two independent GPU processes on the one available device",
+        "passed": true
+      },
+      {
+        "name": "Fivefold longer history uses bounded Python working memory",
+        "os_rss": [
+          525504512,
+          526561280
+        ],
+        "passed": true,
+        "rows": [
+          300,
+          1500
+        ],
+        "traced_peak_bytes": [
+          1206084,
+          1253712
+        ]
+      }
+    ],
+    "gpu": true,
+    "passed": true
+  },
+  "computing_ui": {
+    "checks": {
+      "Computing tab discoverable": true,
+      "Detailed streaming runs": true,
+      "Full opens existing Research workspace": true,
+      "Independent worker comparison from GUI": true,
+      "Memory and storage estimates visible": true,
+      "Original Research still executes": true,
+      "Precise result visible": true,
+      "Program stays the initial workspace": true,
+      "Readout and controls run from GUI": true,
+      "Safe GUI cancellation": true,
+      "Streaming training profile runs from GUI": true,
+      "Tk remains responsive": true,
+      "Unavailable GPU visibly rejected": true
+    },
+    "heartbeats": 207,
+    "maximum_heartbeat_gap_seconds": 0.03200000000651926,
+    "passed": true,
+    "scope": "Real Tk callbacks/worker and state; native pointer/dialog checks are separate."
+  },
+  "portable_cli": {
+    "checks": 17,
+    "passed": true,
+    "runs": [
+      {
+        "exit_code": 0,
+        "name": "generate"
+      },
+      {
+        "exit_code": 0,
+        "name": "estimate"
+      },
+      {
+        "exit_code": 0,
+        "name": "independent-estimate"
+      },
+      {
+        "exit_code": 0,
+        "name": "run"
+      },
+      {
+        "exit_code": 0,
+        "name": "training"
+      },
+      {
+        "exit_code": 0,
+        "name": "independent-workers"
+      },
+      {
+        "exit_code": 0,
+        "name": "inference"
+      },
+      {
+        "exit_code": 0,
+        "name": "export-model"
+      },
+      {
+        "exit_code": 0,
+        "name": "export-deployment"
+      },
+      {
+        "exit_code": 0,
+        "name": "export-live"
+      },
+      {
+        "exit_code": 0,
+        "name": "export-training"
+      },
+      {
+        "exit_code": 0,
+        "name": "export-research"
+      },
+      {
+        "exit_code": 0,
+        "name": "resume-exported-training"
+      },
+      {
+        "exit_code": 0,
+        "name": "full-recorder"
+      },
+      {
+        "exit_code": 0,
+        "name": "small-budget-disk"
+      },
+      {
+        "exit_code": 2,
+        "name": "warning-rejected"
+      },
+      {
+        "exit_code": 0,
+        "name": "warning-authorized"
+      }
+    ]
+  },
+  "boundary_recovery": {
+    "checks": {
+      "600 measurement/message invocations bounded": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "CPU",
+        "device_state_bytes": 0,
+        "diagnostic_observation_seconds": 0.01644770012353547,
+        "execution_seconds": 0.14658460035570897,
+        "explicit_host_buffer_bound_bytes": 8388608,
+        "gate_seconds": 0.05995879997499287,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 256,
+        "maximum_causal_items": 6,
+        "observation_seconds": 0.020365400006994605,
+        "peak_rss_bytes": 50352128,
+        "rss_bytes": 49291264,
+        "state_bytes": 64
+      },
+      "causal replay": {
+        "events": 4801,
+        "passed": true,
+        "profile": "Training",
+        "scope": "Retained selected observations and causal/input/feature records; performance and optional fitted readout fields excluded."
+      },
+      "complete 22-qubit budgeted GHZ": {
+        "bytes_read": 0,
+        "bytes_written": 0,
+        "device": "CPU",
+        "device_state_bytes": 0,
+        "diagnostic_observation_seconds": 0.10589000000618398,
+        "execution_seconds": 6.379305900030886,
+        "explicit_host_buffer_bound_bytes": 524288,
+        "gate_seconds": 6.376428500050679,
+        "host_device_transfer_bytes": 0,
+        "host_state_and_tensor_working_bound_bytes": 268435456,
+        "maximum_causal_items": 0,
+        "observation_seconds": 0.10574270000506658,
+        "peak_rss_bytes": 251908096,
+        "rss_bytes": 117514240,
+        "state_bytes": 67108864
+      },
+      "independent campaign resumes after cancellation": true,
+      "unexpected device failure cannot claim completion": true
+    },
+    "passed": true
+  },
+  "freshness": {
+    "inherited_and_adapters_cli": "fresh01: independently extracted candidate; inherited feature code unchanged in final",
+    "final_jobs_ui_boundaries": "fresh02: independently extracted candidate; all final Python files match this extraction",
+    "benchmark": "benchmark02: original timing source snapshot retained; final adapter identical"
+  },
+  "native_windows_ui": {
+    "passed": true,
+    "scope": "Computer Use observed Computing tab, actual RTX 4090 detection, completed GPU run (48 rows, 480 operations), and native Save Job file dialog. Automated real-Tk worker tests separately passed 13 checks. Owner usability review remains pending.",
+    "screenshots": [
+      "COMPUTING_DEVICES.jpg",
+      "COMPUTING_GPU_RUN.jpg"
+    ]
+  },
+  "limitations": [
+    "One Windows host and one RTX 4090; Linux and multiple physical GPUs untested.",
+    "Two independent GPU processes were tested on the same device; no distributed entangled state backend is exposed.",
+    "Disk execution verified with a 1 MiB state and bounded buffers, not a 40-qubit simulation.",
+    "Small QR/readout fits remain on CPU.",
+    "No new physical or quantum computational advantage claimed."
+  ]
+}

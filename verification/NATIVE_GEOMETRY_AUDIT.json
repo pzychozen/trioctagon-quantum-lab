@@ -1,0 +1,179 @@
+{
+  "passed": true,
+  "accepted_source_files": 27,
+  "source_commit": "83a7c0f5e21e1314a7fcf542dafebd2556433ff7",
+  "core_axis": {
+    "x": "0",
+    "y": "sqrt(3)/6",
+    "direction": [
+      0,
+      0,
+      1
+    ],
+    "anchor": [
+      "0",
+      "sqrt(3)/6",
+      "0"
+    ]
+  },
+  "G_site_image": [
+    3,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    4,
+    14,
+    15,
+    0,
+    7,
+    16,
+    17,
+    1,
+    2,
+    5,
+    6
+  ],
+  "Gdag_site_image": [
+    10,
+    14,
+    15,
+    0,
+    7,
+    16,
+    17,
+    11,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    12,
+    13
+  ],
+  "ports": [
+    {
+      "port": "top.g0",
+      "site_indices": [
+        13,
+        5
+      ],
+      "midpoint_exact": [
+        "1/4 - 3*sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(3)/4",
+        "1/2"
+      ],
+      "G": "top.g1",
+      "Gdag": "top.g2"
+    },
+    {
+      "port": "top.g1",
+      "site_indices": [
+        17,
+        12
+      ],
+      "midpoint_exact": [
+        "-1/4 + 3*sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(3)/4",
+        "1/2"
+      ],
+      "G": "top.g2",
+      "Gdag": "top.g0"
+    },
+    {
+      "port": "top.g2",
+      "site_indices": [
+        6,
+        16
+      ],
+      "midpoint_exact": [
+        "0",
+        "sqrt(6)/4",
+        "1/2"
+      ],
+      "G": "top.g0",
+      "Gdag": "top.g1"
+    },
+    {
+      "port": "bottom.g0",
+      "site_indices": [
+        1,
+        15
+      ],
+      "midpoint_exact": [
+        "0",
+        "sqrt(6)/4",
+        "-1/2"
+      ],
+      "G": "bottom.g1",
+      "Gdag": "bottom.g2"
+    },
+    {
+      "port": "bottom.g1",
+      "site_indices": [
+        8,
+        2
+      ],
+      "midpoint_exact": [
+        "1/4 - 3*sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(3)/4",
+        "-1/2"
+      ],
+      "G": "bottom.g2",
+      "Gdag": "bottom.g0"
+    },
+    {
+      "port": "bottom.g2",
+      "site_indices": [
+        14,
+        9
+      ],
+      "midpoint_exact": [
+        "-1/4 + 3*sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(3)/4",
+        "-1/2"
+      ],
+      "G": "bottom.g0",
+      "Gdag": "bottom.g1"
+    }
+  ],
+  "source_identity": [
+    {
+      "path": "legacy/authorities/native/kernel_physics/geometry.py",
+      "sha256": "18398bd15b12c2dc1711c3ea2769f50215f2bcad5335ced9ee23e4e6baf1ddbf"
+    },
+    {
+      "path": "legacy/runtime/qk2.py",
+      "sha256": "9a80f3fc5a5ecb97c3a247fd0923bff032da9b8dcf372af1880f824f7c6df00e"
+    },
+    {
+      "path": "legacy/runtime/qk1.py",
+      "sha256": "5b472288df34426b8f91c97c4d2d3fef977fcf0c9d2eb72b57b9c9853a4f37b7"
+    },
+    {
+      "path": "legacy/runtime/data/shell_graph.json",
+      "sha256": "a1ff7be15cb736c1a3ea2367ad2e6837aabad5cc08cd82d05c9f6733d6783682"
+    },
+    {
+      "path": "accepted_qk20/qk20/runtime.py",
+      "sha256": "e18d5133d74ecbdd24ccb69942afb4d0d9dfdd3795147296f8a520fa49dde3aa"
+    },
+    {
+      "path": "accepted_qk20/qk20/data/geometry.json",
+      "sha256": "25b66b686a334ac8662f64a8a3ced8d0ef2a2634eddd73a0faa13e5e3d5f1cc2"
+    },
+    {
+      "path": "accepted_qk20/authority/CONNECTION_LEDGER.json",
+      "sha256": "101e3d8bdc58182328e7ce29baad2efae2f5f2a282405f43535a6084e8a0077d"
+    },
+    {
+      "path": "lab/coordinates.json",
+      "sha256": "7a3a899442736f32d909ac2cab4a9e08d7a0c1045ff0be1d30d3e9214af3485b"
+    }
+  ]
+}

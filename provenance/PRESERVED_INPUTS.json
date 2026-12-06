@@ -1,0 +1,142 @@
+{
+  "schema": "qk26.public-accepted-inputs/1",
+  "qk25_archive_sha256": "5ed2ea75b630db9723421d772f203bcdaea9731e4336d626c3a18a3d88e81565",
+  "full_private_authority_count": 659,
+  "files": [
+    {
+      "path": "legacy/app/lab_cli.py",
+      "sha256": "ce20ec3bf167d0a32323cb541542311b5b35c41929f028df7992026b9b510bd3",
+      "bytes": 2221
+    },
+    {
+      "path": "legacy/app/lab_core.py",
+      "sha256": "b391db31a9c069b666775f076436239c21de5d8db0ed87e1147122135ed5a4c4",
+      "bytes": 11877
+    },
+    {
+      "path": "legacy/app/lab_ui.py",
+      "sha256": "f12f6166cb2494d7cedda8c53a4d946aaeb905a31e9416468848a5cc6812b497",
+      "bytes": 20478
+    },
+    {
+      "path": "legacy/authorities/native/kernel_physics/geometry.py",
+      "sha256": "18398bd15b12c2dc1711c3ea2769f50215f2bcad5335ced9ee23e4e6baf1ddbf",
+      "bytes": 6762
+    },
+    {
+      "path": "legacy/authorities/native/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "legacy/authorities/native/LICENSE_SCOPE.md",
+      "sha256": "5da42df1c921eef7a244e15b4b06060d8be70ff13832b3714f48196d084c4449",
+      "bytes": 1948
+    },
+    {
+      "path": "legacy/integration/authority.py",
+      "sha256": "888ab827bb8a32e080cbdf3a13ca5c3a4c77374450480010d36f0409db06de58",
+      "bytes": 4128
+    },
+    {
+      "path": "legacy/integration/qk2_sources.py",
+      "sha256": "0f3c078743120d7c83c9ed631bb51c63a284cb43f69c5a2b5c9cb44436af7776",
+      "bytes": 539
+    },
+    {
+      "path": "legacy/integration/qk3_sources.py",
+      "sha256": "00a34f2c9fa664db10d1f8c1cec1c5296f917149c3baf1ba1be62d658d956286",
+      "bytes": 253
+    },
+    {
+      "path": "legacy/integration/qk4_sources.py",
+      "sha256": "60cfc1b51318c1dad5e727cd360d4f8dab5292b02f76638664cec98aaa132acb",
+      "bytes": 351
+    },
+    {
+      "path": "legacy/quantum_lab.py",
+      "sha256": "9ae10d506ca8704863cf527bde7eb43f41fac7bbadf2f917c9d19664135ecd49",
+      "bytes": 435
+    },
+    {
+      "path": "legacy/research/QK3/evidence/run_03/ENTANGLEMENT.json",
+      "sha256": "42c60f50b870687b634431a14e0f1f7bab333e44dbec6d9dee6bbc5b73d771b0",
+      "bytes": 190081
+    },
+    {
+      "path": "legacy/runtime/data/shell_graph.json",
+      "sha256": "a1ff7be15cb736c1a3ea2367ad2e6837aabad5cc08cd82d05c9f6733d6783682",
+      "bytes": 3679
+    },
+    {
+      "path": "legacy/runtime/qk0.py",
+      "sha256": "ef9cceff3075d1570b1dba52e179da153f2721600c62f2fd7c94ea1122acc697",
+      "bytes": 5402
+    },
+    {
+      "path": "legacy/runtime/qk1.py",
+      "sha256": "5b472288df34426b8f91c97c4d2d3fef977fcf0c9d2eb72b57b9c9853a4f37b7",
+      "bytes": 5123
+    },
+    {
+      "path": "legacy/runtime/qk2.py",
+      "sha256": "9a80f3fc5a5ecb97c3a247fd0923bff032da9b8dcf372af1880f824f7c6df00e",
+      "bytes": 7580
+    },
+    {
+      "path": "legacy/runtime/qk3.py",
+      "sha256": "1c393dbb0942d3d96acf766fb82eedd0bbe48afb985a5c6958db65b7dc04a163",
+      "bytes": 12609
+    },
+    {
+      "path": "legacy/tests/test_integration.py",
+      "sha256": "ceb3ec393bcf9ad8d1967f3094d4e1e626d5eb0f3fd1c761fbe5d76402235eea",
+      "bytes": 1404
+    },
+    {
+      "path": "legacy/tests/test_lab.py",
+      "sha256": "6c77272ee9b1d96758f7ea1cb38d0da039d0a3c841948cfb218c52f33934d48b",
+      "bytes": 5725
+    },
+    {
+      "path": "legacy/tools/check_offline_runtime.py",
+      "sha256": "f55aef3d1f2bf5c10173d4a9fd372b3716c3768842ae8703e6f8f8518a27bfb2",
+      "bytes": 2346
+    },
+    {
+      "path": "legacy/tools/validate_lab.py",
+      "sha256": "22a0cdada97a9b1b9b68169d0d321c1c067c4976851715869eba8c9ed9b4a2d2",
+      "bytes": 8385
+    },
+    {
+      "path": "accepted_qk20/authority/CONNECTION_LEDGER.json",
+      "sha256": "101e3d8bdc58182328e7ce29baad2efae2f5f2a282405f43535a6084e8a0077d",
+      "bytes": 13224
+    },
+    {
+      "path": "accepted_qk20/qk20/__init__.py",
+      "sha256": "ec6d5a0c8845d80a55d74f048ab8ed43aa0436e905079cf15f96a08a5d377e3d",
+      "bytes": 264
+    },
+    {
+      "path": "accepted_qk20/qk20/__main__.py",
+      "sha256": "e36faa124eb9f5cae5381126ea991e2c18fe2e8ac442f79e536688c4dad999f4",
+      "bytes": 1527
+    },
+    {
+      "path": "accepted_qk20/qk20/circuits.py",
+      "sha256": "e6fed9664d05cc8a9c27970b0b1f80aa07f05ad8adf9377e9e18ce765eab6871",
+      "bytes": 866
+    },
+    {
+      "path": "accepted_qk20/qk20/data/geometry.json",
+      "sha256": "25b66b686a334ac8662f64a8a3ced8d0ef2a2634eddd73a0faa13e5e3d5f1cc2",
+      "bytes": 4290
+    },
+    {
+      "path": "accepted_qk20/qk20/runtime.py",
+      "sha256": "e18d5133d74ecbdd24ccb69942afb4d0d9dfdd3795147296f8a520fa49dde3aa",
+      "bytes": 12108
+    }
+  ]
+}
