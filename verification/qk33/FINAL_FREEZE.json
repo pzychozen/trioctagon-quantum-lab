@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "application_python_files_matched_fresh_run": 167,
+  "final_additions_after_full_suite": "Documentation, strengthened coherent-input regression and explicit quantized-device test only; no application code changes.",
+  "additional_checks": [
+    {
+      "name": "coherent_quantization",
+      "exit_code": 0
+    },
+    {
+      "name": "legacy_checkpoints",
+      "exit_code": 0
+    },
+    {
+      "name": "quantized_devices",
+      "exit_code": 0
+    }
+  ]
+}

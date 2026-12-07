@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "checks": [
+    "Six-gap chirality",
+    "Observer messages",
+    "Relative-phase messages",
+    "teleportation 00",
+    "teleportation 01",
+    "teleportation 10",
+    "teleportation 11",
+    "persistent measurement feedback and continuation"
+  ],
+  "network": "denied",
+  "imports": {
+    "torment_service": {
+      "relative_path": "native_lab/vendor/torment_service/__init__.py",
+      "sha256": "95e58397bea0cd385b66b285c6fd134af6221a7297b556add88a4b37135ccb5f"
+    },
+    "torment_service.kernel": {
+      "relative_path": "native_lab/vendor/torment_service/kernel/__init__.py",
+      "sha256": "6c010626822f69510ca8a0d1fdee16d4e6cd5dcbaa570623eecee80af3a6e685"
+    },
+    "torment_service.kernel.constants_selector": {
+      "relative_path": "native_lab/vendor/torment_service/kernel/constants_selector.py",
+      "sha256": "6261c971b15ab22fe0e1af4fa354167987e4ceb1cfddc665d2ab700a61fbab22"
+    },
+    "torment_service.kernel.phase_triad_sync": {
+      "relative_path": "native_lab/vendor/torment_service/kernel/phase_triad_sync.py",
+      "sha256": "15e94505696f409fe82da24cd7e830a7b8ecfc25cc4cbdc264f4c1c05702aea6"
+    },
+    "torment_service.kernel.identity_rules": {
+      "relative_path": "native_lab/vendor/torment_service/kernel/identity_rules.py",
+      "sha256": "889eb7e759aabbc509a852094cdf778e164e02c9a82a0a55a47b269f60bea751"
+    },
+    "torment_service.kernel.model_core": {
+      "relative_path": "native_lab/vendor/torment_service/kernel/model_core.py",
+      "sha256": "250e33ba1070f411fb7050a7343be63a66352d0f2e7af1577de36d8caa91146f"
+    },
+    "torment_service.kernel.staged_readouts": {
+      "relative_path": "native_lab/vendor/torment_service/kernel/staged_readouts.py",
+      "sha256": "00b3ead3288b632e8f31705b981dcf2165730b941bf2ab8efe9ff948b586aad2"
+    },
+    "kernel_physics": {
+      "relative_path": "native_lab/vendor/kernel_physics/__init__.py",
+      "sha256": "9639b7917bcaaa8671623363e4da292b2194bf5eb31ebe285e1f45ecc17a88ef"
+    },
+    "kernel_physics.dynamics": {
+      "relative_path": "native_lab/vendor/kernel_physics/dynamics.py",
+      "sha256": "ed1af486a2de5176057d49a795bf32f83705f91507a7f108402623a095d535c4"
+    },
+    "kernel_physics._response_numeric": {
+      "relative_path": "native_lab/vendor/kernel_physics/_response_numeric.py",
+      "sha256": "cc33f797e76f7dbeff6fbd58ab52003fde2acbadf35ae299d827b4b55ba29655"
+    },
+    "kernel_physics.readouts": {
+      "relative_path": "native_lab/vendor/kernel_physics/readouts.py",
+      "sha256": "3889051f08c09197224a30263195f8f0d474e5f7b93671fb56e6c240c58e91c9"
+    },
+    "kernel_physics.z_manifold": {
+      "relative_path": "native_lab/vendor/kernel_physics/z_manifold.py",
+      "sha256": "97ebdbb37103e736d2ae86c272541c458a5b585e1889e6d14ff056b316494f4f"
+    },
+    "kernel_physics._contract_types": {
+      "relative_path": "native_lab/vendor/kernel_physics/_contract_types.py",
+      "sha256": "4e7dbdfaad9bc231d932d88bae5a8a9e565b4b80754a678f9a25f9faa1190903"
+    },
+    "kernel_physics._presets": {
+      "relative_path": "native_lab/vendor/kernel_physics/_presets.py",
+      "sha256": "cd8ff8c412391aa51a19d842dee4445537aac19d573412bac33b54f7da0d2e84"
+    },
+    "kernel_physics.z_diagnostics": {
+      "relative_path": "native_lab/vendor/kernel_physics/z_diagnostics.py",
+      "sha256": "db6c5d87fcecd492ac76fbc3cbcd6b71520d2ab4c9bbe4b1686c138aa0549d09"
+    },
+    "kernel_physics._records": {
+      "relative_path": "native_lab/vendor/kernel_physics/_records.py",
+      "sha256": "31ddf7ee819d2f58a6399c1405b2a236a371b3f2daa561b9aed8162ecebb702b"
+    },
+    "kernel_physics.geometry": {
+      "relative_path": "native_lab/vendor/kernel_physics/geometry.py",
+      "sha256": "18398bd15b12c2dc1711c3ea2769f50215f2bcad5335ced9ee23e4e6baf1ddbf"
+    },
+    "kernel_physics.reference_scaffold": {
+      "relative_path": "native_lab/vendor/kernel_physics/reference_scaffold.py",
+      "sha256": "39723db1d5e808fa8aeb3585eb47ac4b1cbc01310e07e9171b6d6e04111c4aaf"
+    },
+    "kernel_physics._geometry_records": {
+      "relative_path": "native_lab/vendor/kernel_physics/_geometry_records.py",
+      "sha256": "7313d6bcea2e03615a0ac5ceec177d7abd9bc695e1a2ac6d9b8aa629838c1f60"
+    },
+    "kernel_physics._runner": {
+      "relative_path": "native_lab/vendor/kernel_physics/_runner.py",
+      "sha256": "3a9f3ce718b1600f445bf963b968b9dbb3c41b03e6f2acf15239e2ae1512bcf6"
+    },
+    "kernel_physics.axial_observables": {
+      "relative_path": "native_lab/vendor/kernel_physics/axial_observables.py",
+      "sha256": "bdd7d8827b95dd5e489146a0f5624cbcafd9b74538c317e80b73011c57025ca2"
+    },
+    "kernel_physics.api": {
+      "relative_path": "native_lab/vendor/kernel_physics/api.py",
+      "sha256": "a54db45197ad01f02efbc02527dfa8581962e5f0571ec85795297c8b4b6f7417"
+    },
+    "kernel_physics.boundary_response": {
+      "relative_path": "native_lab/vendor/kernel_physics/boundary_response.py",
+      "sha256": "febcd7d4dd8c51104dd0b75c7d2fbf14779895099897525aaf892e1833f8116c"
+    },
+    "kernel_physics.srg": {
+      "relative_path": "native_lab/vendor/kernel_physics/srg.py",
+      "sha256": "90a563d8ef0a18ef769c76d4884e94badbaa38771d4dd192610a4cc74d709d34"
+    },
+    "kernel_physics.operating_region": {
+      "relative_path": "native_lab/vendor/kernel_physics/operating_region.py",
+      "sha256": "4428dc5d1b9a8328da818550c51e1aef489d42ddd8338c19c3185fed9300f160"
+    },
+    "kernel_physics.face_state": {
+      "relative_path": "native_lab/vendor/kernel_physics/face_state.py",
+      "sha256": "be9d1e25a6f368e644ecfa9b1af70ba9382599e8b4d43d529d1783004d86ded7"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 name: Beta portability
 on:
   push:
-    branches: ["release/v0.2-beta.1", "release/v0.2-beta.2"]
+    branches: ["release/v0.2-beta.1", "release/v0.2-beta.2", "release/v0.2-beta.3"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,6 +29,9 @@ jobs:
         run: |
           python -c "import io,subprocess,sys,tempfile,zipfile; t=tempfile.TemporaryDirectory(); zipfile.ZipFile(io.BytesIO(subprocess.check_output(['git','archive','--format=zip','HEAD']))).extractall(t.name); subprocess.run([sys.executable,'verify_manifest.py'],cwd=t.name,check=True); t.cleanup()"
       - run: python tests/run_checks.py
+      - name: QK33 Windows Tk workflows
+        if: runner.os == 'Windows'
+        run: python tests/qk33_ui.py
       - run: python tests/qk32_legacy_checkpoint.py
       - run: python tests/beta_cpu.py
       - run: python tests/beta_portability.py

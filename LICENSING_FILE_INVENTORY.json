@@ -1,6 +1,6 @@
 {
   "schema": "trioctagon-file-license-inventory/3",
-  "version": "v0.2-beta.2",
+  "version": "v0.2-beta.3",
   "scope_document": "LICENSE_SCOPE.md",
   "status": "Owner-authorized public beta",
   "files": [
@@ -15,8 +15,8 @@
       "path": ".github/workflows/beta.yml",
       "license": "Apache-2.0",
       "category": "Owner-authorized software, tests, examples, documentation or release metadata",
-      "bytes": 1538,
-      "sha256": "3115db885bd86ea9571d5041be9a0a7ca93fd66a7c29903bcd5ea48401e9fd09"
+      "bytes": 1673,
+      "sha256": "dff50ad8657045f5ebc626573fcb5d5c7857bf7aedcc5935c986120996c35746"
     },
     {
       "path": ".gitignore",
@@ -92,8 +92,8 @@
       "path": "LICENSE_SCOPE.md",
       "license": "Apache-2.0",
       "category": "Owner-controlled software, examples, documentation or release metadata",
-      "bytes": 5210,
-      "sha256": "a274a53ad3332de519d08851db04ad3fc3b7b6dd9378a5335d583895156ef7f2"
+      "bytes": 6356,
+      "sha256": "67d35173b304ffbe7680cab8a7c2721bc398f0b80120f155bf49a45db7adacc6"
     },
     {
       "path": "LICENSING_AND_ATTRIBUTION.md",
@@ -220,11 +220,18 @@
       "sha256": "730dc628478e0e0a1379de8033139995f20c04c9492231defd5d8a7c915bf46c"
     },
     {
+      "path": "QK33_RELEASE_STATUS.md",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 2911,
+      "sha256": "e4d89a9cecb81d04d4584d1b9ac04f7e5b924622feac95e60364eb5741270f16"
+    },
+    {
       "path": "README.md",
       "license": "Apache-2.0",
       "category": "Owner-controlled software, examples, documentation or release metadata",
-      "bytes": 8726,
-      "sha256": "537fbbf285071b8c5c38eea2302fb9764ac7410ce9817858fa0cde55b1851b42"
+      "bytes": 9751,
+      "sha256": "6155cdc259650f5a1b526875f18fd3ecfcf566da3d05988d682275899e430093"
     },
     {
       "path": "RELEASE_NOTES.md",
@@ -542,6 +549,13 @@
       "sha256": "6f6fbfc8a3798069d3dce507e7684848cb8c507936074d89b93fd8dd068a259a"
     },
     {
+      "path": "docs/CURRENT_CAPABILITIES.txt",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 5189,
+      "sha256": "88aaa89aa94f56dcbf0994d6370c1b99da4735af74581609054a11969bbcb377"
+    },
+    {
       "path": "docs/QK32_CAPABILITIES.md",
       "license": "Apache-2.0",
       "category": "QK32 candidate software, tests, examples, documentation or metadata",
@@ -561,6 +575,20 @@
       "category": "QK32 candidate software, tests, examples, documentation or metadata",
       "bytes": 5367,
       "sha256": "c8248818c24a7f8753d16d31678d1dfd31d40533a420d3ba90ec653e61f3117d"
+    },
+    {
+      "path": "docs/QK33_REVIEW.txt",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 6749,
+      "sha256": "416d26bff8ae16b4682d56c085f9241fef98b22de762ce1583537ae111a0acce"
+    },
+    {
+      "path": "docs/QK33_VISUAL_GUIDE.html",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 6944,
+      "sha256": "f2187a7d2606ec7710b78d5894a074d0c8b61329d5dc9d441035e5e0ca486e91"
     },
     {
       "path": "docs/beta/PORTABILITY.md",
@@ -652,6 +680,34 @@
       "category": "QK32 candidate software, tests, examples, documentation or metadata",
       "bytes": 77300,
       "sha256": "a016079d0340a7119e669f659cca7dd8392739991f1fc70c99d2ae7e95f458e2"
+    },
+    {
+      "path": "docs/qk33/images/bell.png",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 202791,
+      "sha256": "e58995a3dc2db3f476c907b586168963cecffd952794b2cffe8f9907b9ca4c6e"
+    },
+    {
+      "path": "docs/qk33/images/observe.png",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 172548,
+      "sha256": "f7176e5ae810d75c9e54bd3a8d20f79481f311bac71c28abb7256c6e513083c7"
+    },
+    {
+      "path": "docs/qk33/images/recovery.png",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 231973,
+      "sha256": "b44f2a74e1a9aaa4490cd831b88515e36f68bdba0f7d1b7780f43cca27521860"
+    },
+    {
+      "path": "docs/qk33/images/replay.png",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 230238,
+      "sha256": "b62a32a03bf0a5bacc1ba98e51ecb2d5879a0c792af26fcb7a0882a3b73c3ed2"
     },
     {
       "path": "examples/bell.json",
@@ -1522,6 +1578,13 @@
       "sha256": "7836a43f71a468a6199f78bcb29822f43312e0a7bd166f1d820c5e02ba5c9005"
     },
     {
+      "path": "lab/recovery.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 12919,
+      "sha256": "5458a4d5fdb577cb8b9cffbf9405cf8a64a1187943956718086837879bfe0583"
+    },
+    {
       "path": "lab/replay.py",
       "license": "Apache-2.0",
       "category": "Owner-controlled software, examples, documentation or release metadata",
@@ -1560,8 +1623,8 @@
       "path": "lab/research_quantization.py",
       "license": "Apache-2.0",
       "category": "Owner-controlled software, examples, documentation or release metadata",
-      "bytes": 4070,
-      "sha256": "18cce7fd0025fc80b3b38e5745014909b1ef2b9057ea2eefad92d63742d09b2b"
+      "bytes": 4423,
+      "sha256": "a3be6e62544bd05847a6af8de59d8d6d608bbbef76aae7ed2f128f103e0da506"
     },
     {
       "path": "lab/research_sequences.py",
@@ -1646,6 +1709,13 @@
       "category": "Owner-controlled software, examples, documentation or release metadata",
       "bytes": 23755,
       "sha256": "21587c4a3dd43bdb2b5744ead65ec6110472c3ae0ba39a62c9439a681b875071"
+    },
+    {
+      "path": "lab/ui_recovery.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 16355,
+      "sha256": "1b2ed24185d487ddfdd7ad7c30c29d9b3012b1776de31656af56a1aea1c61352"
     },
     {
       "path": "lab/ui_research.py",
@@ -2334,6 +2404,41 @@
       "sha256": "b3701fd3f07ac209c4c8b9c8e6004ed4b34196ca4ea009650f69a6831eb07f3c"
     },
     {
+      "path": "provenance/beta2/MANIFEST.sha256",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 47174,
+      "sha256": "ef49689da310b22d854656f6fc031b3b9b2691a951fb87e4e3f9202a054a6cd7"
+    },
+    {
+      "path": "provenance/qk33/CANDIDATE_APP_MANIFEST.sha256",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 50363,
+      "sha256": "19fd4b9ea6fc8afe88245b9b5b226c58b855148af6a353f47e9ad28b156f7888"
+    },
+    {
+      "path": "provenance/qk33/PUBLICATION_AUTHORIZATION.json",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 559,
+      "sha256": "455379fd2013ec59ab5b3f32bedfd0ad7ca3cbb3a540aebf199c246af740a28e"
+    },
+    {
+      "path": "provenance/recovery/DERIVATION.txt",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 10825,
+      "sha256": "b438eb2983b44fbb12ccdbb65e9440e0a5b1ef9140d69b5e5ae10949d95eb3cc"
+    },
+    {
+      "path": "provenance/recovery/README.txt",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 1456,
+      "sha256": "6d870233eba6804779f9ed0b3f1580feaeb24d198557357bf9c50fe8ad683fec"
+    },
+    {
       "path": "quantum_gates.py",
       "license": "Apache-2.0",
       "category": "QK32 candidate software, tests, examples, documentation or metadata",
@@ -2344,8 +2449,8 @@
       "path": "quantum_lab.py",
       "license": "Apache-2.0",
       "category": "Owner-controlled software, examples, documentation or release metadata",
-      "bytes": 750,
-      "sha256": "a00cac0841ff1e38c895be1b18c65963e7231e5847475c2ff24edd00e074c189"
+      "bytes": 749,
+      "sha256": "2086338e058aedeedf05712bdf73578489b1ce8129a34990792739a67e5862b9"
     },
     {
       "path": "quantum_network.py",
@@ -2656,6 +2761,69 @@
       "sha256": "7a3a5284897d0ec476ca2b6964ba806da759f0435c67487ea4e1fc25916c90f3"
     },
     {
+      "path": "tests/fixtures/native_arithmetic/CANONICAL_GOLDEN.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 449,
+      "sha256": "bf4cf6f18a57e27f8c8a2614fc77b9781bb6728814567470042421b0fb229f73"
+    },
+    {
+      "path": "tests/fixtures/native_arithmetic/CASES.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 32264,
+      "sha256": "1ababe982e5630f998b1086fe65cf99b4c13730dc0ea84ab77acd6f7875bf2a1"
+    },
+    {
+      "path": "tests/fixtures/native_arithmetic/PROVENANCE.json",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 1085,
+      "sha256": "f016c31971c1e758432f320c8ba3de79cf3598a650de1684cc19902deabdf456"
+    },
+    {
+      "path": "tests/fixtures/native_arithmetic/README.txt",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 1551,
+      "sha256": "d088ee86b1db32f063c48f38f3ca23a88218ed5cb3fc1a141b834d01833f79d0"
+    },
+    {
+      "path": "tests/fixtures/native_arithmetic/REGRESSIONS.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 1285,
+      "sha256": "ed164ccdcea8799c6623f17007a4931d3ee40de71de35013d096cd084f826be1"
+    },
+    {
+      "path": "tests/fixtures/native_arithmetic/authority/accepted_precision/FIXTURES.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 16038,
+      "sha256": "b4cb8b3c9c12e1073fe373e2a5e532ab7cf7be2a5ac71883dddd36d39c33ad2e"
+    },
+    {
+      "path": "tests/fixtures/native_arithmetic/authority/accepted_precision/precision.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 9220,
+      "sha256": "440de6be9bb16ad92ea41ab153700596fb2fa09eecb7aa41d7c213df46814a91"
+    },
+    {
+      "path": "tests/fixtures/native_arithmetic/authority/accepted_precision/source/native_dynamics.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 3981,
+      "sha256": "ed1af486a2de5176057d49a795bf32f83705f91507a7f108402623a095d535c4"
+    },
+    {
+      "path": "tests/fixtures/native_arithmetic/foundation.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 8974,
+      "sha256": "491c2db8b145dbb78da8609932134d54c4996b7e2d4c9a5af38347bf8cd630d9"
+    },
+    {
       "path": "tests/interop_verification.py",
       "license": "Apache-2.0",
       "category": "Owner-controlled software, examples, documentation or release metadata",
@@ -2740,6 +2908,20 @@
       "sha256": "3630c2e8e55b0fe3c17e154a14a5999117b5d5af3b887c33d2cef2758da6fe96"
     },
     {
+      "path": "tests/qk33_adapters.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 2198,
+      "sha256": "934b40f0f3658f5dffb6c873d0cc4900c4d090bb0f5205a652761b7fa8e9cf32"
+    },
+    {
+      "path": "tests/qk33_ui.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 5364,
+      "sha256": "e7f156f95f88ff1e07f41f26567610517aa024fbc328fd9df236fa890d5ccc2c"
+    },
+    {
       "path": "tests/release_endurance.py",
       "license": "Apache-2.0",
       "category": "Owner-controlled software, examples, documentation or release metadata",
@@ -2780,6 +2962,13 @@
       "category": "Owner-controlled software, examples, documentation or release metadata",
       "bytes": 968,
       "sha256": "06a62d11a25006a371ddb3fc33cb7dc32f2f8de85877ea00d0164d270a1c4d53"
+    },
+    {
+      "path": "tests/test_arithmetic_fixtures.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 3758,
+      "sha256": "89c58d1997781081fc9e7e860dcfa3dbc96f91017cf7e243a6e485097dd18dd1"
     },
     {
       "path": "tests/test_connections.py",
@@ -2836,6 +3025,13 @@
       "category": "QK32 candidate software, tests, examples, documentation or metadata",
       "bytes": 2656,
       "sha256": "96c5560c2c7ea9d266de8fcfbffb56d5a7cd511f04069e4871e27c515e2af7c9"
+    },
+    {
+      "path": "tests/test_qk33.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 8362,
+      "sha256": "6cf4d997e2551ed8f80ff5f80210d9b8e70dacb08eb82fb81a6efa310d070f57"
     },
     {
       "path": "tests/test_research.py",
@@ -2934,6 +3130,13 @@
       "category": "QK32 candidate software, tests, examples, documentation or metadata",
       "bytes": 1532,
       "sha256": "24302fd5e2572695ca9f3447cf9376143b11f317a191dcc890884a2641074c02"
+    },
+    {
+      "path": "tools/verify_qk33.py",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 3118,
+      "sha256": "57c7d504f6428b4df2b0a209cb8b2dd06648ce46fff0e069bd7eb3af4a422070"
     },
     {
       "path": "tools/verify_release.py",
@@ -3354,6 +3557,230 @@
       "category": "QK32 candidate engineering support data",
       "bytes": 64,
       "sha256": "f96a31084159bde3ad5852d37398235acb014a8d9fd091d08a757e3e0ed547ce"
+    },
+    {
+      "path": "verification/qk33/FINAL_FREEZE.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 499,
+      "sha256": "54e0893d711dc37c15000b20c07ac5b0b7bf59bf9119abdbd7e62178c9d69058"
+    },
+    {
+      "path": "verification/qk33/MANUAL_WINDOWS.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 968,
+      "sha256": "d4397dfe7b51e1f7e03b92acace93ab792566d48ae461a0dc461b83c71589478"
+    },
+    {
+      "path": "verification/qk33/PRESERVATION.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 98216,
+      "sha256": "5b6cdd4f1edc058631c05cd2f2816d8ed97025ed11e95bc1d8ac6485682231b8"
+    },
+    {
+      "path": "verification/qk33/PUBLICATION_PREPARATION.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 854,
+      "sha256": "20cf973f87ff7df4c7e5505232efd708d77c1951027fd4823212f8dde1fd6c60"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/ENGINE_TESTS.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 141,
+      "sha256": "1902019acd9311a23e096913be06e474b7dcee0deb8908e1ded86f6ace2f8ac5"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/INTEGRITY_REVIEW.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 623,
+      "sha256": "33c63bd094d9f04a263f49acfadeb0ab0af8409d80ed9481bd8e1a3bd0e8f9e9"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/MANIFEST.sha256",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 894,
+      "sha256": "2413b08431fbe65e759c054c5803a0f4efcbd2c7a8a13c060b3b549889f50fca"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/RESULTS.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 3062,
+      "sha256": "6b2302706dcee42738c5df5456443f639035b0ddde6ca7da2d6996f6e2ca4ea6"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/WINDOWS_EXPORT_REPLAY.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 683,
+      "sha256": "cf5f679c17bda91fa19acac865a023ea7931eeb49d31b6252f0466535642bf3e"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/complex.csv",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 7955,
+      "sha256": "5670c6eb199f831fcc5290a493301c0579021534c27efbdc4cf9dd5e65a9cdb5"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/complex.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 149713,
+      "sha256": "2af98e4d4cf56e68c8f0af14457f0a46bf9919348a53aa266da771256c3eb657"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/plus.csv",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 7316,
+      "sha256": "554b41c0507ad0c6505aab0b9a86b95fe3fda0a7f3b44b7f30fb8314c9d4ece7"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/plus.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 143765,
+      "sha256": "af8f404d8442cb9b7e0326e7c231b6e05296216c34287d4cc146e0335c9d4979"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/reference.csv",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 7148,
+      "sha256": "7439d8ff1edd4881dab3a43b96dab39d2b4a0ab5afbfa2d76a225ff3a6320366"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/reference.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 184869,
+      "sha256": "ac44b5a91da843cf100d905f70d750bbfb739d19ba67f53db03c012588ab3a3e"
+    },
+    {
+      "path": "verification/qk33/gpt_linux/run_checks.log",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 15917,
+      "sha256": "3554f620f9be57f71c016c77dad7c3dcf86c60568e2ee6c464ad849a53dd4a33"
+    },
+    {
+      "path": "verification/qk33/windows/ENGINE_TESTS.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 149,
+      "sha256": "3a67cd0e013ee96cdbd35fce85e287f29d404748f11c8e23de1163c04b045993"
+    },
+    {
+      "path": "verification/qk33/windows/NATIVE_CPU.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 5733,
+      "sha256": "c9919739e4276562ced95a833d27af5b1666dd0ecec72a788d6c639e9d5b77ee"
+    },
+    {
+      "path": "verification/qk33/windows/PORTABILITY.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 30899,
+      "sha256": "38e7c259bc6b0009e42e6a5dbfdc4981f3917c1c09a43af8a5a06edfdc8cd1ad"
+    },
+    {
+      "path": "verification/qk33/windows/QK29_COMPATIBILITY.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 140,
+      "sha256": "da678e2a3fc6ae8aaf9d894cde13777307e1b72238487f1654bbb14aa8f22fda"
+    },
+    {
+      "path": "verification/qk33/windows/QK32_ADAPTERS.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 28497,
+      "sha256": "8ae3d6723be4e20909e5927c848766474ea67ae6e38f749769ec0a587fe47910"
+    },
+    {
+      "path": "verification/qk33/windows/QK33_ADAPTERS.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 10966,
+      "sha256": "9012bbb0f6cbc51c6c2be467973ceba81bd4048db1f8494bcf8127120b3f3bf6"
+    },
+    {
+      "path": "verification/qk33/windows/QK33_UI.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 1173,
+      "sha256": "a702b5637aaca0702434cd2d87b5441e89247f7671a282601b07aae02a73133b"
+    },
+    {
+      "path": "verification/qk33/windows/RESULTS.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 3231,
+      "sha256": "b9cd86078ef5db35d76ac337f45e6359a1cd224a4fb0919a5143fbb8b86d0345"
+    },
+    {
+      "path": "verification/qk33/windows/complex.csv",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 7978,
+      "sha256": "f706bf787d11a78dbbbb7392e86f2026c07ce50b6fff4df039004a5d3ba04712"
+    },
+    {
+      "path": "verification/qk33/windows/complex.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 143937,
+      "sha256": "1a3411ec8c07bdfd73fc0166fb27bcd32b33db8edbe9c644ea0b658c2b3b6612"
+    },
+    {
+      "path": "verification/qk33/windows/plus.csv",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 7137,
+      "sha256": "b3d9ef8184c494f99f300590bc73d28986745c5555a4a2b5440709f03e742b98"
+    },
+    {
+      "path": "verification/qk33/windows/plus.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 137299,
+      "sha256": "0aee32d31d73d992662613e96ee132921b621431e861f9fa75289dbf1366a918"
+    },
+    {
+      "path": "verification/qk33/windows/qk33_ui.log",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 29,
+      "sha256": "538195b556c0061a46167399699bb2e6840407616b109203bcc8756d8275885c"
+    },
+    {
+      "path": "verification/qk33/windows/reference.csv",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 6905,
+      "sha256": "0fd077aea236f59b27ab560f5d47cf069d2f887764ca0f9d566eb1d7bbabeb25"
+    },
+    {
+      "path": "verification/qk33/windows/reference.json",
+      "license": "CC-BY-4.0",
+      "category": "QK33 approved numerical support data or scoped mathematical derivation",
+      "bytes": 181762,
+      "sha256": "67dee97325760f183fe11ec79c33bda97f40ac9671e3aef3267e84000016cb01"
+    },
+    {
+      "path": "verification/qk33/windows/run_checks.log",
+      "license": "Apache-2.0",
+      "category": "QK33 owner-authorized software, documentation or release metadata",
+      "bytes": 16049,
+      "sha256": "0529e8ad96082fd94c899c3bdf36c158ff0e7d539ddb79002e5ffc0b6a248f74"
     },
     {
       "path": "verify_manifest.py",

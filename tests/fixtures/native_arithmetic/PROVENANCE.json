@@ -1,0 +1,30 @@
+{
+  "source": "NATIVE_ARITHMETIC_FOUNDATION_20261207_01",
+  "scope": "Unmodified research files for isolated regression qualification only; never imported by the application.",
+  "files": [
+    {
+      "path": "foundation.py",
+      "sha256": "491c2db8b145dbb78da8609932134d54c4996b7e2d4c9a5af38347bf8cd630d9"
+    },
+    {
+      "path": "CASES.json",
+      "sha256": "1ababe982e5630f998b1086fe65cf99b4c13730dc0ea84ab77acd6f7875bf2a1"
+    },
+    {
+      "path": "REGRESSIONS.json",
+      "sha256": "ed164ccdcea8799c6623f17007a4931d3ee40de71de35013d096cd084f826be1"
+    },
+    {
+      "path": "authority/accepted_precision/precision.py",
+      "sha256": "440de6be9bb16ad92ea41ab153700596fb2fa09eecb7aa41d7c213df46814a91"
+    },
+    {
+      "path": "authority/accepted_precision/FIXTURES.json",
+      "sha256": "b4cb8b3c9c12e1073fe373e2a5e532ab7cf7be2a5ac71883dddd36d39c33ad2e"
+    },
+    {
+      "path": "authority/accepted_precision/source/native_dynamics.py",
+      "sha256": "ed1af486a2de5176057d49a795bf32f83705f91507a7f108402623a095d535c4"
+    }
+  ]
+}

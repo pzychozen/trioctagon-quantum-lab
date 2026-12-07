@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-07",
+  "version": "v0.2-beta.3",
+  "repository": "pzychozen/trioctagon-quantum-lab",
+  "approved_archive_sha256": "4fe09d9cd12472afc5972deeb633b550e988056fe6ef44d52fde57b17a463c3b",
+  "owner_authorization": "Publish the accepted QK33 candidate as TriOctagon Quantum Lab v0.2-beta.3. Owner approval for publication has been granted.",
+  "gpt_review_manifest_sha256": "2413b08431fbe65e759c054c5803a0f4efcbd2c7a8a13c060b3b549889f50fca",
+  "scope": "Release version/documentation/evidence only; no functionality or mathematical expansion."
+}

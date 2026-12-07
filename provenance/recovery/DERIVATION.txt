@@ -1,0 +1,199 @@
+READABLE ERROR RECORDS IN THE ACCEPTED TRIOCTAGON ENCODING
+Internal mathematical derivation — 6 December 2026
+
+1. Existing premises and scope
+
+Use the original unresized 18-site coordinates, rotation G and reflection F from
+the copied accepted QK20 runtime. G^3=F^2=I and FGF=G^-1. The accepted Fourier
+isometry E maps C^2_L tensor C^6_A into C^18; E*E=I_12. The remaining six-dimensional
+sector has projector P0=I-EE*. Column order is logical-major, auxiliary-minor.
+On this code the accepted protected Z generator is Z_L tensor I_6.
+
+QK13/QK19/QK20 already show that Hermitian disturbances commuting with G and F
+restrict to I_L tensor B_A. Their arbitrary time-dependent evolution preserves
+the complete logical/reference marginal, including initially correlated auxiliary
+states. This investigation does not re-prove all historical results. It reuses
+the accepted implementation, checks its group/encoding identities and runs twelve
+fresh correlated-state protected-circuit regressions with symmetric noise.
+
+The new interaction below is an explicitly selected mathematical error family.
+It is not derived as inevitable site noise, a native TORMENT update, or an
+available hardware control. The extra auxiliary instruments are also hypotheses.
+
+2. Error that leaves a flag
+
+Let A=|0><1|+|1><0| on the auxiliary space, with A=0 on states 2,3,4,5. Set
+
+  H_flag = E (Z_L tensor A) E*,
+  U(theta) = exp(-i theta H_flag).
+
+H_flag is Hermitian, acts as zero outside the code, commutes with G, and breaks F
+symmetry: ||[H_flag,F]||_2=2. Thus it is outside the passive protection theorem.
+It preserves code mass. For a prepared auxiliary |0>, including any external
+reference entangled with L,
+
+  U(theta)(|psi>_L |0>_A)
+       = cos(theta)|psi>_L |0>_A - i sin(theta) Z|psi>_L |1>_A.
+
+Discarding the auxiliary gives
+
+  Lambda(rho)=cos(theta)^2 rho + sin(theta)^2 Z rho Z.
+
+Measuring A in its 0/1 basis produces Kraus operators K0=cos(theta)I and
+K1=-i sin(theta)Z. Apply I for outcome 0 and Z for outcome 1. Each corrected
+branch is a scalar times identity. All branches together reproduce rho exactly.
+Probabilities cos(theta)^2 and sin(theta)^2 do not disclose the logical input.
+No knowledge of theta is required for this protocol. Zero-probability endpoints
+are retained as zero Kraus operators, with no division by their probabilities.
+This recovers arbitrary reference entanglement, not only basis-state populations.
+
+This is a conditional action using an accessible record, not reversal of an
+arbitrary unknown quantum channel. An ordinary qubit plus a two-level auxiliary
+does exactly the same thing with exp(-i theta Z tensor X). Four of the shell's
+six auxiliary levels and the outside sector are unnecessary for this example.
+
+3. Alternative protocol: calibrate the angle instead of preparing the flag
+
+Write A=sum_s a_s |x_s><x_s|, with a_s=+1,-1,0,0,0,0. Its first two eigenvectors
+are (|0>+|1>)/sqrt(2) and (|0>-|1>)/sqrt(2). Measuring this basis after U(theta)
+gives a conditional logical unitary exp(-i theta a_s Z). Undo it with
+
+  C_s=exp(+i theta a_s Z).
+
+Then (C_s tensor |x_s><x_s|) U(theta)=I_L tensor |x_s><x_s| on the code.
+After summing all outcomes and tracing A, the original L/reference marginal is
+restored for ANY auxiliary state, including initial L/A/reference correlations.
+The complete joint state need not return: measurement dephases auxiliary
+coherences. This protocol requires calibrated theta and a known spectral basis.
+It is distinct from the angle-independent 0/1 flag protocol.
+
+This distinction prevents a false no-go claim: failure of the fixed 0/1 decoder
+for a mixed auxiliary is not impossibility of all recovery. Conversely, the
+calibrated spectral protocol is not a solution for unknown general disturbances.
+
+4. Which measurements permit outcome-wise unitary correction?
+
+For a pure known auxiliary and a selected orthonormal basis |b_s>, define
+
+  K_s=(I_L tensor <b_s|) E* U E (I_L tensor |a>).
+
+A conditional logical unitary can exactly undo a particular nonzero branch for
+every logical input iff K_s* K_s=p_s I. Necessity follows from C_s K_s being a
+scalar multiple of I; sufficiency follows from polar decomposition. The outcome
+probability must not depend on the unknown logical state.
+
+For K_s=V_s sqrt(K_s* K_s), choose C_s=V_s*. The largest entanglement fidelity
+obtainable by this restricted correction class is
+
+  F_e,max = (1/4) sum_s [Tr sqrt(K_s* K_s)]^2.
+
+This follows from maximizing |Tr(C_s K_s)|, whose maximum is the trace norm of
+K_s. It is NOT an optimum over all measurements, larger codes, outside-sector
+recovery, controls or auxiliary preparations. Our local-site tables explicitly
+retain this limitation. SVD corrections are cross-checked against eigenvalue
+formulas and full physical branch propagation.
+
+At theta=pi/4, measuring the flag in the Y eigenbasis gives, up to phases,
+K_+=(I-Z)/2 and K_-=(I+Z)/2. The outcome reveals logical Z and destroys its
+coherence when recorded. Even the best conditional logical unitary has F_e=1/2.
+The X eigenbasis instead gives two unitary phase rotations and is correctable
+with the calibrated protocol. Therefore 'another basis fails' is not a statement
+that all bases except 0/1 fail.
+
+5. A protected logical qubit does not imply a protected error record
+
+Take the symmetric auxiliary rotation S(alpha)=E(I tensor exp(-i alpha A))E*+P0.
+It commutes with both G and F. Acting alone it leaves all logical information
+unchanged, as expected. Apply it after the flag interaction and retain the old
+0/1 readout/correction. The corrected branch operators are
+
+  A0=cos(alpha)cos(theta) I - sin(alpha)sin(theta) Z,
+  A1=-i[cos(alpha)sin(theta) I + sin(alpha)cos(theta) Z].
+
+Their cross terms cancel upon summing outcomes. The overall channel is
+cos(alpha)^2 rho + sin(alpha)^2 Z rho Z, with F_e=cos(alpha)^2, independent
+of theta. This is generally dephasing, not a coherent logical rotation.
+Recovery remains possible with different access: if alpha is known, the rotated
+measurement basis exp(-i alpha A)|s> restores the original flag decoder.
+Unknown symmetric auxiliary evolution therefore invalidates an uncalibrated
+flag decoder, despite remaining harmless for ordinary protected storage.
+
+6. Leakage and arbitrary local disturbances
+
+The physically indexed negative control is U_v(theta)=I+(exp(-i theta)-1)|v><v|.
+It uses each of the original 18 coordinates, not a new geometry. It need not
+preserve the code. With Q=EE*, explicit loss operators are
+
+  L_j=P0 U_v E (I tensor |a_j>),
+
+where the columns a_j factor the initial auxiliary density. The code Kraus
+operators plus these losses obey sum K* K+sum L* L=I. Lost code mass becomes an
+orthogonal erasure flag while the external reference remains present.
+
+With auxiliary |0>, the encoding occupies only its selected three-cycle. Most
+site-phase tests then touch unoccupied coordinates; their perfect fidelity must
+not be advertised as protection. We also use the uniform auxiliary superposition
+over all six components, so every vertex is populated, and repeat all 18 pi-phase
+errors. Mean erasure is 2/27 for every site; the best permitted conditional
+unitary correction still has F_e only 0.85185... or 0.907407..., depending on
+the selected auxiliary readout. There is no generic repair of local noise here.
+
+7. Metrics, independence and repeated use
+
+All channel fidelities here are entanglement fidelities relative to identity:
+F_e=<Phi|(Lambda tensor id)(|Phi><Phi|)|Phi>, Phi=(|00>+|11>)/sqrt(2).
+This tests retention of quantum correlations, not classification accuracy or the
+success probability of a single sampled state. With code mass m (averaged over
+maximally mixed logical input), average pure-state fidelity is (m+2F_e)/3.
+For no leakage this is (1+2F_e)/3. Erasure is never renormalized away.
+
+The independent full-coordinate path uses accepted encode/decode and explicit
+18x18 auxiliary projectors, separate from the code Kraus contraction. An external
+reference is kept. One-to-three-shell circuits include Y rotations, entangling
+contacts and X rotations; every flag branch is retained. Their complete corrected
+channels agree with conventional logical execution. This is finite verification,
+not a claim that numerical tests prove the general formula.
+
+With auxiliary reset after each cycle, the exact corrected channel stays identity
+under any number of repeated interactions from this same family. The uncorrected
+channel has F_e(n)=[1+cos(2 theta)^n]/2. With a systematic extra correction
+exp(-i delta Z/2) on flagged outcomes, p=sin(theta)^2 and
+
+  F_e(n) = [1+Re((1-p+p exp(-i delta))^n)]/2.
+
+Theta=0.37, delta=0.01 gives about 0.629326 after 1000 cycles. It is a coherent
+calibration-error example, not a fault-tolerance threshold. Without reset, keep
+the previous auxiliary bit and correct if it CHANGES. Correcting merely when
+the current bit equals one is already wrong in the two-cycle counterexample.
+The reset route is tested to 1000; the no-reset route is tested for two cycles.
+
+Quantizing theta preserves exact unitarity and this model's recovery identity
+when the exponential is then calculated consistently. Rounding each physical
+matrix entry independently generally violates unitarity. Such matrices are
+recorded as inadmissible quantum operations, not normalized to conceal the defect.
+
+8. Research context and novelty
+
+Primary external context checked on 6 December 2026:
+M. Gregoratti and R. F. Werner, Quantum Lost and Found (2002 preprint / 2003 journal),
+https://arxiv.org/abs/quant-ph/0209025 , DOI 10.1080/09500340308234541.
+It studies recovery using classical information obtained by measuring an
+environment and characterizes perfect correction through isometric mixtures.
+
+The same authors, On quantum error-correction by classical feedback in discrete
+time (2004), https://arxiv.org/abs/quant-ph/0403092 , DOI 10.1063/1.1758320,
+study fixed environmental measurements, correcting feedback and qubit optimal
+channel fidelity. These are established principles, not a novelty claim here.
+
+Internal sources: QK13 passive-memory derivation, QK19 protected generators,
+QK20 protected backend and accepted Research Manual R2 navigation (4,574 source
+locators; 242 claim records, not counts of independent theorems). The manual's
+classical native recurrence and its observation-retention results are separate
+from this quantum-channel calculation. QK14's restricted-readout obstruction is
+not contradicted: the auxiliary instruments used here are extra hypotheses.
+
+The bounded new contribution is an audited experiment in the actual accepted
+18-site representation, a preparation/calibration tradeoff, and concrete failure
+controls useful for deciding what an observation application should expose.
+No geometry-exclusive protection, speedup, native implementation or hardware
+advantage has been shown.

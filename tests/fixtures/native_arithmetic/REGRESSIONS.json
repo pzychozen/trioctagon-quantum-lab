@@ -1,0 +1,47 @@
+{
+  "schema": "native-arithmetic-regressions/1",
+  "summation": {
+    "id": "review_product_collision",
+    "hex_components": [
+      [
+        "0x0.0p+0",
+        "0x0.0p+0"
+      ],
+      [
+        "0x0.0p+0",
+        "0x1.fae147ae147afp-1"
+      ],
+      [
+        "-0x0.0p+0",
+        "-0x1.fae147ae147aep-1"
+      ]
+    ],
+    "literal": "[0j, 0.9900000000000001j, -0.99j]",
+    "expected_behavior": "Separately rounded g*z products collide; exact residual is nonzero."
+  },
+  "decoding": {
+    "id": "review_antipodes",
+    "source_array": "zero_2_polar20_12_output",
+    "format": "polar20_12",
+    "payload_hex": "000000001901008019090080",
+    "windows_decoded_hex": [
+      [
+        "0x0.0p+0",
+        "0x0.0p+0"
+      ],
+      [
+        "0x1.d12a98fac410cp-1",
+        "0x1.abd9faebc3980p-2"
+      ],
+      [
+        "-0x1.d12a98fac410cp-1",
+        "-0x1.abd9faebc397fp-2"
+      ]
+    ],
+    "owner_reported_linux_output_difference": 0.00226672,
+    "owner_reported_coordinate_difference": 1.11e-16,
+    "linux_arrays_received": false,
+    "scope": "User supplied numerical report; actual Linux array file is not in this packet."
+  },
+  "payload_sha256": "9446268ad028aa9a962822c8d73058a787efaf26368807fca4cfe735f939e35a"
+}

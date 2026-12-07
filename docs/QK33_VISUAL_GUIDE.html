@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Quantum Lab — a short guide for Hilmir</title>
+<style>body{margin:0;background:#0b1924;color:#e8f2f5;font:18px/1.6 system-ui}main{max-width:1080px;margin:auto;padding:40px 24px 70px}h1,h2{line-height:1.2}h1{font-size:38px}h2{margin-top:48px;color:#4edcba}a{color:#79bfff}img{width:100%;border:1px solid #365466;border-radius:8px}figure{margin:24px 0}figcaption{font-size:15px;color:#abc0cc}code{background:#213344;padding:2px 6px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px;border-bottom:1px solid #365466}.note{padding:16px 22px;background:#152e3d;border-left:4px solid #4edcba}.tag{color:#f8b76b;font-size:15px}</style>
+<main><p class="tag">v0.2-beta.3 · public beta · 7 December 2026 · offline</p>
+<h1>Your quantum lab, with a clearer way in</h1>
+<p>Start with the circuit. Watch its shared information. Then try the new recovery experiment to see why an error record can matter just as much as the information itself.</p>
+<h2>1. Open the lab and run Bell</h2>
+<p>Use <b>Launch Quantum Lab.cmd</b>. The lab opens with Bell ready. Press <b>Run</b> on the left, or use <b>Step</b> to move one operation at a time. <b>Pause</b> stops between operations; <b>Reset state &amp; history</b> starts again.</p>
+<figure><img src="qk33/images/bell.png" alt="Actual Windows lab after running Bell, with two geometric modules and half-and-half local probabilities"><figcaption>Both modules show half-and-half probabilities. Their relationship carries information that either module alone does not show.</figcaption></figure>
+<p><b>Build &amp; run → Circuit</b> contains the gate library and editable examples: Bell, GHZ, teleportation, Grover and others. The spatial structure remains in <b>Network</b>. Changing its position does not change the quantum state.</p>
+<h2>2. Observe without hunting through tabs</h2>
+<p>Select <b>Observe</b>. <b>Timeline</b> shows what changed after each operation. <b>Pair inspector</b> looks at two modules together. <b>Messages</b> shows measurement records and communication. These panels use the same existing experiment recording.</p>
+<figure><img src="qk33/images/observe.png" alt="Actual grouped Observe workspace with Timeline, Pair inspector and Messages"><figcaption>The lines join recorded boundaries for readability; they do not claim continuous physical motion between gates.</figcaption></figure>
+<p>Use <b>Export Full Experiment</b> on the left to save the circuit’s complete JSON and compact CSV. The export contains the raw numbers; rounded display text does not replace them.</p>
+<h2>3. Try information recovery</h2>
+<p>Select <b>Recovery</b>, keep the defaults, and press <b>Run comparison</b>. This runs a separate small experiment and preserves the circuit you were working on.</p>
+<figure><img src="qk33/images/recovery.png" alt="Four recovery cases in the actual Windows application"><figcaption>At the defaults, correct recovery returns overlap 1.000. The conventional calculation agrees with the geometric calculation.</figcaption></figure>
+<table><tr><th>Case</th><th>What to notice</th></tr>
+<tr><td>Ignored record</td><td>The information and its record are correlated. Ignoring that record leaves a mixed local state.</td></tr>
+<tr><td>Correct record</td><td>Read the flag and apply its matching correction. The original information returns.</td></tr>
+<tr><td>Wrong Y measurement</td><td>At the default angle, this measurement reveals the wrong kind of information and destroys the coherence we wanted to preserve.</td></tr>
+<tr><td>Leakage control</td><td>An additional site disturbance moves some information outside the encoded space. The same correction does not bring it back.</td></tr></table>
+<p>The bar is <b>overlap with the initial state</b>, including any reference. One means the information matches; zero does not mean “no information exists.” <b>Erasure</b> is the probability outside the code. It is counted as failure rather than hidden by renormalizing the surviving state.</p>
+<p>Select a row, then an <b>operation</b> to follow its history. Choose an <b>outcome</b> to inspect a final conditional branch. Return to <b>Weighted ensemble</b> to see the complete result across every outcome. These are different questions; a good-looking selected branch is not the whole experiment.</p>
+<p>Tick <b>Use a Bell reference</b> and run again to check preservation of shared quantum information. The two input-angle fields are unused in that mode. Leakage depends on the input and occupied site; it need not equal the default 44.4%.</p>
+<p><b>Save settings</b> / <b>Load</b> keep the experiment setup. <b>Export JSON + CSV</b> saves all four executed cases, both calculations, every branch, raw density matrices and timings. <b>Verify replay</b> checks an exported JSON against the same source version. Changing a setting after running does not rewrite the previous result; run again to replace it.</p>
+<div class="note">These auxiliary measurements are hypothetical mathematical instruments, not implemented native hardware controls. The ordinary qubit-and-flag comparator does the same job with fewer dimensions. This is a useful demonstration of a bounded mechanism, not a general quantum error-corrector.</div>
+<h2>4. Choose the backend deliberately</h2>
+<p><b>Pure-state logical / conventional</b> is the fast choice for ordinary ideal circuits. <b>TriOctagon geometric</b> follows the full accepted encoding, auxiliary state and actual leakage within its smaller register limits. <b>Guide → Capabilities</b> explains the current limits and which operations each mode supports.</p>
+<p>The existing Observer remains available from the left sidebar for storage/noise and matched teleportation branches. Advanced sequence, readout-training and resource tools are grouped under <b>Research &amp; resources</b>.</p>
+<p>Optional angle grids live in Research and Computing. They now cover every supported adjustable gate parameter, including all three U angles. They do not round state amplitudes or custom matrix entries, and fixed gates keep their definitions.</p>
+<h2>Start on another Windows computer</h2>
+<p>In the extracted app folder, create an isolated Python environment:</p>
+<pre><code>py -3.11 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+"Launch Quantum Lab.cmd"</code></pre>
+<p>Once dependencies are installed, the core app works offline. See <a href="../INSTALL.md">INSTALL.md</a> for optional tools. No existing TORMENT environment needs changing. On a smaller screen, use the outer horizontal/vertical scrollbars to reach controls and the raw-state inspector.</p>
+<p class="tag">Screenshots are actual Windows execution, not interface mockups. The owner approved publication after independent Linux review. Screenshots preserve the actual reviewed candidate interface; the released title bar now reads v0.2-beta.3.</p></main></html>

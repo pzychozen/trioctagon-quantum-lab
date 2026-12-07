@@ -1,5 +1,20 @@
 # TriOctagon Quantum Lab
 
+**v0.2-beta.3 — quantum recovery, consistent parameters and clearer observation.**
+
+[Download beta.3](https://github.com/pzychozen/trioctagon-quantum-lab/releases/tag/v0.2-beta.3) · [Release verification](QK33_RELEASE_STATUS.md)
+
+Open **Launch Quantum Lab.cmd** for the quantum-first workspace. Bell is ready;
+the task selector groups **Build & run**, **Observe**, **Recovery**, **Research & resources** and **Guide**.
+
+[Visual guide](docs/QK33_VISUAL_GUIDE.html) · [Current capabilities](docs/CURRENT_CAPABILITIES.txt) · [Accepted engineering report](docs/QK33_REVIEW.txt)
+
+The new recovery demonstration is a bounded, hypothetical auxiliary-instrument experiment.
+The native CPU/GPU engines and accepted scientific runtime are unchanged. Owner-approved for publication on 2026-12-07 following independent GPT review.
+Use the release `MANIFEST.sha256` for exact file verification; historical receipts below concern their named releases.
+
+The following section describes the preserved v0.2-beta.2 publication baseline:
+
 **v0.2-beta.2 — expanded quantum gates and editable circuit components.**
 
 [Download beta.2](https://github.com/pzychozen/trioctagon-quantum-lab/releases/tag/v0.2-beta.2) · [Publication status](QK32_REVIEW_STATUS.md)

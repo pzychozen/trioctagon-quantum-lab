@@ -1,0 +1,17 @@
+{
+  "plus": {
+    "passed": true,
+    "cases": 4,
+    "scope": "Source hashes and exact metadata; raw weighted density blocks within 2e-10. Timings, rounded displays and normalized zero-weight branch residuals excluded."
+  },
+  "reference": {
+    "passed": true,
+    "cases": 4,
+    "scope": "Source hashes and exact metadata; raw weighted density blocks within 2e-10. Timings, rounded displays and normalized zero-weight branch residuals excluded."
+  },
+  "complex": {
+    "passed": true,
+    "cases": 4,
+    "scope": "Source hashes and exact metadata; raw weighted density blocks within 2e-10. Timings, rounded displays and normalized zero-weight branch residuals excluded."
+  }
+}

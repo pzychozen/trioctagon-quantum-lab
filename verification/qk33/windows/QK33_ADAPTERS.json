@@ -1,0 +1,471 @@
+{
+  "passed": true,
+  "count": 33,
+  "rows": [
+    {
+      "gate": "Rx",
+      "device": "CPU",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Rx",
+      "device": "GPU",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Rx",
+      "device": "Disk",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Ry",
+      "device": "CPU",
+      "max_phase_aligned_error": 3.3306690738754696e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Ry",
+      "device": "GPU",
+      "max_phase_aligned_error": 3.3306690738754696e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Ry",
+      "device": "Disk",
+      "max_phase_aligned_error": 3.3306690738754696e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Rz",
+      "device": "CPU",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Rz",
+      "device": "GPU",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Rz",
+      "device": "Disk",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Phase",
+      "device": "CPU",
+      "max_phase_aligned_error": 0.0,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Phase",
+      "device": "GPU",
+      "max_phase_aligned_error": 0.0,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Phase",
+      "device": "Disk",
+      "max_phase_aligned_error": 0.0,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "P",
+      "device": "CPU",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "P",
+      "device": "GPU",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "P",
+      "device": "Disk",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRx",
+      "device": "CPU",
+      "max_phase_aligned_error": 7.835728851042837e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRx",
+      "device": "GPU",
+      "max_phase_aligned_error": 8.868764227826485e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRx",
+      "device": "Disk",
+      "max_phase_aligned_error": 8.868764227826485e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRy",
+      "device": "CPU",
+      "max_phase_aligned_error": 6.674649816475493e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRy",
+      "device": "GPU",
+      "max_phase_aligned_error": 4.442737729353179e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRy",
+      "device": "Disk",
+      "max_phase_aligned_error": 4.442737729353179e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRz",
+      "device": "CPU",
+      "max_phase_aligned_error": 4.619448428525917e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRz",
+      "device": "GPU",
+      "max_phase_aligned_error": 4.742874840267547e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CRz",
+      "device": "Disk",
+      "max_phase_aligned_error": 4.742874840267547e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CP",
+      "device": "CPU",
+      "max_phase_aligned_error": 2.7755575615628914e-17,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CP",
+      "device": "GPU",
+      "max_phase_aligned_error": 5.551115123125783e-17,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "CP",
+      "device": "Disk",
+      "max_phase_aligned_error": 5.551115123125783e-17,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "U",
+      "device": "CPU",
+      "max_phase_aligned_error": 3.376611507232129e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        },
+        {
+          "field": "op-0.phi",
+          "domain": "angles",
+          "requested": 0.26,
+          "effective": 0.25
+        },
+        {
+          "field": "op-0.lam",
+          "domain": "angles",
+          "requested": -0.18,
+          "effective": -0.25
+        }
+      ]
+    },
+    {
+      "gate": "U",
+      "device": "GPU",
+      "max_phase_aligned_error": 3.376611507232129e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        },
+        {
+          "field": "op-0.phi",
+          "domain": "angles",
+          "requested": 0.26,
+          "effective": 0.25
+        },
+        {
+          "field": "op-0.lam",
+          "domain": "angles",
+          "requested": -0.18,
+          "effective": -0.25
+        }
+      ]
+    },
+    {
+      "gate": "U",
+      "device": "Disk",
+      "max_phase_aligned_error": 3.376611507232129e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        },
+        {
+          "field": "op-0.phi",
+          "domain": "angles",
+          "requested": 0.26,
+          "effective": 0.25
+        },
+        {
+          "field": "op-0.lam",
+          "domain": "angles",
+          "requested": -0.18,
+          "effective": -0.25
+        }
+      ]
+    },
+    {
+      "gate": "Disturb",
+      "device": "CPU",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Disturb",
+      "device": "GPU",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    },
+    {
+      "gate": "Disturb",
+      "device": "Disk",
+      "max_phase_aligned_error": 1.2412670766236366e-16,
+      "declared_parameters": [
+        {
+          "field": "op-0.angle",
+          "domain": "angles",
+          "requested": 0.37,
+          "effective": 0.25
+        }
+      ]
+    }
+  ]
+}

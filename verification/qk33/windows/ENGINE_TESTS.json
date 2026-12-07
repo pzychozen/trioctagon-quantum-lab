@@ -1,0 +1,8 @@
+{
+  "tests": 127,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "seconds": 22.945040099992184,
+  "network": "socket creation denied"
+}

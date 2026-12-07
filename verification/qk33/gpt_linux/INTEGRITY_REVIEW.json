@@ -1,0 +1,22 @@
+{
+  "candidate_sha256": "4fe09d9cd12472afc5972deeb633b550e988056fe6ef44d52fde57b17a463c3b",
+  "outer_manifest": {
+    "count": 556,
+    "mismatches": []
+  },
+  "inner_manifest": {
+    "count": 505,
+    "mismatches": []
+  },
+  "baseline_manifest": {
+    "count": 479,
+    "mismatches": [
+      "README.md",
+      "lab/research_quantization.py",
+      "quantum_lab.py"
+    ]
+  },
+  "protected_count": 191,
+  "protected_mismatches": [],
+  "scope": "Baseline comparison uses the supplied frozen manifest and preservation ledger, not a separate remote Git fetch. No Windows UI, GPU, or optional backend qualification by GPT."
+}

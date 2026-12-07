@@ -1,0 +1,83 @@
+CURRENT CAPABILITIES — v0.2-beta.3 (owner-approved public beta)
+
+Choose the simplest execution mode that answers your question.
+
+CONVENTIONAL / MAIN CIRCUIT
+Ideal joint pure-state logical simulation: up to 20 qubits with Selected recording.
+Full recording: up to 6 qubits; density execution: up to 6. Selected recording
+retains at most 8 local and 8 pair observers. Entanglement is not discarded.
+Zero leakage here means the logical model has no erasure sector, not physical protection.
+
+TRIOCTAGON / MAIN CIRCUIT
+Original unresized 18-site shell and preserved QK20 encoding, up to 3 shells
+for ideal execution. Auxiliary states and actual code leakage are retained.
+Protected group-algebra gates are hypothetical direct controls, not demonstrated
+native pulses or hardware. No hardware acceleration or superiority is claimed.
+
+PRESERVED OBSERVER
+The separate Observer retains its original storage, noise, teleportation,
+shared-state and four-branch tools. Full symmetric/broken-noise evolution is
+bounded to 2 shells; 3-shell execution is ideal only. Its older gate selector
+is intentionally smaller. Use the main Circuit editor for the QK32 gate library.
+
+GATES
+H, X, Y, Z, Rx/Ry/Rz, U; S/Sdg/T/Tdg/P; CX/CZ, Phase, SWAP, CH,
+CRx/CRy/CRz/CP; CCX/CSWAP/CCZ; measurement, reset, explicit messages,
+conditional operations, waits and supported coherent disturbances.
+Routes and backend limits are validated before execution. Reset is measurement
+plus conditional X; it does not repair erasure. No noisy reset is provided.
+Custom numeric 1/2-qubit unitaries: ideal CPU logical execution only, at most
+20 qubits. No arbitrary custom matrix support in full geometry/GPU/Disk/MPS.
+Phase is the existing ZZ interaction; CP is controlled phase; CRz is different.
+
+PARAMETER QUANTIZATION
+Optional engineering grids in Research and Computing, not the live Circuit
+editor. Angles are multiples of pi. Inputs/parameters are gridded, bindings
+applied, then every declared parameter of Rx/Ry/Rz, Phase, P, CRx/CRy/CRz,
+CP and Disturb is gridded; U grids theta (angle), phi and lambda separately.
+This happens BEFORE decomposition, so internal fractions and inverse signs
+remain consistent. Requested/effective values and contract version are recorded.
+Fixed named gates (H/S/T etc.) keep their exact definition, even if their internal
+angles do not lie on the selected grid. Custom matrix entries, amplitudes,
+densities, measurement outcomes and arbitrary initial-state coordinates are
+not quantized. Existing named angle bindings target U theta only; phi/lambda
+are editable and gridded but do not have new named-binding syntax.
+Duration, delay, speed and output grids retain their existing meanings.
+Bounds are checked; no silent clipping or nonunitary matrix rounding.
+No modulo folding is applied: controlled relative phases must be preserved.
+Parameter rounding preserves a valid unitary construction, not necessarily the
+accuracy of a computation. Disturb retains its existing coherent local phase
+kick semantics; this grid is not a general quantization rule for noise channels.
+
+RECOVERY EXPERIMENT
+One shell, a prepared two-level flag within the six-dimensional auxiliary space,
+one hypothetical interaction and fixed measurements/corrections. All outcomes
+are retained, including erasure. The ordinary qubit+flag comparator reproduces
+recovery with fewer dimensions. The leakage comparator explicitly includes an
+erasure output. Y-basis measurement at error angle pi/4 destroys coherence;
+this is not a claim about every wrong basis or angle. No general spectral
+instrument, native chirality recovery or arbitrary-auxiliary guarantee is added.
+Bell-reference mode checks shared information rather than only local populations.
+Physical model durations are unknown, so this demo reports wall time separately
+and leaves modeled physical time unset. It runs independently of your circuit.
+
+SCALABLE / OPTIONAL TOOLS
+Computing supports budgeted CPU/GPU/Disk logical jobs beyond main-editor limits,
+with explicit memory estimates; actual capacity depends on the selected job,
+hardware and recording profile. MPS and QASM have documented subsets, not every
+gate/noise mode. Optional backends require their existing dependencies.
+Native classical recurrence and neural readout are separate tools; their CPU
+arithmetic, GPU engines and codecs have not been replaced in this release.
+
+OBSERVATION / REPLAY
+Observe groups the existing timeline, pair inspector and messages. Raw code
+densities are not normalized on survival; erasure remains explicit. Conditional
+branches differ from the probability-weighted ensemble. Pair correlation alone
+is not an entanglement witness. Compute, observation and rendering are distinct.
+Existing source-bound replay continues to reject changed computational sources.
+The recovery recording also checks source hashes, settings, outcomes and raw
+weighted states. Floating results use tolerances; exact identities and format
+bytes retain exact checks. Keep the original release for historical replay.
+
+See QK32_GATE_GUIDE.md, COMPUTING_GUIDE.md and INTEROPERABILITY.md for detail.
+All historical verification reports describe their own release, not every later release.

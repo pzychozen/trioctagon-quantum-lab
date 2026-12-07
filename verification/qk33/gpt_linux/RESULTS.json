@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "task": "tests/run_checks.py",
+      "exit_code": 0,
+      "seconds": 19.713624321000225
+    }
+  ],
+  "recovery": [
+    {
+      "id": "plus",
+      "replay": {
+        "passed": true,
+        "cases": 4,
+        "scope": "Source hashes and exact metadata; raw weighted density blocks within 2e-10. Timings, rounded displays and normalized zero-weight branch residuals excluded."
+      },
+      "max_entry_difference": 4.440892098500626e-16,
+      "outcomes": {
+        "Ignored record": {
+          "overlap": 0.5000000000000001,
+          "erasure": 2.197657441781102e-31
+        },
+        "Correct record": {
+          "overlap": 1.0000000000000004,
+          "erasure": 2.5716524492314324e-31
+        },
+        "Wrong Y measurement": {
+          "overlap": 0.5000000000000001,
+          "erasure": 2.421933437539911e-31
+        },
+        "Leakage control": {
+          "overlap": 0.5555555555555558,
+          "erasure": 0.4444444444444444
+        }
+      }
+    },
+    {
+      "id": "reference",
+      "replay": {
+        "passed": true,
+        "cases": 4,
+        "scope": "Source hashes and exact metadata; raw weighted density blocks within 2e-10. Timings, rounded displays and normalized zero-weight branch residuals excluded."
+      },
+      "max_entry_difference": 4.440892098500626e-16,
+      "outcomes": {
+        "Ignored record": {
+          "overlap": 0.4999999999999999,
+          "erasure": 1.2610325215535905e-31
+        },
+        "Correct record": {
+          "overlap": 1.0000000000000004,
+          "erasure": 1.325175650916069e-31
+        },
+        "Wrong Y measurement": {
+          "overlap": 0.4999999999999999,
+          "erasure": 1.3499717571434747e-31
+        },
+        "Leakage control": {
+          "overlap": 0.5555555555555557,
+          "erasure": 0.22222222222222204
+        }
+      }
+    },
+    {
+      "id": "complex",
+      "replay": {
+        "passed": true,
+        "cases": 4,
+        "scope": "Source hashes and exact metadata; raw weighted density blocks within 2e-10. Timings, rounded displays and normalized zero-weight branch residuals excluded."
+      },
+      "max_entry_difference": 1.2212453270876722e-15,
+      "outcomes": {
+        "Ignored record": {
+          "overlap": 0.6316456574871855,
+          "erasure": 1.1612271183344625e-31
+        },
+        "Correct record": {
+          "overlap": 0.9999999999999997,
+          "erasure": 1.6465714952051734e-31
+        },
+        "Wrong Y measurement": {
+          "overlap": 0.6316456574871853,
+          "erasure": 1.6253862658169138e-31
+        },
+        "Leakage control": {
+          "overlap": 0.8790197854487167,
+          "erasure": 0.054397299506065915
+        }
+      }
+    }
+  ],
+  "accepted_runtime_files_verified": 27,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "scope": "New candidate and inherited unit tests; bounded recovery readback; optional Tk workflows. No research campaign or hardware qualification."
+}

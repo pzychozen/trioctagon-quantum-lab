@@ -1,0 +1,19 @@
+{
+  "source": "NATIVE_ARITHMETIC_FOUNDATION_20261207_01/evidence/campaign/ARRAYS.npz",
+  "source_sha256": "2d673332a62c3e2ec736b75369a197e4e2cf87b5099c9a5ad8e913533e9a3c7e",
+  "array": "decoded_canonical_input",
+  "decoded_hex": [
+    [
+      "0x0.0p+0",
+      "0x0.0p+0"
+    ],
+    [
+      "0x1.d12a98fac410cp-1",
+      "0x1.abd9faebc3981p-2"
+    ],
+    [
+      "-0x1.d12a98fac410cp-1",
+      "-0x1.abd9faebc3981p-2"
+    ]
+  ]
+}

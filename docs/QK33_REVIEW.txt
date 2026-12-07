@@ -1,0 +1,109 @@
+TriOctagon Quantum Lab v0.2-beta.3-rc.1 — review candidate, 2026-12-07
+
+Implements accepted assessment I2, I3, I4 and bounded I1. No publication.
+Baseline: pzychozen/trioctagon-quantum-lab, v0.2-beta.2,
+09d983257ff3ea07ff66e38d7deabc7a359715e0. Built from an isolated git archive,
+without a commit, branch mutation or push.
+
+CHANGES
+I2: one declared-gate parameter contract covers all QK32 adjustable angle gates.
+U theta/phi/lambda are gridded before decomposition. Fixed gates and Custom
+matrices are explicitly outside this grid. Inputs, parameters and durations
+keep their existing contracts. Requested/effective values identify the new
+contract. Existing preparation binding syntax still targets U theta only.
+
+I3: the main app starts with Bell. Existing panels are grouped into Build & run,
+Observe, Recovery, Research & resources, and Guide. No duplicate network state
+or observer is created; hidden panels remain reachable by existing callbacks.
+The current backend guide states limits, advanced routes and preserved Observer
+differences. Existing legacy applications remain available unchanged.
+
+I4: test-only copies of the accepted arithmetic candidate and permanent exact
+binary fixtures preserve product collision, quarter-turns, exact zero,
+cancellation and canonical polar decoding contracts. Known failures of the
+unchanged engine remain classified as limitations. Application imports never
+reach these test files. No native CPU, GPU or codec substitution has occurred.
+Replay checks exact source identity/metadata but uses numerical tolerances for
+floating results; zero-probability conditional normalization is not a claim.
+
+I1: a separate worker-driven recovery demonstration reuses QK20 encoding,
+observation definitions/metrics, complex JSON format, atomic writing, classical
+conditional bookkeeping and replay comparison utilities. It preserves the live
+circuit. Each case records every operation, every weighted outcome, conditional
+states, code density, erasure-reference density, timing and source identity.
+All outcomes are retained; this is deterministic instrument enumeration, not
+sampling. The saved settings format and experiment format are versioned.
+
+Default prepared plus state, theta=pi/4 and site 0 phase=pi:
+  Ignored record: overlap 0.5; code mass 1.
+  Correct record: overlap 1; code mass 1.
+  Wrong Y measurement: overlap 0.5; code mass 1.
+  Leakage control: overlap 5/9; erasure 4/9.
+Leakage is input-dependent: with a Bell reference its default probability is
+2/9, not 4/9. The complete logical/reference channel is checked, so matching
+populations alone cannot count as successful recovery.
+
+VERIFICATION
+The review package includes raw logs and fresh-extraction verification results.
+127 unit tests passed (116 inherited plus 11 new tests with parameterized cases).
+30 new Tk workflow checks passed: navigation, complete circuits, geometric Bell,
+step/pause, circuit preservation, branch inspection, invalid input, save/load,
+export and source-bound replay. Native file-dialog interactions are documented
+separately from the automated Tk callbacks, which mock only file selection.
+Inherited offline native/hybrid checks, readout portability fixtures and QK32
+CPU/GPU/Disk/Aer MPS/Qiskit/QASM/geometric adapter checks also passed.
+33 additional checks execute every gridded angle gate through actual CPU, GPU
+and Disk sessions on coherent input states, including controlled relative phases.
+Two original beta.1 checkpoints continued to bit-identical final vectors.
+QK29 native continuation compatibility passed.
+
+The initial optional-native attempt under the plain torment interpreter lacked
+psutil. No environment was changed. Optional checks used the existing isolated
+QK32 environment read-only, after conda activation, with a new local CUDA cache.
+The complete source package needs only the existing NumPy dependency for its
+core application. Arithmetic regression tests use the existing verification
+requirements (mpmath/sympy); optional routes keep their separate requirements.
+
+KNOWN LIMITS / ENGINEERING ASSESSMENT
+This candidate is suitable for owner/GPT usability review. It improves parameter
+consistency and makes the accepted recovery result inspectable; it adds no
+general quantum correction capability or geometric efficiency advantage.
+The minimal conventional flag model uses 4 amplitudes versus an 18-site shell
+before adding a reference. The reference implementation pads six flag slots
+for common recording, and reports its actual allocation separately. Timing
+is ordinary host wall time, not a claim about physical control duration.
+
+Only the prepared auxiliary |0> single-interaction mechanism is integrated.
+Wrong-Y coherence loss is specific to the stated default angle, not every
+possible incorrect readout. The site-phase control demonstrates actual leakage
+with an explicit conventional erasure comparator. No general spectral API,
+unknown-angle native chirality decoder or arbitrary auxiliary-state guarantee
+has been added. All instruments/direct controls remain hypothetical.
+
+The recovery export stores weighted raw states even for numerically empty
+branches. UI normalization is suppressed below 1e-24, and replay excludes only
+those unstable normalized branch displays. It still checks their raw blocks,
+weights and metadata. Other conditional states are checked normally. Exact
+source changes are rejected; retain the original release for historical replay.
+
+The new navigation has been exercised on Windows. Linux numerical reproducibility
+of the earlier research is historical evidence, not a new cross-platform GUI
+qualification for this candidate. Small windows may require outer scrolling.
+No long-duration, extreme-range arithmetic, new noise model, neural architecture,
+live-state compression, hardware implementation or production qualification
+was attempted. Accepted kernels, native engines and historical evidence remain
+byte-identical; the review delivery contains the explicit preservation ledger.
+
+REPRODUCE
+Create an isolated environment using INSTALL.md. For tests install
+requirements-verification.txt, then on a disposable extraction:
+  python -B tools/verify_qk33.py --windows-ui --output <outside-app-new-folder>
+Omit --windows-ui for non-Windows numerical/unit verification.
+Optional inherited checks: tools/verify_qk32.py --optional-backends --output ...
+These require requirements-native-gpu.txt and requirements-interop.txt.
+Do not install optional dependencies into an existing TORMENT environment.
+
+NEXT DECISION
+Review the application and guide. If accepted, publish only through a separate
+owner-approved release action. Retain broader arithmetic and observer work as
+unqualified research; this candidate does not install it into the engines.

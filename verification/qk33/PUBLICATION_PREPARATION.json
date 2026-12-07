@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "baseline_commit": "09d983257ff3ea07ff66e38d7deabc7a359715e0",
+  "accepted_candidate_sha256": "4fe09d9cd12472afc5972deeb633b550e988056fe6ef44d52fde57b17a463c3b",
+  "approved_candidate_files": 506,
+  "python_files": 232,
+  "unchanged_python_files": 231,
+  "only_python_change": "lab/ui_recovery.py: title string only",
+  "protected_files": 191,
+  "gpt_linux_original_payloads": 11,
+  "gpt_linux_original_manifest": true,
+  "candidate_files_changed_before_inventory": [
+    ".github/workflows/beta.yml",
+    "docs/CURRENT_CAPABILITIES.txt",
+    "docs/QK33_VISUAL_GUIDE.html",
+    "lab/ui_recovery.py",
+    "LICENSE_SCOPE.md",
+    "README.md"
+  ],
+  "scope": "Root licensing inventory and release manifest regenerated. Original candidate report, protected files, Linux payloads and computational source identities remain unchanged."
+}

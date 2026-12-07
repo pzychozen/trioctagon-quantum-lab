@@ -15,5 +15,5 @@ if __name__=='__main__':
         from lab.ui_observe import main
         main()
     else:
-        from lab.ui_computing import main
+        from lab.ui_recovery import main
         main()

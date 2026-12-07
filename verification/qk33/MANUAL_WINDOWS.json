@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "passed": true,
+  "tool": "node_repl + @oai/sky",
+  "checks": [
+    "Visible default Bell circuit",
+    "Clicked Run and observed Bell local probabilities/purity",
+    "Observe grouping and timeline",
+    "Recovery default cases",
+    "Native Save Settings dialog",
+    "Native full experiment Export dialog",
+    "Native replay Open dialog and successful UI result"
+  ],
+  "automated_separate": "30 actual Tk callback/worker workflows; automated file paths mocked",
+  "limits": [
+    "No Linux GUI test",
+    "No full desktop accessibility audit",
+    "Small-window controls may need existing outer scrollbars"
+  ],
+  "screenshots": [
+    "bell.png",
+    "observe.png",
+    "recovery.png",
+    "replay.png"
+  ],
+  "freeze_note": "Visible interaction preceded addition of two replay dependency hashes; UI and numerical implementation unchanged. Final Tk/replay workflow rerun after that source guard addition."
+}

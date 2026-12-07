@@ -90,3 +90,22 @@ The exact new membership is listed in LICENSING_FILE_INVENTORY.json. Original
 license texts, Nornweave MIT and kernel_physics Apache-2.0 notices remain intact.
 The grant does not include private research, unrelated sources or environments.
 Prior candidate/pending wording is superseded only for this named release.
+
+## QK33 approved extension (2026-12-07)
+
+Owner approval publishes this specifically accepted QK33 application and its
+supporting review evidence under the existing scoped licensing scheme.
+Application software, test/verification software, documentation, screenshots,
+release metadata and engineering reports retain Apache-2.0 assignments.
+Numerical fixtures and review datasets under `verification/qk33/` and
+`tests/fixtures/native_arithmetic/` receive the existing CC BY 4.0 support-data
+assignment; provenance/hash catalogs remain Apache-2.0 metadata.
+The specifically included mathematical derivation
+`provenance/recovery/DERIVATION.txt` is CC BY 4.0, attributed to Hilmir Frímann
+Halldórsson / pzychozen and the existing research contributions in NOTICE.
+
+Exact membership is in LICENSING_FILE_INVENTORY.json. Unmodified scientific
+authorities retain their existing assignments and notices. This extension does
+not distribute or license entire research archives, private TORMENT sources,
+unrelated repositories, installed environments or third-party dependencies.
+Historical candidate approval wording is superseded only for this release.

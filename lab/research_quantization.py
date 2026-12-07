@@ -2,7 +2,12 @@
 from decimal import Decimal,ROUND_FLOOR,ROUND_CEILING
 import copy,math
 from .program import number,bind,values
+from .gate_catalog import ANGLE_GATES
 DOMAINS={'inputs','parameters','angles','outputs','durations','delays','speeds'}
+# Grid the declared gate, before decomposition. Fixed named gates and Custom
+# matrices have no adjustable angles; matrix entries are NEVER rounded here.
+ANGLE_FIELDS={kind:('angle','phi','lam') if kind=='U' else ('angle',) for kind in ANGLE_GATES}
+CONTRACT='declared-gate-parameters-v2'
 def grid(value,spec=None):
     value=number(value)
     if spec is None:return value
@@ -50,9 +55,9 @@ def prepare(document,inputs=None,parameters=None,config=None):
         original=getattr(obj,field);value=grid(original,config.get(domain));setattr(obj,field,value)
         changes.append(dict(field=label,domain=domain,requested=original,effective=value))
     for g in d.gates:
-        if g.kind in ('Rx','Ry','Rz','Phase','Disturb'):apply(g,'angle','angles',g.operation_id+'.angle')
+        for field in ANGLE_FIELDS.get(g.kind,()):apply(g,field,'angles',g.operation_id+'.'+field)
         apply(g,'duration','durations',g.operation_id+'.duration')
     for i,link in enumerate(d.classical_links):
         apply(link,'delay','delays',f'classical-{i}.delay');apply(link,'speed','speeds',f'classical-{i}.speed')
     d.validate()
-    return d,ins,params,dict(requested_inputs=requested_inputs,effective_inputs=ins,requested_parameters=requested_parameters,effective_parameters=params,operation_values=changes)
+    return d,ins,params,dict(contract=CONTRACT,angle_units='pi',requested_inputs=requested_inputs,effective_inputs=ins,requested_parameters=requested_parameters,effective_parameters=params,operation_values=changes)
